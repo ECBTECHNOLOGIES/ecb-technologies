@@ -45,6 +45,8 @@ import { USED_FOR, USED_CSS } from "./used-css.js";
 import { BUNDLE_HASH, BUNDLE_CSS, THEME_VERSION } from "./bundle-css.js";
 import { REDIRECTS, CATEGORIES, CATEGORY_OF, slugBase } from "./catalog-map.js";
 import { DUPE_REDIRECTS } from "./dupes.js";
+import { SLUG_RENAMES } from "./slug-renames.js";
+const RENAMED_TO = new Set(Object.values(SLUG_RENAMES));
 import { SKIN_CSS, SKIN_FONTS } from "./skin.js";
 import {
   isContentPath, wantsMarkdown, mdPathFor, renderPath, markdownPage, notFoundMd, productCards, htmlToMd,
@@ -77,7 +79,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "123";
+const VERSION = "127";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -358,7 +360,7 @@ function textFile(request, body, maxAge, type = "text/plain") {
 const MIN_SHARE_OF_LAST_GOOD = 0.8;
 const MIN_PRODUCTS_ABSOLUTE = 300; // the catalogue has had 600+ products since November 2026
 async function productList(ctx) {
-  const key = `${SITE}/__ecb/products/v4`;
+  const key = `${SITE}/__ecb/products/v5`;
   const hit = await caches.default.match(key);
   if (hit) return hit.json();
   let lastGood = null;
@@ -394,7 +396,17 @@ async function productList(ctx) {
 async function renderMarkdown(path, url) {
   // Pages lost in the 16 Nov restore: render the saved copy.
   if (STATIC_PAGES[path]) {
-    const p = STATIC_PAGES[path];
+    let p = STATIC_PAGES[path];
+    if (path === "/hp-vs-dell-vs-lenovo-laptops-kenya") {
+      // Same live numbers as the HTML page.
+      try {
+        const { products, changedAt } = await researchState(ENV, NOOP_CTX);
+        const live = brandsComparison(products, { changedAt });
+        if (live) p = { ...p, body: live.body, meta: live.meta };
+      } catch (e) {
+        try { await ENV.PAGES.put("static-page-error", JSON.stringify({ at: new Date().toISOString(), where: "md", error: String(e && e.stack || e).slice(0, 1500) }), { expirationTtl: 3600 }); } catch {}
+      }
+    }
     return { status: 200, md: markdownPage({ title: p.title, summary: p.meta, body: htmlToMd(p.body) }, SITE + path), canonical: SITE + path };
   }
   if (!isContentPath(path)) return { status: 404, md: notFoundMd(path) };
@@ -640,8 +652,10 @@ async function staticPage(request, url, env, ctx) {
         p = { ...p, body: live.body, meta: live.meta };
         faq = live.faq;
         modified = changedAt || modified;
-      }
-    } catch {}
+      } else if (env && env.PAGES) ctx.waitUntil(env.PAGES.put("static-page-error", JSON.stringify({ at: new Date().toISOString(), error: "brandsComparison returned nothing", products: products.length }), { expirationTtl: 3600 }));
+    } catch (e) {
+      if (env && env.PAGES) ctx.waitUntil(env.PAGES.put("static-page-error", JSON.stringify({ at: new Date().toISOString(), error: String(e && e.stack || e).slice(0, 1500) }), { expirationTtl: 3600 }));
+    }
   }
   return shellPage(request, url, {
     h1: p.title,
@@ -1133,6 +1147,14 @@ export function liveDupes(list) {
 }
 
 export function liveSlugFor(slug) {
+  // Renamed in the admin: the new address is known exactly; never send a
+  // renamed product's new address back to an old one.
+  if (SLUG_RENAMES[slug]) {
+    let to = SLUG_RENAMES[slug];
+    for (let i = 0; i < 5 && SLUG_RENAMES[to]; i++) to = SLUG_RENAMES[to];
+    return to;
+  }
+  if (RENAMED_TO.has(slug)) return null;
   if (!LIVE || LIVE.has(slug)) return null;
   const seen = new Set([slug]);
   const queue = [slug];

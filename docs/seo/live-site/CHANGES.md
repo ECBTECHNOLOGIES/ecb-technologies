@@ -1354,3 +1354,10 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
   with the same name part. catalog-map.py writes the same code.
 - Worker v123: product list cache key v4 (prices and addresses refresh now);
   phone hub excludes laptops filed under Smartphones. Sitemap v=27.
+- Worker v124–v127: liveSlugFor uses slug-renames.js first (old address always
+  301s to the new one; new addresses are never sent back), product list cache
+  key v5; the HP vs Dell vs Lenovo markdown now uses live numbers (it served
+  the 15 Nov static copy); static-page errors logged to KV "static-page-error".
+- Verified all 351 laptops live: old address 301 -> new address, new page at
+  the new price (one deactivated duplicate Surface Pro correctly redirects to
+  its active twin). Guides, lists and the brand comparison show new prices.
