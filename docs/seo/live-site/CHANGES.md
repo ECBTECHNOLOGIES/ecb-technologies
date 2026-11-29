@@ -1246,3 +1246,9 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
   line; no trace) is saved for an hour to KV key `last-error` for diagnosis.
 - scripts/live-site/deploy-worker.mjs: worker upload script (keeps bindings
   and secrets), replacing the lost /tmp/up-final.sh.
+- Fixed (29 Nov): new PaystackController (docs/geniuscart/PaystackController.php;
+  the old one also marked orders "Completed" without charging) and route
+  GET /checkout/payment/paystack-notify (docs/geniuscart/web.php) installed on
+  the server. Test: paystack-submit → 302 to checkout.paystack.com (key, KES
+  amount accepted). Two unpaid test orders (Test Buyer, test.buyer@example.com)
+  left as Pending. Next: Paystack "Checkout: Showed" in admin, one real payment.
