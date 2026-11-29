@@ -1338,3 +1338,19 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
 - page-additions.mjs: sends the JSON from a file (it passed 128 KB, the limit
   for one command-line argument, and the push failed silently).
 - Sitemap v=26: 33 /phones/ URLs.
+
+## 2026-11-29: laptop prices updated in the admin
+- 351 laptops +KSh 5,000 via the admin edit form (Playwright, one product at a
+  time, checked against the pre-run price; log kept outside the repo): 345
+  category Laptops (all-in-ones, iMac and a monitor filed there excluded), 3
+  gaming laptops in Gaming, HP OMEN Transcend 14 and 2 Surface Pros filed under
+  Smartphones. 5 listings had stray decimals (57000.3 etc.): set to whole
+  shillings + 5,000. "Was" prices +5,000 where set. Verified in the admin list:
+  all 351 at the expected price, no other product changed.
+- Saving in the admin renames the product address (name + SKU). 328 renamed:
+  slug-renames.js (old -> new) feeds 301 redirects (catalog-map.js REDIRECTS),
+  categories and dupes.js. catalog-map.js: CATEGORY_OF falls back to the name
+  part of the slug, liveSlugFor redirects a dead slug to the one live product
+  with the same name part. catalog-map.py writes the same code.
+- Worker v123: product list cache key v4 (prices and addresses refresh now);
+  phone hub excludes laptops filed under Smartphones. Sitemap v=27.
