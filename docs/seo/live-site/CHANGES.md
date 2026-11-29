@@ -1256,3 +1256,18 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
   payment wording updated (M-Pesa or card through Paystack at checkout, or cash
   on delivery) in the buy-safely FAQ, guide "Buying in Nairobi" sections,
   llms/markdown "How to buy", and schema paymentAccepted (+ Cash).
+
+## 2026-11-29: expansions 6.0 and 7.0 (questions 501–700)
+- Worker v114: six new consolidated guides (articles.js): /learn/linux-laptops-kenya,
+  /learn/laptop-bios-uefi-and-firmware-guide, /learn/laptop-ssd-types-explained,
+  /learn/laptop-overheating-and-thermal-throttling,
+  /learn/usb-c-thunderbolt-docks-and-multiple-monitors,
+  /learn/intel-vpro-vs-amd-pro-business-laptops. Live products: Dell Pro 14 with
+  Ubuntu, vPro EliteBook 640 G11, Ryzen PRO EliteBooks, USB-C monitors, UPS units,
+  workstations. Verified 200, canonical, indexable, Article/FAQPage/Breadcrumb,
+  in sitemap, no horizontal scroll at 390 px.
+- additions.json: new sections/FAQs on 24 existing guides (networking, data
+  protection, professions, repairs, enterprise for 7.0; value, processors, RAM,
+  AI PCs, displays, power, security, refurbished grades, workplace IT, brands
+  for 6.0) plus cross-links to the new guides.
+- docs/seo/question-map-6.md, question-map-7.md; content-map.md now 700 questions.

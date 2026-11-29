@@ -1,4 +1,4 @@
-# Master content map: 500 questions
+# Master content map: 700 questions
 
 One architecture, one keyword map. Every question from the four briefs is mapped to a live page in:
 
@@ -9,8 +9,10 @@ One architecture, one keyword map. Every question from the four briefs is mapped
 | 3 | Budgets, troubleshooting, security, Wi-Fi, specs, small business, comparisons, maintenance, ports, refurbished | [question-map-3.md](question-map-3.md) | 100 / 100 |
 | 4 | Students, creative, displays, hardware compatibility, software, charging, verification, specialist software, product families, procurement | [question-map-4.md](question-map-4.md) | 100 / 100 |
 | 5 | Prices and deals, performance, AI PCs and processors, graphics, storage and backups, Windows editions and resets, webcams and audio, hardware inspection, home-office setups, enterprise purchasing | [question-map-5.md](question-map-5.md) | 100 / 100 |
+| 6 | Value and cost of ownership, processors and memory, AI laptops, professional software, displays and accessibility, batteries and power, security, refurbished grades, workplace IT, brands | [question-map-6.md](question-map-6.md) | 100 / 100 |
+| 7 | Linux, networking, BIOS and firmware, SSD technology, cooling, docks and monitors, data protection, professions, repairs, enterprise IT | [question-map-7.md](question-map-7.md) | 100 / 100 |
 
-**494 of 500 answered.** The 6 not published: ASUS and Acer (not stocked), and Kenyan prices of parts the shop doesn't sell (RAM, SSD, battery, charger). Repairs and new/refurbished/ex-UK stock were confirmed by the owner on 27 Nov 2026.
+**694 of 700 answered.** The 6 not published: ASUS and Acer (not stocked), and Kenyan prices of parts the shop doesn't sell (RAM, SSD, battery, charger). Repairs and new/refurbished/ex-UK stock were confirmed by the owner on 27 Nov 2026.
 
 ## Architecture
 

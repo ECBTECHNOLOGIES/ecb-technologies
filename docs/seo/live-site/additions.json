@@ -116,7 +116,20 @@
     ]
   },
   "/learn/core-i3-vs-i5-vs-i7-vs-ryzen": {
-    "sections": [],
+    "sections": [
+      {
+        "heading": "Performance cores and efficiency cores",
+        "body": "Since 12th-gen Intel (and in Core Ultra), processors mix **performance cores (P-cores)** for demanding tasks with **efficiency cores (E-cores)** for background work and battery life; Windows assigns tasks to the right cores automatically. Some recent AMD Ryzen chips similarly mix full and compact cores. For buying, total performance and generation matter more than the core split: a Core i5 with 2 P-cores and 8 E-cores suits office work, while heavy rendering benefits from more P-cores."
+      },
+      {
+        "heading": "Does processor cache matter?",
+        "body": "Cache is small, very fast memory on the processor (L1, L2, L3). More L3 cache helps games, compiling and some data work, but it is one factor among many and is already matched to each chip's design. Compare processor generation, core count and benchmarks for your software rather than cache size alone."
+      },
+      {
+        "heading": "Is AMD Ryzen or Intel better for professional laptops?",
+        "body": "Both are good. Recent Ryzen chips often give strong multi-core performance and battery life for the price; Intel offers vPro management, Thunderbolt on more models, and wide software certification for some engineering tools. Choose by the exact model, your software's requirements and the laptop's build and warranty. See [Intel vPro vs AMD PRO](https://www.ecbtechkenya.com/learn/intel-vpro-vs-amd-pro-business-laptops)."
+      }
+    ],
     "faq": [
       {
         "question": "What is the difference between Intel U series and H series processors?",
@@ -133,11 +146,36 @@
       {
         "question": "Which processor is best for heavy multitasking?",
         "answer": "A 10th-gen or newer Core i7, a Ryzen 7 or a Core Ultra, paired with 16 GB RAM; for many browser tabs, RAM matters even more than the processor."
+      },
+      {
+        "question": "What is the difference between performance cores and efficiency cores?",
+        "answer": "P-cores handle demanding work; E-cores handle background tasks efficiently to save battery. Windows assigns tasks automatically."
+      },
+      {
+        "question": "How important is processor cache when buying a laptop?",
+        "answer": "Minor for most buyers; generation, core count and benchmarks for your software matter more."
+      },
+      {
+        "question": "Is AMD Ryzen better than Intel Core for professional laptops?",
+        "answer": "Neither always wins: compare the exact models, your software's requirements, and features like vPro or Thunderbolt."
       }
     ]
   },
   "/learn/how-much-ram-laptop-kenya": {
-    "sections": [],
+    "sections": [
+      {
+        "heading": "When to choose 32 GB or 64 GB",
+        "body": "**32 GB:** several virtual machines, Android emulators, large Excel or Power BI models, 4K video editing, big CAD assemblies, or keeping many heavy apps open. **64 GB:** very large datasets, many VMs at once, complex simulations, 8K video or large 3D scenes; mostly found in workstations. Check your software's recommended memory and watch Task Manager: if memory use often passes about 85%, more RAM will help."
+      },
+      {
+        "heading": "Soldered vs upgradeable RAM",
+        "body": "Upgradeable RAM sits in removable slots (SO-DIMM), so you can add more later. Soldered RAM is fixed to the board: common in thin laptops, and always the case with fast LPDDR5/5X memory. A few new laptops use LPCAMM2 modules, which are fast and replaceable. If RAM is soldered, buy the amount you'll need for the laptop's whole life, usually 16 GB or more."
+      },
+      {
+        "heading": "Is 16 GB enough for demanding professional work?",
+        "body": "For most professionals yes: Office, big spreadsheets, Teams, dozens of browser tabs, photo editing, programming and 1080p video. It gets tight with several VMs, 4K video timelines, large CAD or data models, or local AI models; that is when 32 GB pays off. Memory channels also matter: two matched modules (dual channel) are noticeably faster for integrated graphics than one; see [mixing RAM and dual channel](https://www.ecbtechkenya.com/learn/laptop-upgrade-ram-ssd)."
+      }
+    ],
     "faq": [
       {
         "question": "Can I upgrade my laptop from 8GB to 16GB RAM?",
@@ -154,11 +192,28 @@
       {
         "question": "What is the difference between DDR3, DDR4 and DDR5 RAM?",
         "answer": "They're successive generations: each is faster and more efficient, and they're not interchangeable. Most 6th-gen to 11th-gen laptops use DDR4; newer ones DDR5; older ones DDR3. Buy the type your laptop takes."
+      },
+      {
+        "question": "When should I choose 32GB or 64GB RAM?",
+        "answer": "32 GB for VMs, 4K video, large CAD or data models; 64 GB for very large datasets, many VMs or 8K/3D work, usually on workstations."
+      },
+      {
+        "question": "What is the difference between soldered RAM and upgradeable RAM?",
+        "answer": "Upgradeable RAM uses removable slots; soldered RAM is fixed, so buy enough at the start."
+      },
+      {
+        "question": "How do memory channels affect laptop performance?",
+        "answer": "Two matched modules (dual channel) double memory bandwidth, which noticeably speeds up integrated graphics and some workloads."
       }
     ]
   },
   "/learn/laptop-ssd-size-kenya": {
-    "sections": [],
+    "sections": [
+      {
+        "heading": "Gen 3, Gen 4 and Gen 5 NVMe SSDs",
+        "body": "Beyond size, NVMe SSDs differ by PCIe generation (about 3.5, 7 and 14 GB/s top speed), NAND type (TLC or QLC) and DRAM cache. For everyday use the size matters more than the generation. Explained: [laptop SSD types](https://www.ecbtechkenya.com/learn/laptop-ssd-types-explained)."
+      }
+    ],
     "faq": [
       {
         "question": "Is a 1TB SSD worth it for a laptop?",
@@ -201,6 +256,10 @@
       {
         "heading": "Laptop repairs at ECB Technologies",
         "body": "If these steps don't fix it, ECB Technologies repairs laptops at its shop on Moi Avenue, Nairobi CBD: bring the laptop and charger for a diagnosis and quote, or WhatsApp 0717 040 531 first. See [laptop repair in Nairobi](https://www.ecbtechkenya.com/laptop-repair-nairobi)."
+      },
+      {
+        "heading": "Normal temperatures and thermal throttling",
+        "body": "There's no single safe temperature for every laptop: many chips run 80–95°C under heavy load by design and slow themselves down (throttle) near their limit. What matters is a change from normal, constant fan noise or shutdowns. Details on temperatures, thermal paste, liquid metal and cooling designs: [laptop overheating and thermal throttling](https://www.ecbtechkenya.com/learn/laptop-overheating-and-thermal-throttling)."
       }
     ],
     "faq": [
@@ -273,6 +332,10 @@
       {
         "heading": "Installing a larger SSD and checking NVMe support",
         "body": "Most laptops accept a larger SSD of the same type. To check NVMe support, look up the laptop's spec sheet or service manual (\"M.2 PCIe NVMe\"), or open Device Manager → Disk drives: an existing NVMe drive shows \"NVMe\" in its name. Clone or reinstall Windows after the swap."
+      },
+      {
+        "heading": "Checking SSD slots before you buy a drive",
+        "body": "Find out from the service manual how many M.2 slots the laptop has, whether each takes NVMe, SATA or both, and the drive length (2280, 2242 or 2230). A newer Gen 4 drive works in a Gen 3 slot at Gen 3 speed. More: [SSD types, slots and compatibility](https://www.ecbtechkenya.com/learn/laptop-ssd-types-explained)."
       }
     ],
     "faq": [
@@ -299,6 +362,18 @@
       {
         "heading": "What ECB Technologies sells",
         "body": "ECB Technologies sells new, refurbished and ex-UK laptops, and repairs laptops at its shop on Moi Avenue. Condition isn't always stated in a listing's name, so ask which it is, plus the battery health and warranty, before paying, and see it at the shop if you can."
+      },
+      {
+        "heading": "Refurbished grades: A, B and C",
+        "body": "There's no universal standard, so ask each seller what their grades mean. Commonly: **Grade A** has light signs of use (barely visible marks); **Grade B** has visible scratches or scuffs; **Grade C** has heavy wear such as dents, deep scratches or screen marks. In every grade the laptop should work fully; grades describe looks, not function. Battery health is usually separate, so ask for it."
+      },
+      {
+        "heading": "Signs of a professionally refurbished laptop",
+        "body": "- A clean, genuine Windows installation (activated, no previous user's accounts).\n- Tested hardware with a report, or at least battery health stated.\n- Cleaned inside and out, with worn parts (keyboard, battery, charger) replaced and noted.\n- No BIOS password, and **not still enrolled in a previous company's management** (a work-account sign-in screen at setup is a red flag).\n- The serial number in the BIOS matches the sticker.\n- A written warranty."
+      },
+      {
+        "heading": "Checking a refurbished ThinkPad, Latitude or EliteBook",
+        "body": "- **All:** run `powercfg /batteryreport` for battery health, test every key, port, the webcam and Wi-Fi, and open and close the lid to feel the hinges.\n- **ThinkPad:** check the keyboard and TrackPoint, and Lenovo's warranty lookup with the serial number; Lenovo Diagnostics or Vantage for hardware tests.\n- **Dell Latitude:** run the built-in diagnostics (press F12 at startup → Diagnostics) and check the service tag on Dell's support site.\n- **HP EliteBook:** run HP PC Hardware Diagnostics (F2 at startup) and check the serial on HP's warranty page.\n\nAll three lines are built for business use and generally hold up well when refurbished properly; condition and battery matter more than the brand."
       }
     ],
     "faq": [
@@ -317,6 +392,34 @@
       {
         "question": "Can I buy a refurbished laptop for professional work?",
         "answer": "Yes: 10th-gen or newer business laptops and workstations (ZBook, Precision, ThinkPad P) handle professional work; match the RAM and GPU to your software."
+      },
+      {
+        "question": "What does Grade A mean when buying a refurbished laptop?",
+        "answer": "Light cosmetic wear only and fully working; grades describe appearance, and sellers define them differently, so ask."
+      },
+      {
+        "question": "What is the difference between Grade A, B and C refurbished laptops?",
+        "answer": "A: light marks; B: visible scratches or scuffs; C: heavy wear. All should work fully."
+      },
+      {
+        "question": "How can I identify a professionally refurbished laptop?",
+        "answer": "Clean genuine Windows, test report and battery health, cleaned with worn parts replaced, no BIOS password or company management lock, and a written warranty."
+      },
+      {
+        "question": "Are refurbished Dell Latitude laptops reliable?",
+        "answer": "Generally yes when properly refurbished: they're built for business use. Check battery health, run Dell's diagnostics and get a warranty."
+      },
+      {
+        "question": "Is a refurbished HP EliteBook worth buying?",
+        "answer": "Usually yes: business build, good keyboards and parts availability. Check battery health and run HP's diagnostics."
+      },
+      {
+        "question": "How do I check the battery condition of a refurbished laptop?",
+        "answer": "Run 'powercfg /batteryreport' in Command Prompt and compare full charge capacity with design capacity; above 80% is good."
+      },
+      {
+        "question": "How do I avoid buying a faulty or misrepresented refurbished laptop?",
+        "answer": "Buy from a shop with a physical address, test it before paying, check battery health and the serial number, and get the condition and warranty in writing."
       }
     ]
   },
@@ -347,6 +450,30 @@
       {
         "heading": "Can a broken laptop screen be replaced?",
         "body": "Yes: screens are replaceable on almost all laptops. The panel must match (size, resolution, connector, touch or not). On many 2-in-1s and MacBooks, the screen is a full assembly and costs more. A technician can confirm the exact part."
+      },
+      {
+        "heading": "What does 100% sRGB mean?",
+        "body": "sRGB is the standard colour range for websites and most photos. A screen covering about 100% of it shows colours accurately enough for photo editing, design and web work; budget screens often cover around 60% (sometimes listed as \"45% NTSC\"), so colours look washed out. Video and print professionals may need wider DCI-P3 or Adobe RGB coverage and calibration."
+      },
+      {
+        "heading": "16:10 vs 16:9 screens",
+        "body": "A 16:10 screen is slightly taller than 16:9: roughly 10% more vertical space, so you see more lines of a document, spreadsheet or code. It's increasingly common on newer business laptops. 16:9 suits video; for work, 16:10 is the better shape."
+      },
+      {
+        "heading": "Is a 2K (QHD) screen worth it?",
+        "body": "On 14–16-inch laptops, 2K (2560 × 1440 or 2560 × 1600) makes text and photos sharper and gives more working space at the right scaling; it costs some battery life. Full HD is enough for most office work; 2K is worth it for design, photo work and long reading sessions."
+      },
+      {
+        "heading": "Laptops for long working hours and less eye strain",
+        "body": "- A bright (300+ nits), **matte anti-glare** screen; glossy screens reflect office lights.\n- Flicker-free backlight; avoid very low brightness on screens that flicker when dimmed.\n- Night light (Settings → System → Display) in the evening, and larger text scaling.\n- A comfortable keyboard, palm rest and a laptop stand with external keyboard and mouse.\n- The 20-20-20 habit: every 20 minutes, look 20 feet (6 m) away for 20 seconds.\n\nBusiness laptops (ThinkPad, Latitude, EliteBook) usually have the best keyboards and matte screens."
+      },
+      {
+        "heading": "Laptops for people with visual accessibility needs",
+        "body": "Look for a larger (15.6–16-inch) bright screen with good contrast, high resolution so text stays sharp when enlarged, a backlit keyboard with clear legends, and good speakers for screen readers. Windows 11 includes Magnifier, Narrator, text size and contrast themes, Live Captions and Voice access (Settings → Accessibility); macOS has VoiceOver and Zoom. Try the laptop's screen and keyboard in person where possible."
+      },
+      {
+        "heading": "Is a touchscreen useful for business?",
+        "body": "For signing documents, annotating PDFs, presentations and using the laptop as a tablet (2-in-1), yes. For mostly typing work, a matte non-touch screen gives less glare and slightly better battery life. See [touchscreen laptops](https://www.ecbtechkenya.com/learn/touchscreen-laptop-worth-it-kenya)."
       }
     ],
     "faq": [
@@ -361,6 +488,30 @@
       {
         "question": "How much does laptop screen replacement cost in Kenya?",
         "answer": "It depends on the model and panel (size, resolution, touch, OLED), so get a quote for your exact laptop; we don't publish a single price because it varies widely."
+      },
+      {
+        "question": "Is a 2K laptop display worth buying?",
+        "answer": "Worth it for design, photo work and long reading; Full HD is enough for most office work."
+      },
+      {
+        "question": "What does 100% sRGB mean on a laptop display?",
+        "answer": "The screen covers the full standard colour range used for web and photos, so colours are accurate enough for photo and design work."
+      },
+      {
+        "question": "Is a 16:10 display better than a 16:9 laptop screen?",
+        "answer": "For work, yes: about 10% more vertical space for documents and code."
+      },
+      {
+        "question": "What display features help reduce eye strain?",
+        "answer": "A bright matte anti-glare screen, flicker-free backlight, night light, larger text and regular breaks."
+      },
+      {
+        "question": "Is a 120Hz laptop screen necessary for professional work?",
+        "answer": "No: it makes scrolling smoother and helps gaming, but 60 Hz is fine for office and design work."
+      },
+      {
+        "question": "What is the best laptop screen size for productivity?",
+        "answer": "14-inch for portability with an external monitor at the desk; 15.6–16-inch if it is your only screen."
       }
     ]
   },
@@ -387,7 +538,24 @@
     ]
   },
   "/learn/laptops-for-small-business-kenya": {
-    "sections": [],
+    "sections": [
+      {
+        "heading": "How many laptops should a growing business buy?",
+        "body": "One for each employee who needs one, plus hires planned in the next 6–12 months, plus spares: about one spare for every 10–20 laptops (at least one for a small team). Buying in two or three batches spreads cost and lets you keep the same model if it stays available."
+      },
+      {
+        "heading": "Managing laptop inventory and maintenance",
+        "body": "Keep an asset register: asset tag, serial number, model, user, purchase date, warranty end, condition. Schedule updates monthly, battery checks and an internal clean yearly, and log every fault. Collect laptops and chargers when staff leave. Details in the [procurement guide](https://www.ecbtechkenya.com/learn/business-laptop-procurement-kenya)."
+      },
+      {
+        "heading": "Accessories to give employees",
+        "body": "- Charger (a spare for staff who travel) and a padded bag.\n- Mouse and a headset for calls.\n- Desk staff: a dock or USB-C hub, an external monitor and keyboard.\n- Privacy screens for staff handling sensitive data in public.\n- A UPS at key desks for power cuts."
+      },
+      {
+        "heading": "Identical laptops for everyone, or different models by role?",
+        "body": "Standardise on one or two model families with role-based configurations: the same model with 8 or 16 GB for general staff, a more powerful configuration or workstation for design and engineering, and a lighter model for travellers. That keeps chargers, docks and support simple while fitting each job."
+      }
+    ],
     "faq": [
       {
         "question": "Can a laptop run Microsoft Teams smoothly?",
@@ -396,6 +564,26 @@
       {
         "question": "Which laptop is best for Zoom meetings?",
         "answer": "Any 8th-gen or newer Core i5 with 8 GB RAM, plus a working webcam and microphone (1080p webcams look sharper) and stable internet."
+      },
+      {
+        "question": "How many laptops should a growing business purchase?",
+        "answer": "One per employee who needs one, plus planned hires and about one spare per 10–20 laptops."
+      },
+      {
+        "question": "Is it better for a business to buy identical laptops for all employees?",
+        "answer": "Standardise on one or two model families with role-based configurations rather than one identical spec for everyone."
+      },
+      {
+        "question": "What accessories should a business provide with employee laptops?",
+        "answer": "Charger, bag, mouse and headset; a dock, monitor and keyboard for desk staff; privacy screens and UPS where needed."
+      },
+      {
+        "question": "How do companies manage laptop inventory and maintenance?",
+        "answer": "An asset register with serials, users and warranty dates, scheduled updates and cleaning, a fault log, and collecting laptops when staff leave."
+      },
+      {
+        "question": "Which laptops are best for employees working remotely?",
+        "answer": "Light business laptops with good webcams and microphones, long battery life, Windows 11 Pro and encryption."
       }
     ]
   },
@@ -424,6 +612,46 @@
       {
         "heading": "Budgeting for laptop replacement",
         "body": "Divide the expected cost of each laptop by its planned life (e.g. KSh 50,000 over 4 years ≈ KSh 12,500 a year per employee) and set that aside annually; stagger replacements so about a quarter of the fleet is renewed each year, and add repairs, batteries and spares (one per 10–20 laptops)."
+      },
+      {
+        "heading": "Managing software licences",
+        "body": "Keep a register of every licence (product, licence type, number of seats, renewal date, who uses it). Know the models: Microsoft 365 is licensed per user (installable on up to five PCs or Macs per user), while the Windows licence that ships with a laptop stays with that laptop. Remove licences when staff leave, track renewals to avoid lapses, and avoid unlicensed software: it carries legal risk and is a common source of malware."
+      },
+      {
+        "heading": "An employee laptop security policy",
+        "body": "Cover: acceptable use; screen lock and strong passwords with two-step sign-in; full-disk encryption; automatic updates; no admin rights for daily use; approved software only; VPN on public Wi-Fi; where files must be stored (company cloud, not only the laptop); reporting loss or theft within hours; travel rules; and returning and wiping laptops when people leave. Have staff sign it and review it yearly."
+      },
+      {
+        "heading": "Calculating the cost of laptop downtime",
+        "body": "Downtime cost ≈ (employee cost per hour + lost revenue per hour) × hours without a working laptop + repair cost. Example (illustrative): an employee costing KSh 120,000 a month works about 176 hours, roughly KSh 680 an hour; two days without a laptop (16 hours) is about KSh 11,000 of paid time before any lost sales. That is why keeping a spare laptop or a fast replacement arrangement usually pays for itself."
+      },
+      {
+        "heading": "A standard laptop setup for a 50-person company",
+        "body": "- **General staff (most people):** 14-inch business laptop, Core i5 or Ryzen 5 (recent generation), 16 GB RAM, 256–512 GB SSD, Windows 11 Pro.\n- **Finance and analysts:** the same with 16 GB and a 512 GB SSD, plus an external monitor and number-pad keyboard.\n- **Designers or engineers:** workstation laptops with 32 GB RAM and dedicated graphics.\n- **Managers who travel:** a lighter 13–14-inch model.\n- **Spares:** 3–5 laptops (5–10% of the fleet).\n- **Same model family** across roles where possible, with matching chargers and docks.\n\nIf the company will manage laptops centrally, budget for Microsoft 365 Business Premium (Intune and Autopilot)."
+      },
+      {
+        "heading": "Planning a three-year refresh cycle",
+        "body": "1. List every laptop with its purchase date, model and condition.\n2. Replace about a third of the fleet each year, oldest and most faulty first, so cost is spread evenly.\n3. Budget = fleet value ÷ 3 per year, plus batteries and repairs.\n4. Pass still-good older laptops to lighter roles, then wipe and dispose of them securely.\n5. Match the cycle to warranty length where you can."
+      },
+      {
+        "heading": "Securely disposing of old company laptops",
+        "body": "Before a laptop is sold, donated or recycled: back up and transfer its data; remove it from Intune/Autopilot and Find my device; with BitLocker on, use Reset this PC → Remove everything with **Clean data** on, or the maker's secure-erase tool in the BIOS (HP Secure Erase, Dell Data Wipe, Lenovo's secure wipe); record the serial number and how it was wiped (NIST SP 800-88 is a common standard). Drives that don't work should be physically destroyed. Recycle through a NEMA-licensed e-waste handler."
+      },
+      {
+        "heading": "A laptop disaster recovery plan",
+        "body": "Include: an up-to-date laptop inventory; files kept in company cloud storage plus a 3-2-1 backup; where BitLocker recovery keys are stored; spare laptops and how fast a replacement is ready; standard setup steps (or Autopilot); who to call (IT, supplier, insurer); steps for theft and ransomware; UPS and backup internet for key staff; and a test restore at least twice a year."
+      },
+      {
+        "heading": "Choosing a long-term laptop supplier in Kenya",
+        "body": "Look for: a physical shop you can visit; the ability to supply the same model in quantity over time; written warranty terms and a clear process for faults; proper tax invoices; invoices listing serial numbers; spare chargers and parts; references from other businesses; and honest condition grading for refurbished stock. ECB Technologies takes business quote requests on WhatsApp (0717 040 531) or at the shop on Moi Avenue; ask us which of these we can provide for your order."
+      },
+      {
+        "heading": "vPro, AMD PRO and Windows Autopilot",
+        "body": "If IT will manage laptops centrally, consider vPro or Ryzen PRO models and Windows 11 Pro so Autopilot and Intune can set laptops up automatically (this needs Microsoft Entra ID P1 and Intune licences). See [Intel vPro vs AMD PRO, SEDs and Autopilot](https://www.ecbtechkenya.com/learn/intel-vpro-vs-amd-pro-business-laptops)."
+      },
+      {
+        "heading": "Before an employee leaves with or returns a laptop",
+        "body": "Collect the laptop, charger and accessories against the asset register; move their files to a manager or shared storage; remove their accounts and two-step sign-in methods, and revoke company app access; remove the laptop from Find my device or company management only after wiping, then reset it (Remove everything) before reassigning. If they keep the laptop as part of their exit, wipe company data first and transfer ownership in writing."
       }
     ],
     "faq": [
@@ -434,6 +662,38 @@
       {
         "question": "Where can companies in Kenya buy laptops in bulk?",
         "answer": "From suppliers that can provide the same model in quantity with invoices listing serial numbers and written warranty terms. ECB Technologies takes quote requests on WhatsApp (0717 040 531) or at the shop on Moi Avenue, Nairobi CBD."
+      },
+      {
+        "question": "How do organisations manage laptop software licences?",
+        "answer": "Keep a licence register with seats and renewal dates, know per-user vs per-device models, remove licences for leavers and avoid unlicensed software."
+      },
+      {
+        "question": "What should a company include in an employee laptop security policy?",
+        "answer": "Screen lock and two-step sign-in, encryption, updates, no admin rights, approved software, VPN, cloud storage of files, loss reporting and returning laptops when leaving."
+      },
+      {
+        "question": "How do businesses calculate laptop downtime costs?",
+        "answer": "Multiply the employee's hourly cost plus lost revenue by the hours without a laptop, then add the repair cost."
+      },
+      {
+        "question": "How should an organisation plan a three-year laptop refresh cycle?",
+        "answer": "Inventory every laptop, replace about a third of the fleet each year, budget the fleet value divided by three, and wipe old laptops securely."
+      },
+      {
+        "question": "How do I securely dispose of an old company laptop?",
+        "answer": "Back up, remove it from management, wipe with Reset 'Remove everything' + Clean data or the maker's secure erase, record the serial, and recycle via a licensed e-waste handler."
+      },
+      {
+        "question": "What should a business laptop disaster recovery plan include?",
+        "answer": "An inventory, cloud storage and 3-2-1 backups, recovery keys, spares, setup steps, contacts, theft and ransomware steps, and regular test restores."
+      },
+      {
+        "question": "What should a business do before employees leave with company laptops?",
+        "answer": "Collect or wipe the laptop, move their files, revoke their accounts and app access, and record it in the asset register."
+      },
+      {
+        "question": "How can I remotely manage and secure company laptops?",
+        "answer": "Use Microsoft Intune (with Windows 11 Pro and Entra ID) for updates, encryption, app installs and remote wipe; Autopilot sets new laptops up automatically."
       }
     ]
   },
@@ -460,6 +720,10 @@
       {
         "heading": "Laptop repairs at ECB Technologies",
         "body": "If these steps don't fix it, ECB Technologies repairs laptops at its shop on Moi Avenue, Nairobi CBD: bring the laptop and charger for a diagnosis and quote, or WhatsApp 0717 040 531 first. See [laptop repair in Nairobi](https://www.ecbtechkenya.com/laptop-repair-nairobi)."
+      },
+      {
+        "heading": "When a BIOS or firmware update helps",
+        "body": "Charging, fan, sleep and dock problems are sometimes fixed by a BIOS or firmware update from the laptop maker (HP Support Assistant, Dell SupportAssist, Lenovo Vantage). Install only updates for your exact model, with the charger connected. Guide: [laptop BIOS, UEFI and firmware](https://www.ecbtechkenya.com/learn/laptop-bios-uefi-and-firmware-guide)."
       }
     ],
     "faq": []
@@ -469,17 +733,552 @@
       {
         "heading": "Laptop repairs at ECB Technologies",
         "body": "If these steps don't fix it, ECB Technologies repairs laptops at its shop on Moi Avenue, Nairobi CBD: bring the laptop and charger for a diagnosis and quote, or WhatsApp 0717 040 531 first. See [laptop repair in Nairobi](https://www.ecbtechkenya.com/laptop-repair-nairobi)."
+      },
+      {
+        "heading": "Does my laptop screen need replacing?",
+        "body": "Likely yes if there are cracks, dark or coloured patches, permanent lines, or a picture that is black while an external monitor works. If the external monitor is also blank, the problem is probably the board or graphics, not the screen. Flickering that changes as you move the lid often means a loose display cable or hinge damage, which is cheaper than a new screen. These are possible causes; a technician confirms the diagnosis."
+      },
+      {
+        "heading": "Laptop turns on but shows no display",
+        "body": "1. Connect an external monitor: if it works, suspect the screen or its cable.\n2. Hard reset: unplug the charger, hold the power button 30 seconds (disconnect the battery if it's removable), then try again.\n3. Listen and look for beep codes or blinking lights: Dell, HP and Lenovo use them to signal memory, graphics or board faults (the maker's support site explains each code).\n4. If RAM is removable, reseat it.\n\nCommon causes: RAM, the screen or cable, a failed BIOS update, or the motherboard."
+      },
+      {
+        "heading": "How to identify faulty RAM",
+        "body": "Signs: random blue screens (often MEMORY_MANAGEMENT), freezes, programs crashing, or no display at power-on with beep codes. Test with **Windows Memory Diagnostic** (run mdsched.exe and restart) or MemTest86 from a USB stick. With two modules, test one at a time to find the bad one. Soldered RAM can't be replaced separately; that becomes a board repair."
+      },
+      {
+        "heading": "Charging IC failures",
+        "body": "The charging circuit controls power from the charger to the battery and board. It can fail after power surges and unstable mains (common during outages and when power returns), non-genuine or wrong-wattage chargers, liquid spills, or a damaged charging port shorting. Symptoms: not charging at all, charging only when the laptop is off, or the charger light going off when connected. A technician tests the charger, port and battery before replacing the chip. A surge protector or UPS reduces the risk."
+      },
+      {
+        "heading": "Can a damaged USB port be repaired?",
+        "body": "Usually yes. First rule out software: try another device, update chipset and USB drivers, and check Device Manager. A physically loose or broken port can be re-soldered or replaced; on some laptops the ports sit on a separate small board that is replaced as a part. USB-C charging ports often need this repair after cables are pulled at an angle."
       }
     ],
-    "faq": []
+    "faq": [
+      {
+        "question": "How do I know whether a laptop screen needs replacement?",
+        "answer": "Cracks, dark patches or lines, or a black screen while an external monitor works suggest the screen; if the external monitor is also blank, suspect the board."
+      },
+      {
+        "question": "What causes a laptop to turn on but show no display?",
+        "answer": "Often RAM, the screen or its cable, a failed BIOS update or the motherboard; test with an external monitor and a hard reset first."
+      },
+      {
+        "question": "How do I identify a faulty laptop RAM module?",
+        "answer": "Run Windows Memory Diagnostic or MemTest86 and test one module at a time; random blue screens are a common sign."
+      },
+      {
+        "question": "What causes laptop charging IC failure?",
+        "answer": "Power surges, non-genuine or wrong chargers, liquid damage and damaged ports; a technician should test the charger, port and battery first."
+      },
+      {
+        "question": "Can a damaged laptop USB port be repaired?",
+        "answer": "Usually yes: by re-soldering or replacing the port, or the small board it sits on."
+      }
+    ]
   },
   "/learn/laptop-maintenance-guide": {
     "sections": [
       {
         "heading": "Laptop repairs at ECB Technologies",
         "body": "If these steps don't fix it, ECB Technologies repairs laptops at its shop on Moi Avenue, Nairobi CBD: bring the laptop and charger for a diagnosis and quote, or WhatsApp 0717 040 531 first. See [laptop repair in Nairobi](https://www.ecbtechkenya.com/laptop-repair-nairobi)."
+      },
+      {
+        "heading": "Thermal paste and internal cleaning",
+        "body": "On laptops older than about 3–5 years that still run hot after cleaning, a technician replacing dried thermal paste often lowers temperatures. Clean vents every few months and the inside about once a year (more often in dusty places). See [thermal throttling and cooling](https://www.ecbtechkenya.com/learn/laptop-overheating-and-thermal-throttling)."
       }
     ],
     "faq": []
+  },
+  "/learn/laptop-wifi-and-internet-guide": {
+    "sections": [
+      {
+        "heading": "Wi-Fi 6E vs Wi-Fi 7",
+        "body": "Wi-Fi 6E is Wi-Fi 6 plus the 6 GHz band, which has more channels and less interference from neighbours. Wi-Fi 7 (802.11be) adds wider 320 MHz channels, faster encoding (4K-QAM) and Multi-Link Operation, which uses several bands at once for speed and stability. Both need **a laptop and a router that support them**; on an older router, a Wi-Fi 7 laptop connects at the router's standard. The 6 GHz band can only be used where the national regulator allows it and the router supports it. A recent processor doesn't mean the laptop has Wi-Fi 7: check its Wi-Fi card. For most home fibre and mobile-data connections in Kenya, Wi-Fi 6 is already faster than the internet line."
+      },
+      {
+        "heading": "How to check which Wi-Fi card your laptop has",
+        "body": "Open Device Manager → Network adapters: the Wi-Fi card is the one with \"Wireless\", \"Wi-Fi\" or \"WLAN\" in its name (e.g. Intel Wi-Fi 6 AX201). For the standards it supports, open Command Prompt and run `netsh wlan show drivers`: \"Radio types supported\" lists 802.11ac (Wi-Fi 5), 802.11ax (Wi-Fi 6/6E) or 802.11be (Wi-Fi 7)."
+      },
+      {
+        "heading": "Can you upgrade a laptop's Wi-Fi card?",
+        "body": "Often, if the card is a removable M.2 module (usually the small 2230 size); on many thin laptops it is soldered to the board. Check the service manual. Some older HP and Lenovo laptops only accept approved cards, and newer cards have requirements: Wi-Fi 6E and 7 need Windows 11 for the 6 GHz band, and some Wi-Fi 7 cards (Intel's BE200, for example) aren't supported on AMD laptops. A USB Wi-Fi adapter is the simpler alternative."
+      },
+      {
+        "heading": "What is MU-MIMO?",
+        "body": "Multi-user MIMO lets a router send data to several devices at the same time instead of one after another, so busy homes and offices stay quicker. Both the router and the laptop's card must support it (Wi-Fi 5 for downloads, Wi-Fi 6 and later for both directions). It helps most when many phones and laptops share one network."
+      },
+      {
+        "heading": "Ethernet adapters: when you need one",
+        "body": "A USB-C or USB-A to Ethernet (RJ45) adapter gives thin laptops without a network port a wired connection: useful for large downloads, video calls on a congested Wi-Fi network, offices that require wired connections, and Wake-on-LAN. Pick a gigabit adapter (or 2.5 Gbps for fast office networks); a USB-C dock usually includes one."
+      },
+      {
+        "heading": "Setting a static IP address on Windows",
+        "body": "Settings → Network & internet → Wi-Fi (or Ethernet) → your network's properties → IP assignment → **Edit** → Manual → IPv4 on, then enter the IP address, subnet prefix length (usually 24), gateway (your router's address) and DNS. Choose an address outside the router's automatic (DHCP) range to avoid conflicts; easier still, reserve an address for the laptop in the router's settings (DHCP reservation)."
+      },
+      {
+        "heading": "Using your laptop as a Wi-Fi hotspot",
+        "body": "Settings → Network & internet → **Mobile hotspot**: choose which connection to share (Ethernet or Wi-Fi), set the network name, password and band, and turn it on. Useful when the laptop has a wired connection and phones need Wi-Fi. Keep it password-protected and switch it off when not needed."
+      },
+      {
+        "heading": "What is Wake-on-LAN?",
+        "body": "Wake-on-LAN starts a sleeping or switched-off computer when it receives a special network message (a \"magic packet\"), so IT can update or reach it remotely. It mainly works over **Ethernet**: turn it on in the BIOS (\"Wake on LAN\") and in Device Manager → network adapter → Power Management and Advanced (\"Wake on Magic Packet\"). Over USB adapters or docks, the dock must support it. Most business laptops support it; many consumer laptops don't."
+      },
+      {
+        "heading": "Network security for business laptops",
+        "body": "- Use WPA3 (or WPA2-AES) with a strong Wi-Fi password, and a separate guest network for visitors.\n- Change the router's default admin password, update its firmware and turn off WPS.\n- Keep Windows Firewall on and set public networks to **Public**.\n- Use a VPN on hotel and café Wi-Fi, and two-step sign-in on company accounts.\n- Larger offices: individual sign-ins to Wi-Fi (WPA2/3-Enterprise) and network monitoring.\n\nMore: [laptop security guide](https://www.ecbtechkenya.com/learn/laptop-security-guide-kenya)."
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is the difference between Wi-Fi 6E and Wi-Fi 7?",
+        "answer": "Wi-Fi 6E adds the 6 GHz band to Wi-Fi 6; Wi-Fi 7 adds wider channels and Multi-Link Operation. Both need a compatible laptop and router."
+      },
+      {
+        "question": "How do I check which Wi-Fi card my laptop has?",
+        "answer": "Device Manager → Network adapters, or run 'netsh wlan show drivers' and read 'Radio types supported'."
+      },
+      {
+        "question": "Can I upgrade my laptop's Wi-Fi card?",
+        "answer": "Often, if it's a removable M.2 card; check the service manual and the new card's requirements, or use a USB Wi-Fi adapter."
+      },
+      {
+        "question": "How do I configure a laptop to use a static IP address?",
+        "answer": "Settings → Network & internet → your connection → IP assignment → Edit → Manual, then enter the address, prefix length, gateway and DNS."
+      },
+      {
+        "question": "Can I use my laptop as a Wi-Fi hotspot?",
+        "answer": "Yes: Settings → Network & internet → Mobile hotspot, choose the connection to share, set a password and turn it on."
+      },
+      {
+        "question": "What is Wake-on-LAN and does my laptop support it?",
+        "answer": "It wakes a computer over the network; most business laptops support it over Ethernet once enabled in the BIOS and adapter settings."
+      }
+    ]
+  },
+  "/learn/laptop-storage-backup-and-recovery": {
+    "sections": [
+      {
+        "heading": "Backup, sync and recovery are different",
+        "body": "**Sync** (OneDrive, Google Drive) keeps the same files on several devices: if a file is deleted or encrypted by ransomware, the change syncs too (version history and the recycle bin help, for a limited time). **Backup** keeps separate copies with history that a mistake can't overwrite. **Recovery** is getting the laptop and data working again: reinstalling Windows, restoring files and apps. Cloud sync alone isn't a complete backup."
+      },
+      {
+        "heading": "What is a recovery partition?",
+        "body": "A small hidden partition holding Windows' recovery tools (the Windows Recovery Environment): startup repair, Reset this PC, and System Restore. Some older laptops also kept a factory image there. Don't delete it to save space; it is what lets the laptop repair itself."
+      },
+      {
+        "heading": "How to create a Windows recovery USB",
+        "body": "Search Start for **Create a recovery drive**, tick \"Back up system files to the recovery drive\", and use a USB stick of at least 16 GB (everything on it is erased). Alternatives: Microsoft's Media Creation Tool (a Windows installer), HP Cloud Recovery Tool, Dell OS Recovery Tool or Lenovo USB Recovery Creator for your exact model."
+      },
+      {
+        "heading": "Recovering files from a laptop that won't boot",
+        "body": "1. Try **Startup Repair** and Safe Mode from the recovery screen.\n2. Boot a Linux live USB and copy files to an external drive.\n3. Remove the SSD and read it from another computer with a USB enclosure (you'll need the BitLocker recovery key if it's encrypted).\n4. If the drive itself is failing (clicking, not detected), stop using it and go to a data-recovery specialist.\n\nRecovery isn't always possible, especially from a failed SSD; that's why backups matter."
+      },
+      {
+        "heading": "Backing up before reinstalling Windows",
+        "body": "- Copy Desktop, Documents, Downloads, Pictures and any project folders to an external drive or the cloud, then open a few files from the backup to check it.\n- Export or sync browser bookmarks and passwords; export email data files (Outlook .pst) if you use local email.\n- Note your software and licence keys, and save the BitLocker recovery key.\n- Sign out of accounts with device limits (Adobe, Microsoft 365 if needed)."
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is a recovery partition on a laptop?",
+        "answer": "A hidden partition with Windows' recovery tools (startup repair, Reset this PC); don't delete it."
+      },
+      {
+        "question": "How do I create a Windows recovery USB drive?",
+        "answer": "Search 'Create a recovery drive', tick 'Back up system files' and use a USB stick of at least 16 GB."
+      },
+      {
+        "question": "Can I recover files from a laptop that no longer boots?",
+        "answer": "Often: copy them using a Linux live USB or by connecting the SSD to another computer; failing drives need a data-recovery specialist, and recovery isn't guaranteed."
+      },
+      {
+        "question": "How do I back up a laptop before reinstalling Windows?",
+        "answer": "Copy your folders to an external drive or cloud, check the copies open, export bookmarks and email files, and save licence keys and the BitLocker recovery key."
+      }
+    ]
+  },
+  "/learn/laptop-security-guide-kenya": {
+    "sections": [
+      {
+        "heading": "Ransomware protection on Windows laptops",
+        "body": "Ransomware encrypts your files and demands payment. Layers that help: keep Windows and apps updated; leave Microsoft Defender on and turn on **Controlled folder access** (Windows Security → Virus & threat protection → Ransomware protection); use a standard (non-admin) account for daily work; block Office macros from the internet; use two-step sign-in; and keep an **offline or versioned backup** so files can be restored without paying. OneDrive's file restore can roll a whole folder back to an earlier date."
+      },
+      {
+        "heading": "If a company laptop is stolen: recovering the employee's data",
+        "body": "1. Restore the employee's files from OneDrive/SharePoint or the company backup onto a replacement laptop.\n2. Lock or wipe the stolen laptop remotely (Microsoft Intune, or Find my device) and reset the employee's passwords; sign them out of all sessions.\n3. With BitLocker on, the data on the drive can't be read without the key.\n4. Report the theft to the police and get an OB number for insurance.\n5. If personal data may be exposed, assess your duty under Kenya's Data Protection Act 2019 to notify the Office of the Data Protection Commissioner (within 72 hours of becoming aware of a breach) and affected people."
+      },
+      {
+        "heading": "Firmware security and self-encrypting drives",
+        "body": "Security also lives below Windows: keep the BIOS and firmware updated from the maker (security fixes are marked Critical or Urgent), and know that self-encrypting drives encrypt in hardware while BitLocker now uses software encryption by default. Read more: [BIOS and firmware guide](https://www.ecbtechkenya.com/learn/laptop-bios-uefi-and-firmware-guide) and [vPro, AMD PRO and self-encrypting drives](https://www.ecbtechkenya.com/learn/intel-vpro-vs-amd-pro-business-laptops)."
+      },
+      {
+        "heading": "What is TPM 2.0?",
+        "body": "A Trusted Platform Module is a security chip (or secure firmware in the processor) that stores encryption keys and checks the laptop hasn't been tampered with at startup. BitLocker, Windows Hello and many company security tools rely on it, and Windows 11 requires it. Check: press Windows + R, run tpm.msc."
+      },
+      {
+        "heading": "Windows Hello, fingerprints and passwords",
+        "body": "A password can be phished or reused on a hacked site and works from anywhere. Windows Hello (PIN, fingerprint or face) only unlocks that one laptop, and its keys are protected by the TPM, so a stolen PIN is useless without the device. A fingerprint reader mainly adds convenience, which makes people lock their laptops more often; it's not a substitute for two-step sign-in on online accounts. Passkeys extend this to websites."
+      },
+      {
+        "heading": "Buying a laptop for confidential information",
+        "body": "Look for: TPM 2.0 and Windows 11 Pro (BitLocker); fingerprint or IR camera; a webcam privacy shutter and optionally a privacy screen; a BIOS administrator password; firmware protection (HP Sure Start, Dell SafeBIOS, Lenovo ThinkShield); vPro or Ryzen PRO if IT will manage it; and a genuine, clean Windows installation. Business lines (EliteBook, Latitude, ThinkPad) include most of these."
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is ransomware protection on Windows laptops?",
+        "answer": "Defender's Controlled folder access, regular updates, a non-admin account, blocked macros, two-step sign-in and an offline or versioned backup."
+      },
+      {
+        "question": "How can a business recover employee data after a laptop is stolen?",
+        "answer": "Restore from OneDrive/SharePoint or backup, wipe the laptop remotely, reset passwords, report to the police, and assess Data Protection Act notification."
+      },
+      {
+        "question": "How do I encrypt an entire laptop hard drive?",
+        "answer": "Turn on BitLocker (Windows Pro) or Device encryption (Settings → Privacy & security), and save the recovery key somewhere safe."
+      },
+      {
+        "question": "What is TPM 2.0 and why does a laptop need it?",
+        "answer": "A security chip that protects encryption keys and checks startup integrity; BitLocker and Windows Hello use it and Windows 11 requires it."
+      },
+      {
+        "question": "Is a laptop with a fingerprint reader more secure?",
+        "answer": "It's more convenient and encourages locking the laptop; the key benefit is Windows Hello, which ties sign-in to the device."
+      },
+      {
+        "question": "What is the difference between Windows Hello and a normal password?",
+        "answer": "A Windows Hello PIN or biometric works only on that laptop and is protected by the TPM; a password works anywhere if stolen."
+      },
+      {
+        "question": "Which laptops offer the best security features for businesses?",
+        "answer": "Business lines such as EliteBook, Latitude and ThinkPad with TPM 2.0, Windows 11 Pro, biometrics and firmware protection; vPro or Ryzen PRO for managed fleets."
+      }
+    ]
+  },
+  "/learn/best-laptop-for-your-profession-kenya": {
+    "sections": [
+      {
+        "heading": "Healthcare administration and medical professionals",
+        "body": "Electronic medical records and hospital systems are mostly web-based, so reliability and security matter more than speed: a 14-inch business laptop with a Core i5 or Ryzen 5 (10th gen or newer), 16 GB RAM, Windows 11 Pro with BitLocker, a fingerprint or IR camera for quick secure sign-in, and good battery life for ward rounds. A privacy screen helps at reception desks. Health data is sensitive personal data under Kenya's Data Protection Act, so encryption and screen locks are essential."
+      },
+      {
+        "heading": "Quantity surveyors",
+        "body": "Estimating and take-off software (CostX and similar), large Excel workbooks and PDF drawings: 16 GB RAM, a recent Core i5/i7 or Ryzen 5/7, a 512 GB SSD, and a large screen or external monitor. If you work with 3D BIM models, a dedicated graphics card helps; check your software's published requirements."
+      },
+      {
+        "heading": "Accountants using ERP systems",
+        "body": "ERP systems (SAP Business One, Microsoft Dynamics, Sage, Odoo and others) run either in the browser or as a desktop client connecting to a server, often over VPN. Plan for 16 GB RAM (ERP client, Excel, Teams and a browser together), a fast SSD, a full keyboard with a number pad, Windows 11 Pro, and Ethernet or reliable Wi-Fi. Check whether your ERP's desktop client is Windows-only before considering a MacBook."
+      },
+      {
+        "heading": "Logistics and supply chain professionals",
+        "body": "Transport and warehouse systems are mostly web dashboards plus Excel and email: a durable 14-inch business laptop with 8–16 GB RAM, long battery life, a bright screen for warehouses, and both USB-A and USB-C for scanners and printers. Staff on the road benefit from a lighter model and a mobile hotspot plan."
+      },
+      {
+        "heading": "University lecturers",
+        "body": "Presentations, a learning management system, video calls and marking: a Core i5 with 16 GB RAM, a good webcam and microphones, HDMI for lecture-hall projectors, and long battery life. A 2-in-1 with a pen makes annotating slides and scripts easier. See the [online teaching setup](https://www.ecbtechkenya.com/learn/laptop-webcam-microphone-and-audio-guide)."
+      },
+      {
+        "heading": "Online content creators",
+        "body": "Video editors need a dedicated graphics card or a MacBook Pro, 16–32 GB RAM, a 1 TB SSD and a colour-accurate screen; photographers and social-media creators can manage with a strong integrated-graphics laptop and 16 GB. Details: [video and photo editing requirements](https://www.ecbtechkenya.com/learn/laptop-requirements-video-photo-editing-3d)."
+      },
+      {
+        "heading": "Financial traders",
+        "body": "Trading platforms (MetaTrader, broker platforms, TradingView in the browser) are light; what matters is several screens, a stable connection and power. Choose 16 GB RAM, ports or a dock for two or three monitors, an Ethernet connection, a UPS for power cuts and a backup internet line (mobile hotspot)."
+      },
+      {
+        "heading": "Data science students",
+        "body": "Python, Jupyter, pandas and SQL: 16 GB RAM (32 GB for large datasets), a recent quad-core processor and a 512 GB SSD. Deep learning training is best done on cloud GPUs (Google Colab, Kaggle) unless you have an NVIDIA RTX laptop for CUDA. More: [Python and machine learning laptops](https://www.ecbtechkenya.com/learn/laptops-for-engineering-data-and-programming-software)."
+      },
+      {
+        "heading": "Construction project managers",
+        "body": "Scheduling software (Microsoft Project, Primavera P6, both Windows), PDF drawings, Excel and site photos: a 14- or 15.6-inch business laptop with 16 GB RAM, a bright screen for site offices, a durable build and a spare charger; keep files in the cloud in case the laptop is damaged on site."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which laptop is best for medical professionals and healthcare administration?",
+        "answer": "A secure 14-inch business laptop with 16 GB RAM, Windows 11 Pro with BitLocker, fingerprint or face sign-in and long battery life."
+      },
+      {
+        "question": "What laptop specifications are suitable for law firms?",
+        "answer": "Core i5/Ryzen 5 or better, 16 GB RAM, 512 GB SSD, Windows 11 Pro with BitLocker, a comfortable keyboard and an external monitor for document review."
+      },
+      {
+        "question": "What laptop is suitable for accountants using ERP systems?",
+        "answer": "16 GB RAM, a fast SSD, a number-pad keyboard and Windows 11 Pro; check whether the ERP client is Windows-only."
+      },
+      {
+        "question": "Which laptops are best for data science students?",
+        "answer": "16 GB RAM (32 GB for large datasets), a recent quad-core processor and 512 GB SSD; use cloud GPUs for deep learning."
+      },
+      {
+        "question": "What laptop is suitable for financial traders?",
+        "answer": "16 GB RAM with ports or a dock for several monitors, Ethernet, a UPS and a backup internet connection."
+      }
+    ]
+  },
+  "/laptop-repair-nairobi": {
+    "sections": [
+      {
+        "heading": "Is it worth replacing a laptop keyboard?",
+        "body": "Usually, on business laptops: the keyboard is a separate part on most ThinkPads, Latitudes and EliteBooks. On many consumer laptops the keyboard is fixed to the top cover, so the whole cover is replaced, which costs more. If only a few keys fail and the laptop is otherwise sound, an external keyboard is the cheapest stop-gap."
+      },
+      {
+        "heading": "Hinge repairs: what affects the cost",
+        "body": "A hinge job can mean only the hinge, or also the screen's back cover and the mounts that the hinge pulled out of the plastic, which is common when a stiff hinge is ignored. The cost depends on which of these is damaged and on the model's parts, so we quote after inspecting the laptop. Fix a stiff or cracking hinge early: it usually gets worse and can damage the screen cable."
+      },
+      {
+        "heading": "Repairing a laptop more than five years old",
+        "body": "Worth it when the repair is a fraction of the laptop's value and the laptop still does what you need: a battery, SSD, keyboard or charger on a solid business laptop. Think twice when the repair costs half or more of a comparable replacement, when it can't run Windows 11 (8th-gen Intel or newer is needed), or when parts are hard to find. Older laptops often have other worn parts (battery, hinges) waiting to fail."
+      },
+      {
+        "heading": "Comparing repair and replacement costs",
+        "body": "Write down: the repair quote, other repairs it will likely need soon (battery, hinges), and the price of a comparable refurbished laptop with warranty. If the repair plus likely extras approach **half** the replacement price, replacing is usually better value; include the cost of days without a laptop. Ask us for a repair quote and we can also show you current replacement options."
+      },
+      {
+        "heading": "Questions to ask a repair technician",
+        "body": "- What exactly is faulty, and how did you confirm it?\n- Is the part new, refurbished or used, and is it genuine?\n- What warranty is there on the repair?\n- How long will it take, and will my files be kept?\n- If you find another problem, will you call before doing more work?"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is it worth replacing a laptop keyboard?",
+        "answer": "Usually on business laptops where it's a separate part; on consumer laptops the whole top cover may need replacing."
+      },
+      {
+        "question": "How much does laptop hinge repair cost in Kenya?",
+        "answer": "It depends on whether only the hinge or also the back cover and mounts are damaged, and on the model; we quote after inspection."
+      },
+      {
+        "question": "Should I repair a laptop that is more than five years old?",
+        "answer": "Yes for small repairs on a laptop that still meets your needs; consider replacing if the repair approaches half a replacement's price or it can't run Windows 11."
+      },
+      {
+        "question": "How do I compare laptop repair costs with replacement costs?",
+        "answer": "Add the repair quote and likely upcoming repairs; if that nears half the price of a comparable replacement, replacing is usually better value."
+      }
+    ]
+  },
+  "/learn/work-from-home-laptop-setup": {
+    "sections": [
+      {
+        "heading": "Three monitors and Thunderbolt docks",
+        "body": "Whether a laptop can run three external monitors depends on its graphics chip, its display-capable ports and the dock (Thunderbolt, MST or DisplayLink). A USB-C port alone doesn't guarantee video output. Full guide: [USB-C vs Thunderbolt docks and multiple monitors](https://www.ecbtechkenya.com/learn/usb-c-thunderbolt-docks-and-multiple-monitors)."
+      }
+    ],
+    "faq": []
+  },
+  "/learn/laptop-ports-explained": {
+    "sections": [
+      {
+        "heading": "Thunderbolt 4, Thunderbolt 5 and DisplayPort Alt Mode",
+        "body": "Thunderbolt 4 guarantees 40 Gbps, two 4K displays and dock charging; Thunderbolt 5 doubles that for very demanding setups. DisplayPort Alt Mode is what lets a USB-C port output video, and not every USB-C port has it. More: [docks, monitors, MST and KVM switches](https://www.ecbtechkenya.com/learn/usb-c-thunderbolt-docks-and-multiple-monitors)."
+      }
+    ],
+    "faq": []
+  },
+  "/learn/laptops-for-engineering-data-and-programming-software": {
+    "sections": [
+      {
+        "heading": "Linux and dual booting for developers",
+        "body": "Many developers run Ubuntu, either through WSL inside Windows 11, by dual booting, or as the only system. Business laptops from Lenovo, Dell and HP have the best Linux support; check the exact model on Ubuntu's certified list. See [laptops for Linux](https://www.ecbtechkenya.com/learn/linux-laptops-kenya)."
+      }
+    ],
+    "faq": []
+  },
+  "/learn/business-vs-consumer-laptops": {
+    "sections": [
+      {
+        "heading": "vPro and AMD PRO processors",
+        "body": "Many business laptops use Intel vPro or AMD Ryzen PRO processors, which add remote management and hardware security for IT teams at the same everyday speed. Whether you need them: [Intel vPro vs AMD PRO](https://www.ecbtechkenya.com/learn/intel-vpro-vs-amd-pro-business-laptops)."
+      }
+    ],
+    "faq": []
+  },
+  "/learn/best-value-laptops-kenya": {
+    "sections": [
+      {
+        "heading": "Long-term value: cost per year",
+        "body": "Work out what a laptop really costs: (price + repairs you expect, such as a battery after 2–4 years − what you could sell it for later) ÷ years you'll use it. Example (illustrative): a KSh 45,000 laptop used for 2 years costs about KSh 22,500 a year; a KSh 80,000 laptop used for 5 years, with a KSh 6,000 battery and sold for KSh 15,000, costs about KSh 14,000 a year. A laptop that lasts longer is often cheaper per year even when it costs more up front."
+      },
+      {
+        "heading": "What a laptop costs to keep running",
+        "body": "Budget for: an internal clean every year or so; a new battery after roughly 2–4 years of daily use; a spare or replacement charger; antivirus only if you need more than Microsoft Defender; and Microsoft 365 if you use it. Business laptops have widely available parts, which keeps repairs cheaper. Ask us for current prices on batteries, chargers and servicing for your model."
+      },
+      {
+        "heading": "Better specs or a newer processor?",
+        "body": "For the same money, a newer processor generation usually matters more than a slightly faster older one: it brings Windows 11 support (8th-gen Intel or newer), better battery life, faster graphics and longer security updates. But 16 GB RAM and an SSD matter more than a small processor upgrade. Good balance: the newest generation you can afford **with** 16 GB RAM and a 512 GB SSD."
+      },
+      {
+        "heading": "Is it worth spending more for a laptop that lasts five years?",
+        "body": "Usually yes if you use it daily for work or study: choose 11th-gen Intel / Ryzen 5000 or newer, 16 GB RAM, a 512 GB SSD, a business build and a warranty. Light users who browse and stream can buy cheaper and replace sooner. See [choosing a laptop that will last](https://www.ecbtechkenya.com/learn/laptop-product-families-explained)."
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is the best laptop to buy in Kenya for KSh 40,000?",
+        "answer": "Usually a refurbished business laptop with an 8th-gen or newer Core i5, 8–16 GB RAM and an SSD; see the live list of Core i5 laptops under KSh 40,000 on our site."
+      },
+      {
+        "question": "Is an expensive laptop always better than a budget laptop?",
+        "answer": "No: more money buys build quality, screen, battery and speed you may not need. Match the specs to your work and compare cost per year of use."
+      },
+      {
+        "question": "How much does it cost to maintain a laptop in Kenya?",
+        "answer": "Mainly an occasional clean, a battery every 2–4 years and sometimes a charger; ask for current prices for your model."
+      },
+      {
+        "question": "How do I calculate the long-term value of a laptop?",
+        "answer": "(Price + expected repairs − resale value) ÷ years of use gives the cost per year; compare laptops on that."
+      },
+      {
+        "question": "Is it better to buy a laptop outright or through instalments?",
+        "answer": "Outright is cheapest; instalments help cash flow but compare the total you'll pay with the cash price and check the terms."
+      }
+    ]
+  },
+  "/learn/ai-pc-npu-and-snapdragon-laptops": {
+    "sections": [
+      {
+        "heading": "Are Copilot+ PCs worth buying in Kenya?",
+        "body": "A Copilot+ PC has an NPU of 40+ TOPS, at least 16 GB RAM and 256 GB storage, and gets extra Windows features (such as Live Captions with translation, Windows Studio Effects for the camera, image tools and, as an opt-in, Recall). They are worth it if you are buying a premium new laptop anyway: they also tend to have excellent battery life. They aren't worth stretching a budget for: ChatGPT, Microsoft Copilot in the browser and most AI tools run in the cloud on any laptop with internet."
+      },
+      {
+        "heading": "Can AI laptops run AI offline?",
+        "body": "Some features run on the laptop without internet: camera effects, live captions, some image tools and transcription. You can also run open AI models locally with apps such as LM Studio or Ollama, which use the processor, graphics and NPU; they need 16 GB RAM at minimum and 32 GB for larger models. ChatGPT, Gemini and Microsoft Copilot's main assistant still need an internet connection."
+      },
+      {
+        "heading": "Buy an AI laptop now or wait?",
+        "body": "Buy now if you need a laptop now: an NPU is useful but not essential, and current Core Ultra, Ryzen AI and Snapdragon X laptops are strong all-rounders. Waiting makes sense only if your laptop still works and you specifically want features that need a newer NPU. AI features are becoming standard in new laptops, so a new premium laptop bought today will likely include one anyway."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Are Copilot+ PCs worth buying in Kenya?",
+        "answer": "Yes if you're buying a premium new laptop anyway; not worth stretching a budget for, since most AI tools run in the cloud on any laptop."
+      },
+      {
+        "question": "Can AI laptops run applications locally without an internet connection?",
+        "answer": "Some features and local AI models run offline (with 16–32 GB RAM); ChatGPT and Copilot's main assistant need internet."
+      },
+      {
+        "question": "Should I buy an AI laptop now or wait for newer generations?",
+        "answer": "Buy when you need a laptop; NPUs help but aren't essential, and new premium laptops increasingly include them."
+      },
+      {
+        "question": "Will AI laptops become the standard for professional computing?",
+        "answer": "AI hardware (NPUs) is becoming standard in new laptops, but most professional work still runs on the processor, graphics and memory."
+      }
+    ]
+  },
+  "/learn/laptop-charger-and-battery-guide": {
+    "sections": [
+      {
+        "heading": "Battery capacity vs actual battery life",
+        "body": "Capacity, in watt-hours (Wh), is the size of the tank; battery life depends on how efficiently the laptop uses it: processor efficiency, screen size and brightness, workload and battery health. A 50 Wh ultrabook can outlast a 70 Wh gaming laptop. Manufacturer hours are measured under light tests; expect less with real work and with refurbished batteries (check battery health)."
+      },
+      {
+        "heading": "How many hours should a professional laptop last?",
+        "body": "As a rough guide for office work at moderate brightness: modern business ultrabooks and Snapdragon or Core Ultra laptops often manage a full working day (7–12+ hours); older or refurbished business laptops 3–6 hours depending on battery health; gaming laptops 2–5 hours. For a full day away from power, look for a recent efficient processor and a battery health above 80%."
+      },
+      {
+        "heading": "Does a more powerful laptop use more electricity?",
+        "body": "Under heavy load, yes; at light work, modern chips idle efficiently. Typical use: office laptops draw roughly 15–45 W while working (their chargers are usually 45–65 W); gaming laptops 100–230 W under load. Example (illustrative): 30 W for 8 hours is 0.24 kWh a day; check your KPLC tariff for the cost per kWh. A laptop uses far less power than a desktop with a monitor."
+      },
+      {
+        "heading": "USB-C charging and Power Delivery",
+        "body": "USB Power Delivery (PD) lets a USB-C charger and laptop agree on voltage and power, up to 100 W (and 240 W with the newest standard). Benefits: one charger for laptop and phone, chargers from other brands working, and charging from docks and USB-C monitors. The laptop's port must support charging, and the charger must have enough wattage: a 30 W phone charger charges a 65 W laptop slowly or not at all. Traditional barrel chargers aren't worse, just less flexible."
+      },
+      {
+        "heading": "Working through frequent power outages",
+        "body": "- A laptop with a healthy battery (80%+) and an efficient processor.\n- A **UPS** for the router and any desk monitor or desktop, so Wi-Fi stays up.\n- A USB-C PD power bank (65–100 W) if the laptop charges over USB-C.\n- Save work to the cloud so a sudden shutdown loses nothing.\n- A surge protector to protect the charger when power returns.\n\nUPS units are in our [accessories](https://www.ecbtechkenya.com/category/Computing-Accessories)."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which laptops have the best battery efficiency?",
+        "answer": "Recent Snapdragon X, Intel Core Ultra and AMD Ryzen AI laptops and MacBooks with Apple silicon lead; older refurbished models depend on battery health."
+      },
+      {
+        "question": "What is USB-C Power Delivery in laptops?",
+        "answer": "A standard that lets USB-C chargers and laptops agree on power (up to 100 W, 240 W on the newest), so one charger can serve several devices."
+      },
+      {
+        "question": "Are USB-C charging laptops better than traditional charging laptops?",
+        "answer": "More flexible (shared chargers, docks, power banks), but not more powerful; the laptop and charger wattage must match."
+      },
+      {
+        "question": "Which laptop is best for working during frequent power outages?",
+        "answer": "An efficient laptop with a healthy battery, plus a UPS for the router and a USB-C power bank if supported."
+      },
+      {
+        "question": "Does keeping a laptop plugged in damage its battery?",
+        "answer": "Constant 100% charge and heat age batteries faster; use the maker's battery-care setting to cap charging at about 80% if you're usually plugged in."
+      }
+    ]
+  },
+  "/learn/laptop-product-families-explained": {
+    "sections": [
+      {
+        "heading": "Which brands are most reliable long term?",
+        "body": "Reliability depends more on the product line than the brand. Business lines (Lenovo ThinkPad, Dell Latitude and Precision, HP EliteBook and ZBook) are built and tested for daily use, have service manuals and spare parts, and usually outlast consumer lines from the same makers. Apple MacBooks are also long-lived but expensive to repair. We don't publish failure-rate statistics; condition and care matter as much as the brand."
+      },
+      {
+        "heading": "ThinkPad T series vs L series",
+        "body": "The **T series** is Lenovo's main premium business line: better materials, screens and keyboards, more configurations, and thinner (T14s) options. The **L series** is the budget business line: sturdy, but thicker and heavier, with fewer premium features. For the same generation, T is better; an L series can be the better value when budget is tight."
+      },
+      {
+        "heading": "Best keyboards for typing",
+        "body": "ThinkPads are widely regarded as having the best laptop keyboards (deep travel, sculpted keys, TrackPoint). Dell Latitude and HP EliteBook keyboards are also comfortable; budget consumer laptops tend to feel shallow. Try typing on one in person: preference matters."
+      },
+      {
+        "heading": "Easiest laptops to upgrade and repair",
+        "body": "Business models with service manuals, RAM in removable slots, M.2 SSD slots and screw-held parts: ThinkPad T and L, Latitude 5000/7000 and EliteBook 600/800 series (especially older generations). Thin and premium models increasingly solder RAM and glue batteries. Check the service manual for your exact model before buying if upgrading matters to you."
+      },
+      {
+        "heading": "Business laptop or workstation?",
+        "body": "Choose a **workstation** (ZBook, Precision, ThinkPad P) if your software is certified for or needs professional graphics: CAD assemblies, 3D, simulation, large data or video. Choose a **business laptop** for office, finance, web and development work: lighter, cheaper and better battery life."
+      },
+      {
+        "heading": "Comparing two laptops at a similar price",
+        "body": "Check in this order: 1) processor generation (8th-gen Intel or newer for Windows 11, newer is better); 2) RAM (16 GB beats 8 GB); 3) SSD size; 4) screen (Full HD IPS); 5) battery health; 6) condition and warranty; 7) ports and weight for how you'll use it."
+      },
+      {
+        "heading": "Choosing a laptop that stays useful for five years",
+        "body": "11th-gen Intel, Ryzen 5000 or newer; 16 GB RAM (upgradeable if possible); 512 GB SSD; a business-grade build; Windows 11 support; a healthy battery and a warranty. Add an external monitor and a new battery mid-life to stretch it further."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which laptop brands offer the best long-term reliability?",
+        "answer": "Business lines from Lenovo, Dell and HP (ThinkPad, Latitude, EliteBook, Precision, ZBook) generally outlast consumer lines; condition and care matter as much as the brand."
+      },
+      {
+        "question": "Is Lenovo ThinkPad T series better than L series?",
+        "answer": "Yes for build, screen and keyboard; the L series is the cheaper, heavier business option."
+      },
+      {
+        "question": "Which laptop brand offers the best keyboard and typing experience?",
+        "answer": "ThinkPads are widely rated best; Latitude and EliteBook keyboards are also good."
+      },
+      {
+        "question": "Which laptops are easiest to upgrade and repair?",
+        "answer": "Business models with removable RAM, M.2 slots and service manuals, such as ThinkPad T/L, Latitude 5000/7000 and EliteBook 600/800."
+      },
+      {
+        "question": "How do I choose between a business laptop and a workstation?",
+        "answer": "Workstation for CAD, 3D, simulation and heavy video; business laptop for office, finance and development work."
+      },
+      {
+        "question": "What should I prioritise when comparing two laptops with similar prices?",
+        "answer": "Processor generation, RAM, SSD, screen, battery health, condition and warranty, then ports and weight."
+      },
+      {
+        "question": "How do I choose a laptop that will remain useful for the next five years?",
+        "answer": "11th-gen Intel/Ryzen 5000 or newer, 16 GB RAM, 512 GB SSD, business build, Windows 11 support and a warranty."
+      }
+    ]
   }
 }
