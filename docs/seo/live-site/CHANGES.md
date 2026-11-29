@@ -1395,3 +1395,17 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   phones. The Worker holds the rotation until the first scroll/tap/key.
 - Throttled phone test (Moto G4, slow 4G, 4x CPU): FCP 3.1 s -> 1.3–1.7 s,
   LCP ~9 s -> 2.0–2.2 s, no render-blocking stylesheets.
+
+## 2026-11-29: agent discovery (agent-api.js, Worker v133)
+- /.well-known/api-catalog (RFC 9727, application/linkset+json): one API
+  (anchor /api) with service-desc /api/openapi.json (OpenAPI 3.1 for the real
+  read-only endpoints: /api/md/_catalog, /item/{slug}.md, /guides/pages.json,
+  /llms.txt, /llms-full.txt, /api/health), service-doc /api/docs and
+  /llms.txt, status /api/health (live product count; 503 if the catalogue is
+  short). Served on www and the bare domain.
+- /auth.md: anonymous public read-only access only; no registration, keys or
+  OAuth; agents must not create accounts or order on a person's behalf.
+- isitagentready.com scan: discovery.apiCatalog pass. discovery.authMd fails
+  ("does not describe agent registration") because the shop has no agent
+  registration; not faked. Other failing checks (MCP card, A2A, OAuth, DNS-AID,
+  WebMCP) are not set up.

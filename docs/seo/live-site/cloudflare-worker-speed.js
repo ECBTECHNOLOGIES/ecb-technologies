@@ -47,6 +47,7 @@ import { REDIRECTS, CATEGORIES, CATEGORY_OF, slugBase } from "./catalog-map.js";
 import { DUPE_REDIRECTS } from "./dupes.js";
 import { SLUG_RENAMES } from "./slug-renames.js";
 import { LEGACY_PRODUCTS } from "./legacy-products.js";
+import { API_CATALOG, OPENAPI, API_DOCS_HTML, AUTH_MD } from "./agent-api.js";
 const RENAMED_TO = new Set(Object.values(SLUG_RENAMES));
 import { SKIN_CSS, SKIN_FONTS } from "./skin.js";
 import {
@@ -80,7 +81,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "132";
+const VERSION = "133";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -215,6 +216,20 @@ const handler = {
       if (url.pathname === "/llms.txt") return textFile(request, await llmsWithResearch(env, ctx), 86400);
       if (url.pathname === "/llms-full.txt") return await llmsFull(request, env, ctx);
       if (url.pathname === "/ai.txt") return textFile(request, aiTxt(), 86400);
+      // Agent discovery: RFC 9727 API catalog, OpenAPI, docs, health, auth.md.
+      if (url.pathname === "/.well-known/api-catalog") {
+        const body = JSON.stringify(API_CATALOG, null, 2);
+        return new Response(request.method === "HEAD" ? null : body, { headers: { "Content-Type": 'application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"', Link: `<${SITE}/.well-known/api-catalog>; rel="api-catalog"`, "Cache-Control": "public, max-age=3600", ...corsHeaders() } });
+      }
+      if (url.pathname === "/api/openapi.json") return textFile(request, JSON.stringify(OPENAPI, null, 2), 86400, "application/vnd.oai.openapi+json");
+      if (url.pathname === "/api/docs") return new Response(request.method === "HEAD" ? null : API_DOCS_HTML, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=3600", "X-Robots-Tag": "noindex, follow" } });
+      if (url.pathname === "/auth.md") return textFile(request, AUTH_MD, 86400, "text/markdown");
+      if (url.pathname === "/api/health") {
+        let n = 0;
+        try { n = (await productList(ctx)).length; } catch {}
+        const body = JSON.stringify({ status: n >= MIN_PRODUCTS_ABSOLUTE ? "ok" : "degraded", products: n, checked: new Date().toISOString() });
+        return new Response(request.method === "HEAD" ? null : body, { status: n >= MIN_PRODUCTS_ABSOLUTE ? 200 : 503, headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...corsHeaders() } });
+      }
       if (url.pathname === "/api/md/_catalog") return await mdCatalog(request, env, ctx);
       if (url.pathname === "/ecb-research-state") return await researchStateResponse(env, ctx);
       if (url.pathname === "/guides/pages.json") return await guidesJson(request, env, ctx);
