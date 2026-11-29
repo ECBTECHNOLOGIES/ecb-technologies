@@ -77,7 +77,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "114";
+const VERSION = "116";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -1588,7 +1588,10 @@ function fixHtml(html, url) {
     // Product descriptions written in the admin were lost in the 16 Nov
     // restore: write one from the page itself when the shop's is empty.
     if (name && !/<meta name="description"\s+content="[^"]+"/.test(html)) {
-      const sp = specLine(specsOf(url.pathname.slice(6)));
+      const pslug = url.pathname.slice(6);
+      // Phones and tablets have storage, not an SSD.
+      const phoneLike = /iphone|pixel|galaxy|honor|oneplus|nothing-phone|xiaomi-no|vivo-|ipad|kindle|fire-hd|idea-tab|tab-s|^samsung-(s2|ea|tab|without|tablet)|^s2\d-/.test(pslug);
+      const sp = specLine(specsOf(pslug)).replace(/ SSD\b/, phoneLike ? " storage" : " SSD");
       const price = live > 0 && live < 2000000 ? ` for KSh ${live.toLocaleString("en-US")}` : "";
       const clean = decode(name).replace(/\s+/g, " ").trim();
       let d = `${clean}${price} at ECB Technologies, Moi Avenue, Nairobi CBD.${sp ? ` ${sp}.` : ""} Delivery to all 47 counties; free pickup.`;

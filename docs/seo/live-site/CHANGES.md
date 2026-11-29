@@ -1271,3 +1271,19 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
   AI PCs, displays, power, security, refurbished grades, workplace IT, brands
   for 6.0) plus cross-links to the new guides.
 - docs/seo/question-map-6.md, question-map-7.md; content-map.md now 700 questions.
+
+## 2026-11-29: mobile phone section 1.0 (/phones/)
+- Worker v116. Price pages now pass the quality gate (were 449–523 words):
+  /phones/smartphone-price-kenya (new, all phones), iphone, samsung,
+  google-pixel and ipad price pages. Tables show storage, RAM, warranty as
+  listed and SIM type; price bands; per-brand buying advice (phone-guides.js).
+- Ten guides (phone-articles.js): buying guide, brands, iPhone, specs, camera,
+  battery, Android vs iOS/updates/transfer, 5G/eSIM/NFC, used/refurbished,
+  business phones. Live stock and prices; "no warranty" listings flagged.
+- Fixes: phone names from product addresses (feed names are truncated);
+  storage parsing for "12256gb"; phones missing from catalog-map included;
+  product meta "256 GB SSD" now "256 GB storage" for phones and tablets;
+  overlap check exempts the all-phones hub.
+- Verified: 15 URLs 200, self-canonical, index, one H1, structured data,
+  15 in sitemap, no horizontal scroll at 390 px, internal links 200.
+- docs/seo/phone-question-map.md (100 questions).

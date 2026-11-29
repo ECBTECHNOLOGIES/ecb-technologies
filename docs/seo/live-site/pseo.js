@@ -28,6 +28,7 @@ import { median, ksh, pct, compare, brandOf, cpuOf, genOf, cleanRows, LAPTOP_BAN
 import { INTROS } from "./intros.js";
 import { ARTICLES } from "./articles.js";
 import { studentFlagship } from "./flagship.js";
+import { PHONE_GUIDE, PHONE_FAQ } from "./phone-guides.js";
 
 const SITE = "https://www.ecbtechkenya.com";
 export const MIN_PRODUCTS = 10;
@@ -150,7 +151,73 @@ export function storageOf(slug) {
   const t = s.match(/-(1|2)-?tb-/);
   if (t) return +t[1] * 1024;
   const g = s.match(/-(32|64|128|256|512)-?gb-/) || s.match(/-(128|256|512)-/);
-  return g ? +g[1] : null;
+  if (g) return +g[1];
+  const c = phoneMem(slug);
+  return c ? c.storage : null;
+}
+// "12256gb" = 12 GB RAM + 256 GB storage; "51216gb" = 512 GB storage + 16 GB RAM.
+function phoneMem(slug) {
+  const s = `-${slug}-`;
+  const a = s.match(/-(?:[a-z]+)?(6|8|12|16)(128|256|512)-?gb-/);
+  if (a) return { ram: +a[1], storage: +a[2] };
+  const b = s.match(/-(128|256|512)(6|8|12|16)-?gb-/);
+  if (b) return { ram: +b[2], storage: +b[1] };
+  return null;
+}
+// Phones and tablets that joined the catalogue after catalog-map.js was made.
+const PHONE_SLUG = /^(iphone|ipad|google-pixel|honor|oneplus|nothing-phone|xiaomi-no|vivo-|samsung-(s2|ea-|without-warranty|tab|tablet)|s2\d-|tab-s)/;
+export const phoneRamOf = (slug) => (phoneMem(slug) || {}).ram || null;
+// What the listing name says about warranty and SIM (nothing is assumed).
+export function phoneWarrantyOf(slug) {
+  if (/no-warranty|without-warranty/.test(slug)) return "No warranty (per listing)";
+  const m = slug.match(/(\d)-years?-(apple-|local-)?warranty/);
+  if (m) return `${m[1]}-year ${m[2] === "apple-" ? "Apple" : m[2] === "local-" ? "local" : ""} warranty`.replace(/\s+/g, " ");
+  return "Ask us";
+}
+// A readable phone name from the shop's listing name, without the warranty
+// and SIM notes (those are shown in their own columns):
+// "IPHONE (1 YEAR APPLE WARRANTY) PHYSICAL SIM + ESIM17 256GB" -> "iPhone 17 256GB".
+const CAPS = { IPHONE: "iPhone", SAMSUNG: "Samsung", ONEPLUS: "OnePlus", XIAOMI: "Xiaomi", HONOR: "Honor", NOTHING: "Nothing", PHONE: "Phone", GOOGLE: "Google", PIXEL: "Pixel", VIVO: "Vivo", PRO: "Pro", MAX: "Max", ULTRA: "Ultra", PLUS: "Plus", FOLD: "Fold" };
+export function phoneName(raw) {
+  let s = String(raw || "")
+    .replace(/\b\d+\s*years?\s*(?=\([^)]*warranty)/gi, " ")
+    .replace(/\([^)]*(warranty|charger)[^)]*\)/gi, " ")
+    .replace(/\b(?:no|without)\s+warranty\b|\b\d+\s*years?\s*(?:\(\s*)?(?:apple\s*|local\s*)?warranty\s*\)?|physical\s*sim\s*\+?\s*esim|\besim\s*only\b|\(with charger\)/gi, " ")
+    .replace(/\s\.\s/g, " ")
+    .replace(/\[[^\]]*\]/g, " ");
+  s = s.replace(/^\s*iphone\s+(?=iphone)/i, "").replace(/^\s*google pixel\s+(?=pixel)/i, "Google ").replace(/^\s*honor phones\s+(?=honor)/i, "").replace(/^\s*honor phones\s*/i, "Honor ");
+  s = s.replace(/\s+/g, " ").trim().replace(/\b[A-Z]{3,}\b/g, (w) => CAPS[w] || w);
+  s = s.replace(/^iPhone\s*(?=\d)/, "iPhone ").replace(/^Samsung (?=(S\d|Z |Fold|Flip|A\d))/, "Samsung Galaxy ").replace(/^Google (?=Pixel)/, "Google ").replace(/^Pixel/, "Google Pixel");
+  return s || raw;
+}
+// The same, built from the product address (listing names in the catalogue
+// feed are cut at about 40 characters, often before the model number).
+const TOK = { iphone: "iPhone", pro: "Pro", max: "Max", ultra: "Ultra", plus: "Plus", fe: "FE", fold: "Z Fold", pixel: "Pixel", mi: "Mi", nord: "Nord", ce6: "CE6", ea: "", orange: "(Orange)", silver: "(Silver)", black: "", white: "(White)" };
+export function phoneNameFromSlug(slug) {
+  let s = slug.replace(/-[a-z0-9]{8,11}$/, "")
+    .replace(/(\d)-years?-(apple-|local-)?warranty|no-warranty|without-warranty|physical-sim-esim|esim-only|with-charger|-phones/g, "-")
+    .replace(/-+/g, "-").replace(/^-|-$/g, "");
+  let brand = "";
+  for (const [re, b] of [[/^iphone-?(iphone-?)?/, "iPhone"], [/^google-pixel-?(pixel-?)?/, "Google Pixel"], [/^honor-?(honor-?)?/, "Honor"], [/^oneplus-?(oneplus-?)?/, "OnePlus"], [/^nothing-phone-?(nothing-?)?/, "Nothing Phone"], [/^xiaomi-?/, "Xiaomi"], [/^vivo-?/, "Vivo"], [/^samsung-?/, "Samsung Galaxy"], [/^(?=s2\d-)/, "Samsung Galaxy"]]) {
+    if (re.test(s)) { brand = b; s = s.replace(re, ""); break; }
+  }
+  const words = s.split("-").filter(Boolean).map((t) => {
+    if (t in TOK) return TOK[t];
+    let m;
+    if ((m = t.match(/^(\d+)tb$/))) return `${m[1]}TB`;
+    if ((m = t.match(/^(6|8|12|16)(128|256|512)gb$/))) return `${m[1]}/${m[2]}GB`;
+    if ((m = t.match(/^(128|256|512)(6|8|12|16)gb$/))) return `${m[1]}/${m[2]}GB`;
+    if ((m = t.match(/^(\d+)gb$/))) return `${m[1]}GB`;
+    if (/^[a-z]\d+[a-z]?$/.test(t)) return t.toUpperCase();
+    if (/^\d+[a-z]$/.test(t)) return t.toLowerCase();
+    return t.charAt(0).toUpperCase() + t.slice(1);
+  }).filter(Boolean);
+  return [brand, ...words].filter(Boolean).join(" ").replace(/\s+/g, " ").trim();
+}
+export function phoneSimOf(slug) {
+  if (/esim-only/.test(slug)) return "eSIM only";
+  if (/physical-sim/.test(slug)) return "Physical SIM + eSIM";
+  return "";
 }
 const gbText = (g) => (g >= 1024 ? `${g / 1024} TB` : `${g} GB`);
 
@@ -274,15 +341,18 @@ function candidates() {
   c.push({ kind: "local", playbook: "Locations", type: "informational", slug: "laptop-shop-nairobi", path: "/laptop-shop-nairobi",
     kw: "laptop shop in Nairobi", h1: "Laptop and phone shop in Nairobi CBD", title: () => "Laptop Shop in Nairobi CBD | ECB Technologies, Moi Avenue" });
   // Phones and tablets by brand (whole catalogue, not just laptops).
-  for (const [slug, label, re, kw, extra] of [
-    ["iphone-price", "iPhone", /iphone/, "iPhone price in Kenya", "iPhones"],
-    ["samsung-price", "Samsung", /samsung|galaxy|-tab-s/, "Samsung phone price in Kenya", "Samsung phones and tablets"],
-    ["google-pixel-price", "Google Pixel", /pixel/, "Google Pixel price in Kenya", "Google Pixel phones"],
-    ["ipad-price", "iPad", /ipad/, "iPad price in Kenya", "iPads"],
+  const TABLET = /ipad|tab-|tablet|kindle|fire-hd|surface|idea-tab/;
+  for (const [slug, label, re, kw, extra, brand] of [
+    ["smartphone-price", "Smartphone", /./, "smartphone prices in Kenya", "smartphones", "all"],
+    ["iphone-price", "iPhone", /iphone/, "iPhone price in Kenya", "iPhones", "apple"],
+    ["samsung-price", "Samsung", /samsung|galaxy|-tab-s|^s2\d-/, "Samsung phone price in Kenya", "Samsung phones and tablets", "samsung"],
+    ["google-pixel-price", "Google Pixel", /pixel/, "Google Pixel price in Kenya", "Google Pixel phones", "pixel"],
+    ["ipad-price", "iPad", /ipad/, "iPad price in Kenya", "iPads", "ipad"],
   ]) {
-    c.push({ kind: "phones", playbook: "Directory", type: "utility", slug, path: `/phones/${slug}-kenya`, kw, label, plural: extra,
-      h1: `${label} prices in Kenya`, title: (n, y, s) => `${label} Price in Kenya (${y}): ${s.pool} Models from ${ksh(s.from)}`,
-      match: (slug2) => re.test(slug2) });
+    c.push({ kind: "phones", playbook: "Directory", type: "utility", slug, path: `/phones/${slug}-kenya`, kw, label, plural: extra, brand,
+      h1: brand === "all" ? "Smartphone prices in Kenya" : `${label} prices in Kenya`,
+      title: (n, y, s) => (brand === "all" ? `Smartphone Prices in Kenya (${y}): ${s.pool} Phones from ${ksh(s.from)}` : `${label} Price in Kenya (${y}): ${s.pool} Models from ${ksh(s.from)}`),
+      match: (slug2) => re.test(slug2) && (brand === "all" ? !TABLET.test(slug2) : true) });
   }
   return c;
 }
@@ -515,9 +585,9 @@ export function buildPages(products, { changedAt = new Date().toISOString(), fir
       page = { ...c, pool: c.rows, stats: statsOf(c.rows), listed: c.rows.map((r) => r.slug) };
     } else if (c.kind === "phones") {
       const pool = cleanRows(products)
-        .filter((r) => CATEGORY_OF[r.slug] !== undefined && CATEGORIES[CATEGORY_OF[r.slug]][0] === "smartphones" && c.match(r.slug))
+        .filter((r) => (CATEGORY_OF[r.slug] !== undefined ? CATEGORIES[CATEGORY_OF[r.slug]][0] === "smartphones" : PHONE_SLUG.test(r.slug)) && c.match(r.slug))
         .filter((r, i, a) => a.findIndex((x) => x.slug === r.slug) === i)
-        .map((r) => ({ ...r, short: shortName(r.name), storage: storageOf(r.slug) }));
+        .map((r) => ({ ...r, short: /ipad|tab-|tablet/i.test(r.slug) ? shortName(r.name) : phoneNameFromSlug(r.slug), storage: storageOf(r.slug) }));
       if (pool.length < MIN_PRODUCTS) {
         skip(`Only ${pool.length} ${c.plural} in stock (minimum ${MIN_PRODUCTS}).`);
         continue;
@@ -557,6 +627,8 @@ export function buildPages(products, { changedAt = new Date().toISOString(), fir
     const dupe = accepted.find((a) => {
       const shared = a.listed.filter((s) => page.listed.includes(s)).length;
       const n = Math.min(a.listed.length, page.listed.length);
+      // The all-phones hub is a superset by design; brand pages answer their own searches.
+      if (a.brand === "all" || page.brand === "all") return false;
       return n > 0 && shared / n > MAX_OVERLAP && a.kind === page.kind;
     });
     if (dupe) {
@@ -923,9 +995,12 @@ function writePage(p, all, ctxAll) {
     title = p.title(rows.length, year, st);
     intro = `ECB Technologies lists ${rows.length} ${p.plural} from ${ksh(st.from)} to ${ksh(st.max)} (median ${ksh(st.median)}), at the shop on Moi Avenue, Nairobi CBD and online with delivery across Kenya. The cheapest is the ${cheapest.short} at ${ksh(cheapest.price)}. Prices as of ${asOf}.`;
     description = `${p.label} price in Kenya: ${rows.length} models from ${ksh(st.from)} to ${ksh(st.max)} at ECB Technologies, Nairobi CBD. Prices as of ${asOf}; delivery across Kenya.`;
+    const ramT = (r) => { const g = phoneRamOf(r.slug); return g ? `${g} GB` : "–"; };
+    const showRam = rows.some((r) => phoneRamOf(r.slug));
+    const showSim = rows.some((r) => phoneSimOf(r.slug));
     sections.push({
       heading: `${p.label} price list`,
-      body: tableMd(["Model", "Storage", "Price"], rows.map((r) => [link(r.short, `${SITE}/item/${r.slug}`), r.storage ? gbText(r.storage) : "see listing", ksh(r.price)])),
+      body: tableMd(["Model", "Storage", ...(showRam ? ["RAM"] : []), "Warranty (as listed)", ...(showSim ? ["SIM"] : []), "Price"], rows.map((r) => [link(r.short, `${SITE}/item/${r.slug}`), r.storage ? gbText(r.storage) : "see listing", ...(showRam ? [ramT(r)] : []), phoneWarrantyOf(r.slug), ...(showSim ? [phoneSimOf(r.slug) || "–"] : []), ksh(r.price)])),
     });
     if (Object.keys(bySize).length >= 2) {
       sections.push({
@@ -935,13 +1010,20 @@ function writePage(p, all, ctxAll) {
           tableMd(["Storage", "Models", "From", "Up to"], Object.entries(bySize).sort((a, b) => a[0] - b[0]).map(([g, ps]) => [gbText(+g), String(ps.length), ksh(Math.min(...ps)), ksh(Math.max(...ps))])),
       });
     }
+    const BANDS = [[0, 50000, "Under KSh 50,000"], [50000, 80000, "KSh 50,000–80,000"], [80000, 120000, "KSh 80,000–120,000"], [120000, 1e9, "KSh 120,000 and above"]];
+    const bandRows = BANDS.map(([lo, hi, name]) => { const inB = rows.filter((r) => r.price >= lo && r.price < hi); return inB.length ? [name, String(inB.length), inB.slice(0, 3).map((r) => r.short).join(", ")] : null; }).filter(Boolean);
+    if (bandRows.length >= 2) sections.push({ heading: "Price bands", body: tableMd(["Budget", "Models", "Examples"], bandRows) + (p.brand === "all" ? `\n\nWe don't currently stock phones under about ${ksh(Math.floor(st.from / 1000) * 1000)}; for that budget, look at the buying guide's advice on choosing an entry-level phone elsewhere safely.` : "") });
     const facts = [];
-    if (has(/warranty/)) facts.push(`${has(/warranty/)} of the ${rows.length} listings state a warranty in the product name; ask on WhatsApp (${PHONE}) for the warranty on any other model.`);
-    if (has(/physical-sim|esim/)) facts.push(`${has(/physical-sim/)} listings are physical-SIM models and ${has(/-esim/)} are eSIM-only; check which one your network and plans need.`);
+    const withW = has(/\d-years?-(apple-|local-)?warranty/), noW = has(/no-warranty|without-warranty/);
+    if (withW) facts.push(`${withW} of the ${rows.length} listings state a warranty in the product name (Apple or local warranty).`);
+    if (noW) facts.push(`${noW} listings say "no warranty" or "without warranty": they come without a manufacturer warranty in Kenya. Ask us before buying what support applies to that unit.`);
+    if (rows.length - withW - noW > 0) facts.push(`${rows.length - withW - noW} listings don't state warranty terms in the name; ask on WhatsApp (${PHONE}) before buying.`);
+    if (has(/physical-sim|esim-only/)) facts.push(`${has(/physical-sim/)} iPhone listings take a physical SIM plus eSIM, and ${has(/esim-only/)} are eSIM-only (no SIM tray): Safaricom offers eSIM; check your network before choosing an eSIM-only model.`);
     if (has(/cellular/)) facts.push(`${has(/cellular/)} are Wi-Fi + Cellular models (take a SIM card) and ${rows.length - has(/cellular/)} are Wi-Fi only.`);
     if (has(/-5g-/)) facts.push(`${has(/-5g-/)} listings mention 5G.`);
     facts.push(`The most recently listed is the ${newest.short} at ${ksh(newest.price)}; the most expensive is the ${priciest.short} at ${ksh(priciest.price)}.`);
     sections.push({ heading: "What the listings tell you", body: facts.map((f) => `- ${f}`).join("\n") });
+    for (const g of PHONE_GUIDE[p.brand] || []) sections.push({ heading: g[0], body: g[1].replace(/\{SITE\}/g, SITE) });
     sections.push({
       heading: "Buying in Nairobi",
       body: `Visit the shop at Techmart Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD (Monday to Saturday, 9am to 7pm) to see a model before you pay, or order online and pay by M-Pesa or card at checkout. Riders deliver within Nairobi and couriers deliver to all 47 counties; pickup at the shop is free. More about ${link("the shop in Nairobi CBD", `${SITE}/laptop-shop-nairobi`)} and ${link("delivery across Kenya", `${SITE}/delivery`)}.`,
@@ -952,6 +1034,7 @@ function writePage(p, all, ctxAll) {
       { question: `How many ${p.plural} does ECB Technologies have?`, answer: `${rows.length}, priced from ${ksh(st.from)} to ${ksh(st.max)} with a median of ${ksh(st.median)}.` },
       { question: `Can I get a ${p.label} delivered outside Nairobi?`, answer: "Yes. Couriers deliver to all 47 counties, riders deliver within Nairobi, and pickup at the shop is free." },
     );
+    for (const [q, a] of PHONE_FAQ[p.brand] || []) if (a) faq.push({ question: q, answer: a });
     schemaItems = rows.map((r) => ({ name: r.short, url: `${SITE}/item/${r.slug}`, price: r.price }));
   } else if (p.kind === "article") {
     title = p.title();

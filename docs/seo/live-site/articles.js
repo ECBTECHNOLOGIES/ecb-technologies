@@ -7,6 +7,7 @@
 // Facts here are checkable (Windows 11 requirements, model naming); keep any
 // claim about the shop's own practices to what the shop has confirmed.
 
+import { PHONE_ARTICLES } from "./phone-articles.js";
 export const ARTICLES = [
   {
     slug: "laptop-processor-generations",
@@ -2435,3 +2436,7 @@ ARTICLES.push({
     };
   },
 });
+
+
+// Smartphone guides live in their own module (separate /phones/ section).
+ARTICLES.push(...PHONE_ARTICLES);
