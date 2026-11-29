@@ -77,7 +77,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "119";
+const VERSION = "120";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -1597,6 +1597,14 @@ function fixHtml(html, url) {
       let d = `${clean}${price} at ECB Technologies, Moi Avenue, Nairobi CBD.${sp ? ` ${sp}.` : ""} Delivery to all 47 counties; free pickup.`;
       if (d.length > 158) d = `${clean.slice(0, 70).replace(/\s+\S*$/, "")}${price} at ECB Technologies, Nairobi CBD.${sp ? ` ${sp}.` : ""} Delivery across Kenya.`;
       description = d.slice(0, 160);
+    } else if (name && live > 0 && live < 2000000) {
+      // A description written in the admin may quote an older price: keep it
+      // in line with the live price.
+      const m = html.match(/<meta name="description"\s+content="([^"]+)"/);
+      if (m && /\bK(?:Sh|sh|SH|ES)\.?\s?[\d,]{4,}/.test(m[1])) {
+        const fixed = decode(m[1]).replace(/\bK(?:Sh|sh|SH|ES)\.?\s?[\d,]{4,}/g, `KSh ${live.toLocaleString("en-US")}`);
+        if (fixed !== decode(m[1])) description = fixed;
+      }
     }
     // The theme turns <strong>Label</strong> pairs in the description into a
     // spec table and hides the rest, which garbled the price intro. Show the

@@ -1318,3 +1318,10 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
   replace (problems); cross-links to the new guides.
 - Sitemap v=25: 30 /phones/ URLs. Verified 200, canonical, index, one H1,
   Article/FAQPage/Breadcrumb, internal links 200.
+
+## 2026-11-29: laptop prices
+- Worker v120: a product meta description written in the admin that quotes a
+  KSh amount now shows the live price (worker-written descriptions already did).
+- docs/geniuscart/laptop-price-update.sql: +5,000 on all laptop prices
+  (backup table, currency check, undo), run by the owner in phpMyAdmin.
+  All guide, list, comparison and research pages read live prices.
