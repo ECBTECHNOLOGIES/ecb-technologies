@@ -1310,6 +1310,10 @@
       {
         "heading": "Why does my phone keep losing signal?",
         "body": "Weak coverage indoors or in rural areas, an old or damaged SIM (ask your network for a replacement), a thick metal case, a software bug (update), the phone forced to 5G at the edge of coverage (switch to 4G), or a damaged antenna after a drop. Test another SIM in the phone and your SIM in another phone to find out which is at fault."
+      },
+      {
+        "heading": "DeX, USB OTG, UWB and satellite SOS",
+        "body": "Desktop mode, external monitors, USB accessories, Ultra Wideband, Bluetooth LE Audio and satellite emergency features (and their availability in Kenya) are covered in [advanced phone features](https://www.ecbtechkenya.com/phones/samsung-dex-otg-uwb-and-satellite-features)."
       }
     ],
     "faq": [
@@ -1376,6 +1380,10 @@
       {
         "heading": "Buying genuine phones with business support in Kenya",
         "body": "Buy from a supplier with a physical address, receipts listing each IMEI, clear warranty terms per phone (our listings state the warranty, including when there is none), and stock of the same model for future staff. For quotes on several phones, message ECB Technologies on WhatsApp (0717 040 531) with the models and quantities, or visit the shop on Moi Avenue, Nairobi CBD."
+      },
+      {
+        "heading": "Managing a fleet: MDM and deployment",
+        "body": "For enrolling phones automatically, pushing apps and policies, multi-branch rollouts and replacement budgets, see [company phones, MDM and deployment](https://www.ecbtechkenya.com/phones/company-phones-mdm-and-deployment-kenya)."
       }
     ],
     "faq": [
@@ -1404,5 +1412,283 @@
         "answer": "Years of security updates left, battery, durability, storage, connectivity, warranty and management support."
       }
     ]
+  },
+  "/phones/smartphone-buying-guide-kenya": {
+    "sections": [
+      {
+        "heading": "Budget, mid-range and flagship: what changes",
+        "body": "**Budget** (under about KSh 25,000): basic chips, LCD or entry OLED, 2–4 years of updates. **Mid-range** (KSh 25,000–60,000): OLED 120 Hz, better cameras and chips, often 4–6 years of updates. **Premium mid-range** (KSh 60,000–90,000): near-flagship cameras and build. **Flagship** (from about KSh 90,000): top chip, telephoto cameras, premium build, wireless charging and the longest updates. See [flagship phones](https://www.ecbtechkenya.com/phones/flagship-phones-kenya)."
+      },
+      {
+        "heading": "How much to spend on a phone for everyday use",
+        "body": "For calls, WhatsApp, M-Pesa, social media, YouTube and photos, KSh 20,000–40,000 buys a phone that does it all smoothly; spending more mainly improves cameras, speed and how long the phone gets updates. Under KSh 25,000 look for 6–8 GB RAM, 128 GB storage and a 5,000 mAh battery; around KSh 35,000 add an AMOLED 120 Hz screen and OIS. We don't currently stock phones under about KSh 47,000."
+      },
+      {
+        "heading": "Last year's flagship or this year's mid-range?",
+        "body": "Last year's flagship usually wins on camera (especially zoom), screen, speed and build, and still has several years of updates; this year's mid-range wins on price, a fresh warranty and sometimes battery size. If both cost the same, the previous flagship is usually the better phone, provided it's new or has a healthy battery and a warranty."
+      },
+      {
+        "heading": "Cost per year of ownership",
+        "body": "Cost per year = (price + case, protector and charger + expected battery replacement − resale value) ÷ years you'll use it. Example (illustrative): a KSh 30,000 phone kept 2 years costs about KSh 15,000 a year; a KSh 110,000 flagship kept 5 years, with a KSh 10,000 battery and sold for KSh 25,000, costs about KSh 19,000 a year. Phones with long update support and good resale (iPhone, Galaxy S, Pixel) often have a lower cost per year than their price suggests."
+      },
+      {
+        "heading": "Hidden costs when buying a phone",
+        "body": "A case and screen protector, a charger (many phones no longer include one), a memory card or cloud storage plan, insurance, a battery replacement after a few years, and repairs outside warranty. With imported or \"no warranty\" phones, factor in that repairs are fully on you."
+      },
+      {
+        "heading": "When is the best time to buy?",
+        "body": "New flagships launch on fairly regular cycles (Samsung's Galaxy S early in the year, Apple's iPhones around September, Google's Pixels around August), and the outgoing model often becomes cheaper afterwards. Retailers also run promotions around holidays such as Black Friday and the end of the year. We don't predict prices: compare current listings when you're ready to buy, and don't wait for a discount if your phone has stopped working."
+      },
+      {
+        "heading": "Comparing prices across Kenyan shops",
+        "body": "Compare the **exact same variant** (storage, RAM, region and SIM type), then condition (new, refurbished or used), warranty (manufacturer, local, shop or none), what's in the box (charger), and whether the price includes delivery. A cheaper listing often differs in one of these. Check the seller has a physical address and gives a receipt with the IMEI."
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is the best smartphone to buy in Kenya under KSh 25,000?",
+        "answer": "Look for 6–8 GB RAM, 128 GB storage, a 5,000 mAh battery and at least three years of updates; compare current Samsung Galaxy A, Redmi, Tecno and Infinix models. We don't stock phones in this range."
+      },
+      {
+        "question": "Is it worth buying a smartphone for over KSh 100,000?",
+        "answer": "Yes if you use the cameras, speed and long updates for years; for everyday apps a mid-range phone is enough."
+      },
+      {
+        "question": "When is the best time to buy a smartphone in Kenya?",
+        "answer": "After a new model launches the previous one often drops in price, and holiday promotions occur, but compare current listings rather than waiting."
+      },
+      {
+        "question": "What hidden costs should I consider when buying a smartphone?",
+        "answer": "Case, screen protector, charger, storage, insurance, a future battery replacement and out-of-warranty repairs."
+      }
+    ]
+  },
+  "/phones/phone-camera-guide-kenya": {
+    "sections": [
+      {
+        "heading": "Sensor size vs megapixels",
+        "body": "Megapixels count how many pixels the sensor has; **sensor size** decides how much light each pixel collects. Bigger sensors (flagship main cameras around 1/1.3-inch up to 1-inch type) give cleaner low-light shots, more dynamic range and natural background blur. A 200 MP sensor on a small chip can still lose to a 50 MP sensor on a bigger one."
+      },
+      {
+        "heading": "What is computational photography?",
+        "body": "The phone takes several frames in a fraction of a second and combines them with software: HDR (balancing bright skies and dark faces), Night mode, portrait blur, noise reduction, and AI processing for zoom and skin tones. That's why phones with similar hardware produce different photos, and why software updates can improve a camera."
+      },
+      {
+        "heading": "Optical zoom vs periscope zoom",
+        "body": "Periscope zoom is a kind of optical zoom: the lens is laid sideways inside the phone with a prism, so longer focal lengths (often 4x–5x and beyond) fit in a thin body. Normal telephoto lenses usually manage 2x–3x. Both keep detail; digital zoom beyond the optical range loses it. Flagships like the Galaxy S Ultra, iPhone Pro models and camera-focused Android flagships use periscope lenses."
+      },
+      {
+        "heading": "Best phones for portraits",
+        "body": "Look for a telephoto lens of about 2x–3x (natural face proportions), good edge detection in portrait mode around hair and glasses, accurate skin tones, and adjustable background blur after the shot. Flagships with telephoto lenses do this best; compare sample portraits in reviews. More: [phones for content creators](https://www.ecbtechkenya.com/phones/phones-for-content-creators-kenya)."
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is the difference between a smartphone camera sensor and megapixels?",
+        "answer": "Megapixels count pixels; sensor size decides how much light they collect, which matters more for quality."
+      },
+      {
+        "question": "What is computational photography in smartphones?",
+        "answer": "Combining several frames with software for HDR, night shots, portrait blur and noise reduction."
+      },
+      {
+        "question": "What is the difference between optical zoom and periscope zoom?",
+        "answer": "Periscope zoom is optical zoom with a sideways lens and prism, allowing longer zoom in a thin phone."
+      }
+    ]
+  },
+  "/phones/phone-battery-and-charging-guide": {
+    "sections": [
+      {
+        "heading": "Silicon-carbon batteries",
+        "body": "Silicon-carbon batteries use silicon mixed into the carbon anode, storing more energy in the same space. That's how some 2025–2026 Android phones fit 6,000–7,000 mAh into slim bodies. They're still lithium-ion batteries; long-term ageing data is still building, and makers manage them with the same charging protections."
+      },
+      {
+        "heading": "Are bigger batteries always better?",
+        "body": "Mostly for endurance, but they add weight and take longer to charge, and capacity doesn't compare across brands: an efficient chip and screen can make a smaller battery last longer. Compare independent battery tests of the exact models."
+      },
+      {
+        "heading": "Reverse wireless charging and bypass charging",
+        "body": "**Reverse wireless charging** lets the phone charge earbuds or a watch placed on its back: Samsung calls it Wireless PowerShare (Galaxy S and Z flagships), Google calls it Battery Share (many Pixels). It's slow and meant for small accessories. iPhones don't offer reverse wireless charging, but iPhone 15 and later can charge AirPods or a watch by USB-C cable. **Bypass charging** powers the phone directly from the charger while gaming, so the battery doesn't heat up: Samsung's \"Pause USB Power Delivery\" in Game Booster (needs a compatible PD/PPS charger), OnePlus and some gaming phones offer it. Check your exact model."
+      },
+      {
+        "heading": "Overnight charging, cycles and iPhone cycle count",
+        "body": "Overnight charging is safe; what wears batteries is time spent at 100% and heat. Turn on **Optimised Battery Charging** (iPhone), **Adaptive Charging** (Pixel) or Samsung's **Battery protection** (e.g. limit to 80%). A charge cycle is using 100% of capacity in total, not necessarily in one go. Apple rates iPhone 15 and later to keep 80% capacity at 1,000 cycles (earlier models 500); iPhone 15 and later show the **cycle count** in Settings → General → About. Other makers publish their own ratings for some models; we don't quote numbers they haven't published."
+      },
+      {
+        "heading": "Why does my phone charge slowly with a fast charger?",
+        "body": "The charger and phone may not share a fast-charging standard (e.g. Samsung needs PD with PPS; OnePlus and Xiaomi need their own chargers for top speed), the cable may be rated for lower current, the phone may be hot (it slows charging to protect the battery), it may be in use (games), or the port may be dirty. Use the right charger and cable, let the phone cool, and charge with the screen off."
+      },
+      {
+        "heading": "Is 100W charging safe?",
+        "body": "Yes on phones designed for it: they use split (dual-cell) batteries and temperature control so each cell charges more gently, and only reach full speed with the maker's own charger and cable. Phones may still slow down when hot. Use only the original or certified charger for these speeds."
+      },
+      {
+        "heading": "Maximising battery lifespan over several years",
+        "body": "Avoid heat (sun, hot cars, gaming while charging); use the battery-protection or optimised-charging setting; don't regularly drain to 0%; use good chargers; and replace the battery at an authorised service centre when health drops below about 80% instead of replacing the phone."
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is silicon-carbon battery technology in smartphones?",
+        "answer": "A lithium-ion battery with silicon in the anode, storing more energy in the same space (6,000–7,000 mAh in slim phones)."
+      },
+      {
+        "question": "Which smartphones support reverse wireless charging?",
+        "answer": "Many Galaxy S/Z flagships (Wireless PowerShare) and Pixels (Battery Share); iPhones don't wirelessly but 15+ can charge accessories by cable."
+      },
+      {
+        "question": "What is bypass charging and which phones support it?",
+        "answer": "Powering the phone directly while gaming so the battery stays cool: Samsung's Pause USB PD, OnePlus and some gaming phones."
+      },
+      {
+        "question": "What is battery cycle count on an iPhone?",
+        "answer": "The number of full charge cycles used, shown on iPhone 15 and later in Settings → General → About; Apple rates them for 80% capacity at 1,000 cycles."
+      },
+      {
+        "question": "Is 100W smartphone charging safe?",
+        "answer": "Yes on phones designed for it with the maker's charger; they use dual-cell batteries and temperature control."
+      },
+      {
+        "question": "Does charging a phone overnight reduce battery lifespan?",
+        "answer": "Not much if you use optimised or protected charging; heat and long periods at 100% cause most wear."
+      }
+    ]
+  },
+  "/phones/android-vs-iphone-updates-and-data-transfer": {
+    "sections": [
+      {
+        "heading": "Security patches vs major Android updates",
+        "body": "**Security patches** fix vulnerabilities, usually monthly or quarterly, and matter most for safety. **Major updates** (a new Android version each year) add features and design changes. A phone can stop getting major updates but still get security patches for a while; when security patches stop, it's time to plan a replacement."
+      },
+      {
+        "heading": "What happens when a phone stops getting security updates?",
+        "body": "It keeps working, but new vulnerabilities stay open, and over time banking, M-Pesa and other apps may stop supporting it. Apps also slowly drop old Android versions. Keep it for low-risk uses, or replace it if you bank on it."
+      },
+      {
+        "heading": "Can I install a newer Android version on an older phone?",
+        "body": "Officially, only if the maker releases it. Unofficial \"custom ROMs\" (such as LineageOS) can run newer Android on some phones but need an unlocked bootloader, can void warranty, may break banking apps (which check device integrity) and carry risk; we don't recommend them for phones used for money."
+      },
+      {
+        "heading": "What is Android Go?",
+        "body": "Android Go edition is a lighter version of Android for phones with very little memory (typically 2 GB of RAM or less), with \"Go\" versions of apps that use less storage and data. You'll find it on many entry-level phones; it runs basic apps well but heavy apps and games poorly."
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is the difference between Android security patches and major Android updates?",
+        "answer": "Security patches fix vulnerabilities (monthly or quarterly); major updates are yearly new Android versions with features."
+      },
+      {
+        "question": "What happens when an Android phone stops receiving security updates?",
+        "answer": "It keeps working but becomes riskier, and banking and other apps may eventually stop supporting it."
+      },
+      {
+        "question": "What is Android Go and which phones use it?",
+        "answer": "A light Android edition for phones with about 2 GB RAM or less, found on many entry-level models."
+      },
+      {
+        "question": "Which smartphone brands provide the longest software support?",
+        "answer": "Google Pixel 8 and newer and recent Samsung Galaxy S and Z models (up to seven years), plus Apple iPhones (typically six or more)."
+      }
+    ]
+  },
+  "/phones/phone-storage-and-backup-guide": {
+    "sections": [
+      {
+        "heading": "How much free storage to keep",
+        "body": "Keep at least 10–15% of storage free (about 15–30 GB on a 128–256 GB phone). Phones slow down and updates fail when storage is nearly full, because the system needs room for temporary files, app updates and to manage flash memory efficiently."
+      },
+      {
+        "heading": "UFS 3.1 vs UFS 4.0",
+        "body": "UFS 4.0 roughly doubles the headline read and write speeds of UFS 3.1 and is more power-efficient; UFS 4.1 is newer still. You'll notice it when opening big apps and games, saving 4K or 8K video and copying large files. Actual speeds vary by phone, storage size (smaller capacities are often slower) and how full it is, so don't expect identical results across models."
+      },
+      {
+        "heading": "Can you upgrade a phone's internal storage?",
+        "body": "No: internal storage is soldered to the board. Your options are a microSD card (if the phone has a slot), cloud storage, a USB-C drive, or choosing a larger storage version when buying."
+      },
+      {
+        "heading": "Spotting fake storage capacity",
+        "body": "Counterfeit phones and memory cards sometimes report more storage than they have, and lose data once the real capacity fills. Buy from a known seller, check the IMEI with the Communications Authority (SMS it to 1555), compare the model number and storage in Settings with the maker's specifications, and be wary of prices far below the market. For memory cards, a capacity test tool on a computer can check before you trust it with photos."
+      }
+    ],
+    "faq": [
+      {
+        "question": "How much free storage should I keep on my smartphone?",
+        "answer": "At least 10–15% free so the phone stays fast and updates install."
+      },
+      {
+        "question": "Does full smartphone storage affect performance?",
+        "answer": "Yes, nearly full storage slows the phone and can stop updates."
+      },
+      {
+        "question": "What is the difference between UFS 3.1 and UFS 4.0 storage?",
+        "answer": "UFS 4.0 is roughly twice as fast on paper and more efficient; real speeds vary by phone and capacity."
+      },
+      {
+        "question": "Can I upgrade the internal storage of an Android smartphone?",
+        "answer": "No; use a microSD card if supported, cloud storage or a USB-C drive."
+      }
+    ]
+  },
+  "/phones/phone-problems-and-fixes": {
+    "sections": [
+      {
+        "heading": "How long should a modern smartphone last?",
+        "body": "Typically 3–6 years for a good phone. The limit is usually software support (security updates), then battery wear, then performance against newer apps. Phones with long update promises (Pixel 8+, recent Galaxy S/Z, iPhones) can last longest; no phone has a guaranteed lifespan."
+      },
+      {
+        "heading": "Why phones slow down as they age",
+        "body": "Newer apps and Android/iOS versions demand more, batteries wear (some phones limit peak speed on worn batteries), storage fills up, and background apps accumulate. A battery replacement, clearing storage and removing unused apps often restores much of the speed."
+      },
+      {
+        "heading": "Extending your phone's useful life",
+        "body": "Use a case and screen protector, keep 15% storage free, install updates, avoid heat, use optimised charging, replace the battery when health falls below about 80%, and remove apps you don't use."
+      },
+      {
+        "heading": "Battery replacement or a new phone?",
+        "body": "Replace the battery if the phone still gets security updates, does what you need, and the only problem is battery life: it usually costs a fraction of a new phone. Replace the phone if updates have ended, the screen or other parts are also failing, or the repair approaches half the value of a comparable phone."
+      },
+      {
+        "heading": "When to stop repairing an old phone",
+        "body": "Stop when security updates have ended and you use it for money apps, when repairs keep repeating, when parts are hard to find or non-genuine, or when the next repair costs more than about half a comparable replacement. See [smartphone prices](https://www.ecbtechkenya.com/phones/smartphone-price-kenya)."
+      }
+    ],
+    "faq": [
+      {
+        "question": "How long should a modern smartphone last?",
+        "answer": "Typically 3–6 years, limited mainly by security updates and battery wear."
+      },
+      {
+        "question": "What causes smartphones to become slower as they age?",
+        "answer": "Heavier apps and updates, worn batteries, full storage and accumulated background apps."
+      },
+      {
+        "question": "Is it worth replacing the battery instead of buying a new phone?",
+        "answer": "Yes if the phone still gets security updates and battery life is the only problem."
+      },
+      {
+        "question": "When should I stop repairing an old smartphone?",
+        "answer": "When updates have ended, repairs repeat, parts are scarce or the repair nears half a replacement's cost."
+      }
+    ]
+  },
+  "/phones/phone-screens-and-durability": {
+    "sections": [
+      {
+        "heading": "More on foldables",
+        "body": "Fold vs Flip, durability, business use and the downsides are covered in our [foldable phones guide](https://www.ecbtechkenya.com/phones/foldable-phones-kenya)."
+      }
+    ],
+    "faq": []
+  },
+  "/phones/phone-security-and-stolen-phone-kenya": {
+    "sections": [
+      {
+        "heading": "Spyware, WhatsApp takeovers and SIM swap fraud",
+        "body": "See [phone privacy, spyware and SIM swap fraud](https://www.ecbtechkenya.com/phones/phone-privacy-spyware-and-sim-swap-kenya) for spyware warning signs, app permissions, WhatsApp recovery, SIM swap protection, Secure Folder and Lockdown Mode."
+      }
+    ],
+    "faq": []
   }
 }

@@ -678,3 +678,256 @@ PHONE_ARTICLES.push({
     };
   },
 });
+
+// ---- Mobile expansion 3.0 (questions 201-300) ----
+
+PHONE_ARTICLES.push({
+  slug: "flagship-phones",
+  money: ["/phones/smartphone-price-kenya", "Flagship phones in stock, live prices"],
+  path: "/phones/flagship-phones-kenya",
+  kw: "best flagship phone in Kenya",
+  secondary: ["what makes a phone a flagship", "best flagship android kenya", "is galaxy ultra worth it", "is iphone pro max worth it", "premium mid-range vs flagship", "flagship best battery", "flagship for photography", "older flagship vs new budget", "galaxy ultra vs iphone pro max"],
+  h1: "Flagship phones in Kenya: what you get, Galaxy Ultra vs iPhone Pro Max, and which premium phone suits you",
+  title: "Best Flagship Phone in Kenya: Galaxy Ultra vs iPhone Pro Max",
+  related: ["/phones/phone-camera-guide-kenya", "/phones/iphone-buying-guide-kenya", "/phones/foldable-phones-kenya"],
+  write(x) {
+    if (!enough(x)) return null;
+    const ph = phones(x);
+    const ultra = ph.filter((r) => /s2[56]-ultra|ultra-(256|512)gb/.test(r.slug) && !/x300|fold/.test(r.slug));
+    const pm = ph.filter((r) => /iphone.*pro-max/.test(r.slug));
+    const android = ph.filter((r) => /oneplus-15|oneplus-no-warranty-15|xiaomi|x300|pixel-(10|11)-pro/.test(r.slug));
+    return {
+      intro: `A flagship is a maker's top phone. It has the fastest processor, the best cameras (usually with an optical telephoto lens), a bright high-refresh-rate OLED screen, premium materials with water resistance, wireless charging, and the longest software support. At ECB Technologies, flagships start at about ${x.ksh(Math.min(...ph.filter((r) => r.price >= 90000).map((r) => r.price)))}. No single phone is best for everyone: the Galaxy S Ultra suits people who want the most zoom, an S Pen and Android flexibility, the iPhone Pro Max suits video and the Apple ecosystem, and Android flagships from OnePlus, Xiaomi and Vivo give top hardware for less. Below: flagship vs premium mid-range, Ultra vs Pro Max, battery and photography, and whether spending over KSh 100,000 is worth it.`,
+      description: "Flagship phones in Kenya: what makes a flagship, premium mid-range vs flagship, Galaxy S Ultra vs iPhone Pro Max, best for battery and photography, and older flagships.",
+      sections: [
+        { heading: "What makes a phone a flagship?", body: x.tableMd(["Feature", "Flagship", "Premium mid-range", "Budget"], [["Processor", "Top chip (Snapdragon 8-series, Apple A-series Pro, Dimensity 9000-series, Tensor)", "Upper mid-range (Snapdragon 7-series, Dimensity 8000)", "Entry chips"], ["Cameras", "Large main sensor, ultra-wide, optical telephoto", "Good main camera, maybe no telephoto", "Basic"], ["Screen", "Bright LTPO OLED, 120 Hz", "OLED, 120 Hz", "LCD or OLED, 60–90 Hz"], ["Build", "Glass/metal, IP68", "Glass or plastic, IP67/68 on some", "Plastic"], ["Software support", "Up to 7 years on recent models", "4–6 years on many", "Often 2–4"], ["Price in Kenya", "From about KSh 90,000", "About KSh 40,000–90,000", "Under KSh 30,000"]]) },
+        { heading: "Is a phone over KSh 100,000 worth it?", body: "Yes if you use the extra: zoom photography, professional video, heavy gaming, a phone you'll keep five years or more (long updates make the cost per year reasonable), or business use where reliability and security matter. No if you mainly use WhatsApp, M-Pesa, social media and calls: a premium mid-range phone does all that well for half the price. Last year's flagship is often the sweet spot: most of the hardware, still years of updates, at a lower price." },
+        { heading: "Galaxy S Ultra vs iPhone Pro Max", body: x.tableMd(["", "Samsung Galaxy S Ultra", "Apple iPhone Pro Max"], [["Best at", "Zoom range, S Pen, multitasking, customisation", "Video consistency, ecosystem, resale value"], ["Software", "Android with One UI; up to 7 years of updates on recent models", "iOS; typically six or more years"], ["Works best with", "Windows PCs (Phone Link), Galaxy tablets and watches, DeX", "Mac, iPad, Apple Watch, AirPods"], ["Extras", "Built-in S Pen, Samsung DeX desktop mode", "Action button, ProRes/Log video, MagSafe"]]) + `\n\nChoose the **Ultra** if you zoom a lot, want a stylus, or use Windows; choose the **Pro Max** if you shoot a lot of video, use a Mac or iPad, or want the simplest long-term ownership. Both have very good battery life; check recent battery tests for the exact generation.${ultra.length ? `\n\nGalaxy S Ultra in stock:\n\n${list(x, ultra, 4)}` : ""}${pm.length ? `\n\niPhone Pro Max in stock:\n\n${list(x, pm, 4)}` : ""}` },
+        { heading: "Best flagship Android phones", body: `- **Samsung Galaxy S Ultra:** most complete package, local warranty options, long updates.\n- **Google Pixel Pro:** cleanest software, seven years of updates, excellent photo processing (no local Google warranty).\n- **OnePlus 15:** fast performance and very fast charging for the price.\n- **Xiaomi 17 Pro Max and Vivo X300 Ultra:** camera-focused flagships with large sensors.\n\nMany of these are listed \"no warranty\"; check each listing.${android.length ? `\n\nIn stock:\n\n${list(x, android, 6)}` : ""}` },
+        { heading: "Best flagship for battery life and for photography", body: `**Battery:** Pro Max and Ultra models and the newest flagships with silicon-carbon batteries (some Android flagships now ship 6,000–7,000 mAh) last longest; compare independent battery tests of the exact models rather than mAh. **Photography:** camera-focused flagships with large 1-inch-type main sensors and periscope telephotos (such as Vivo's and Xiaomi's Ultra/Pro Max models), the Galaxy S Ultra for zoom and the iPhone Pro Max for video. More in our ${L(x, "/phones/phone-camera-guide-kenya", "camera guide")} and ${L(x, "/phones/phones-for-content-creators-kenya", "content creator guide")}.` },
+        { heading: "Older flagship or new budget phone?", body: "An older flagship usually still beats a new budget phone on camera, screen, speed and build, as long as it has **at least three years of updates left** and a healthy battery (85%+). Avoid flagships near the end of support: without security updates they're risky for M-Pesa and banking apps." },
+      ],
+      faq: [
+        { question: "What makes a smartphone a flagship phone?", answer: "The maker's top processor, best cameras with telephoto, a bright 120 Hz OLED, premium build with IP68, wireless charging and the longest updates." },
+        { question: "Is the Samsung Galaxy Ultra series worth buying?", answer: "Yes if you use the zoom cameras, S Pen and long update support; otherwise an S, S FE or premium mid-range phone is better value." },
+        { question: "Is the iPhone Pro Max worth the extra money?", answer: "If you want the biggest screen, longest battery and top video features; the iPhone 17 Pro has the same cameras in a smaller size." },
+        { question: "How do I choose between Samsung Galaxy Ultra and iPhone Pro Max?", answer: "Ultra for zoom, S Pen and Windows/Android flexibility; Pro Max for video, Apple devices and resale value." },
+        { question: "What is the difference between a premium mid-range phone and a flagship?", answer: "Flagships add the fastest chip, telephoto cameras, premium build, wireless charging and longer updates." },
+        { question: "Are older flagship smartphones still better than new budget phones?", answer: "Usually, if they have three or more years of updates left and a healthy battery." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "foldables",
+  money: ["/phones/samsung-price-kenya", "Galaxy Z Fold and Samsung prices, live"],
+  path: "/phones/foldable-phones-kenya",
+  kw: "foldable phones in Kenya",
+  secondary: ["what is a foldable phone", "is galaxy z fold worth it kenya", "fold vs flip phone", "are foldable phones durable", "how long does a foldable screen last", "foldable phone for business", "disadvantages of foldable phones", "is a flip phone better", "reliable foldable phone brands", "foldable vs flagship"],
+  h1: "Foldable phones in Kenya: Fold vs Flip, durability, business use and whether they're worth it",
+  title: "Foldable Phones in Kenya: Galaxy Z Fold vs Flip, Worth It?",
+  related: ["/phones/flagship-phones-kenya", "/phones/phone-screens-and-durability", "/phones/business-smartphones-kenya"],
+  write(x) {
+    if (!enough(x)) return null;
+    const folds = phones(x).filter((r) => /fold/.test(r.slug));
+    if (!folds.length) return null;
+    return {
+      intro: `A foldable phone has a flexible OLED screen that bends at a hinge. **Book-style** foldables such as the Samsung Galaxy Z Fold open into a small tablet, about 8 inches. **Flip** foldables such as the Galaxy Z Flip fold a normal-size phone in half to fit a pocket. Foldables are now reliable enough for daily use, but they cost more, the inner screen is softer than glass, they have limited dust protection, and screen repairs are expensive. We currently stock ${folds.length} Galaxy Z Fold listing${folds.length > 1 ? "s" : ""} and no Flip models. Below: Fold vs Flip, durability, business use, the downsides, and foldable vs traditional flagship.`,
+      description: "Foldable phones in Kenya: book-style Fold vs Flip, how durable they are, screen care, business productivity, disadvantages, reliable makers and foldable vs flagship.",
+      sections: [
+        { heading: "Fold vs Flip", body: x.tableMd(["", "Book-style (Galaxy Z Fold and similar)", "Flip (Galaxy Z Flip and similar)"], [["Open", "Small tablet (about 7.6–8 inches)", "Normal phone size"], ["Closed", "Full-size phone with outer screen", "Small square with a cover screen"], ["Best for", "Documents, multitasking, reading, video", "Portability, style, hands-free selfies"], ["Price", "Flagship-plus", "Similar to a standard flagship"], ["Battery", "Similar to flagships", "Usually smaller than flagships"]]) },
+        { heading: "Are foldables durable enough for everyday use?", body: "Recent models have stronger hinges and are tested by their makers for hundreds of thousands of folds, and recent Galaxy Z models are rated **IP48**: protection against water, but limited protection against dust and sand. Practical limits: the inner screen has a soft protective layer (don't remove the factory protector, avoid pressing with nails or pens other than approved styluses), the crease is visible at angles, and debris in the hinge can damage the screen. Makers don't promise a screen lifespan in years, and we don't either: care, dust and drops decide most of it." },
+        { heading: "Foldables for business productivity", body: `The Fold's large inner screen runs two or three apps side by side (email, documents, Teams), shows spreadsheets and PDFs properly, and supports Samsung DeX and an S Pen on supported models. For executives and people who read and edit documents on the move, it can replace carrying a phone and a small tablet. Budget for a good case and keep a backup phone for days when the Fold is in for repair. See ${L(x, "/phones/business-smartphones-kenya", "business smartphones")}.` },
+        { heading: "Disadvantages of foldable phones", body: "- High price, and expensive inner-screen repairs.\n- Thicker and heavier than standard flagships (book-style).\n- Visible crease; softer inner screen.\n- Limited dust resistance (IP48).\n- Fewer cases and screen protectors, and fewer repair shops with the right parts.\n- Some apps don't use the large screen well." },
+        { heading: "Is a flip phone better than a normal smartphone?", body: "Better for portability and for people who want to check notifications on the cover screen without opening the phone; not better on battery, camera zoom or durability compared with a similar-price standard flagship. Choose it for size and style, not for specs." },
+        { heading: "Who makes reliable foldables?", body: "Samsung has the longest track record (several generations of Galaxy Z Fold and Flip) and the widest service network in Kenya. Google (Pixel Fold), Honor, Vivo, Xiaomi, Oppo and Motorola also make foldables; availability and local service for those vary." },
+        { heading: "Foldable or traditional flagship?", body: `Choose a **foldable** if you'll use the big screen daily for work, reading or video, and accept the cost and care. Choose a **traditional flagship** (Galaxy S Ultra, iPhone Pro Max) for the best cameras, battery and durability for the money. ${L(x, "/phones/flagship-phones-kenya", "Compare flagships")}.\n\nFoldables in stock:\n\n${list(x, folds, 4)}` },
+      ],
+      faq: [
+        { question: "What is a foldable smartphone?", answer: "A phone with a flexible OLED screen that folds at a hinge: book-style models open into a small tablet, flip models fold in half." },
+        { question: "Are Samsung Galaxy Z Fold phones worth buying in Kenya?", answer: "Yes if you'll use the tablet-size screen for work or video and accept the cost and care; otherwise a standard flagship is better value." },
+        { question: "What is the difference between foldable and flip smartphones?", answer: "Book-style foldables open into a tablet; flips fold a normal-size phone in half for pocketability." },
+        { question: "How long does a foldable smartphone screen last?", answer: "Makers test hinges for many thousands of folds but don't promise a lifespan in years; dust, drops and care decide most of it." },
+        { question: "Are foldable phones suitable for business productivity?", answer: "Yes, book-style models are good for multitasking, documents and spreadsheets on the move." },
+        { question: "What are the disadvantages of buying a foldable phone?", answer: "High price and repair costs, extra weight, a visible crease, a softer inner screen and limited dust resistance." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "creators",
+  money: ["/phones/smartphone-price-kenya", "Camera flagships in stock, live prices"],
+  path: "/phones/phones-for-content-creators-kenya",
+  kw: "best phone for content creators in Kenya",
+  secondary: ["phone for youtube videos", "phone for tiktok creators", "professional video smartphone", "can a phone replace a camera", "4k vs 8k phone video", "low light video phone", "creator phone features", "phone for business content teams"],
+  h1: "Phones for content creators in Kenya: video, 4K vs 8K, low light, audio and creator kit",
+  title: "Best Phone for Content Creators in Kenya: Video and Kit",
+  related: ["/phones/phone-camera-guide-kenya", "/phones/flagship-phones-kenya", "/phones/phone-storage-and-backup-guide"],
+  write(x) {
+    if (!enough(x)) return null;
+    const ph = phones(x);
+    const cam = ph.filter((r) => /iphone.*17-pro|s2[56]-ultra|ultra-(256|512)gb|x300|xiaomi|pixel-(10|11)-pro/.test(r.slug) && !/fold/.test(r.slug));
+    const P = x.P || [];
+    const kit = P.filter((p) => /dji-mobile|dji-mic|lark|osmo-pocket|insta360-invisible/.test(p.slug)).sort((a, b) => a.price - b.price);
+    return {
+      intro: "For YouTube, TikTok and business content, the best phone shoots stable 4K at 60 fps on every camera, handles low light well, records good audio, and has enough storage (256 GB or more). Current Pro and Ultra flagships do this best: iPhone Pro models are widely regarded as the most consistent for video, while Galaxy S Ultra, Pixel Pro and camera-focused Android flagships offer more zoom or AI editing. Audio and light matter as much as the phone, so a wireless microphone and a gimbal often improve videos more than a pricier phone. Below: what to look for, 4K vs 8K, low light, whether a phone can replace a camera, and creator kit we stock.",
+      description: "Phones for content creators in Kenya: video features for YouTube and TikTok, 4K vs 8K, low-light video, whether a phone can replace a camera, and creator kit in stock.",
+      sections: [
+        { heading: "Camera features creators should look for", body: "1. **4K at 60 fps on main, ultra-wide and front cameras**, with consistent colour between them.\n2. **Stabilisation:** OIS on the main camera plus good electronic stabilisation; an action or walking mode for vlogging.\n3. **Front camera with autofocus and 4K** for talking-head videos.\n4. **Log or pro video modes** (e.g. Apple Log on iPhone Pro, Log on recent Galaxy Ultras) if you colour-grade.\n5. **Good microphones and support for USB-C or wireless mics.**\n6. **256 GB–1 TB storage** and fast transfers (USB-C with USB 3 speeds on Pro models).\n7. **Bright screen** for filming outdoors." },
+        { heading: "4K vs 8K video", body: "4K is the standard for YouTube and more than enough for TikTok and Instagram, which compress and usually display at 1080p. 8K (on some Galaxy Ultras and others) gives room to crop and pull still frames, but files are huge, heat builds faster, stabilisation and low light are weaker than in 4K, and few people can watch 8K. Most creators should shoot 4K at 30 or 60 fps." },
+        { heading: "Phones for low-light video", body: "Look for a large main sensor, a wide aperture, OIS and strong night-video processing. Flagship main cameras handle evening events and indoor shoots far better than ultra-wide or telephoto lenses, which get noisy. Add light where you can: a small LED panel or window light helps more than any phone upgrade." },
+        { heading: "Can a phone replace a professional camera?", body: "For social media, vlogs, interviews, product videos and most business content, yes: modern flagships produce excellent results and are far quicker to edit and post. A dedicated camera still wins for shallow depth of field with real lenses, long telephoto sports and wildlife, professional low light, interchangeable lenses and long recording without overheating. Many creators use both: the phone for speed, the camera for hero shots." },
+        { heading: "YouTube, TikTok and business content teams", body: `- **TikTok/Reels:** front-camera quality, quick editing apps (CapCut, the built-in editors), a phone gimbal or tripod.\n- **YouTube:** 4K main camera, good audio (wireless mic), storage and a way to move files to a laptop.\n- **Business content teams:** one standard phone model so colours match across staff, shared cloud storage, and a simple kit (mic, light, gimbal). Laptops for editing: ${L(x, "/best/laptops-for-graphic-design-and-video-editing-kenya", "video editing laptops")}.` },
+        { heading: "Phones for creators in stock", body: `${list(x, cam, 8)}${kit.length ? `\n\nCreator kit in stock:\n\n${kit.slice(0, 6).map((r) => `- ${x.link(r.short, `${x.SITE}/item/${r.slug}`)}: ${x.ksh(r.price)}`).join("\n")}` : ""}\n\nMore on cameras: ${L(x, "/phones/phone-camera-guide-kenya", "phone camera guide")}.` },
+      ],
+      faq: [
+        { question: "What is the best phone for recording professional video content?", answer: "A Pro or Ultra flagship with stable 4K60 on all cameras, OIS, a 4K front camera, log video and good mic support." },
+        { question: "Can a smartphone replace a professional camera for content creation?", answer: "For social media and most business content, yes; dedicated cameras still win for real shallow depth of field, long zoom and professional low light." },
+        { question: "What is the difference between 4K and 8K smartphone video recording?", answer: "8K has four times the pixels for cropping but huge files, more heat and weaker stabilisation; 4K is enough for almost all creators." },
+        { question: "Which smartphones are best for recording videos in low light?", answer: "Flagships with large main sensors, wide apertures, OIS and strong night-video processing; add light where possible." },
+        { question: "What camera features should a YouTube or TikTok creator look for?", answer: "4K60 on all cameras, good stabilisation, a 4K autofocus front camera, mic support and 256 GB+ storage." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "ecosystem",
+  money: ["/phones/smartphone-price-kenya", "Phones in stock, live prices"],
+  path: "/phones/phone-and-laptop-ecosystem-guide",
+  kw: "phone and laptop ecosystem",
+  secondary: ["samsung phone with windows", "iphone with windows laptop", "apple ecosystem advantages", "android to windows file sharing", "phone link windows", "quick share windows", "choose phone that works with my devices"],
+  h1: "Phones that work well with your laptop: Samsung and Windows, iPhone and Windows, the Apple ecosystem and file sharing",
+  title: "Phone and Laptop Ecosystem: Samsung, iPhone and Windows",
+  related: ["/phones/android-vs-iphone-updates-and-data-transfer", "/phones/phone-storage-and-backup-guide", "/phones/iphone-buying-guide-kenya"],
+  write(x) {
+    if (!enough(x)) return null;
+    return {
+      intro: "Choose a phone that fits the computer you already use. **Android phones, especially Samsung Galaxy, work best with Windows laptops**: Phone Link shows calls, texts, notifications and photos on the PC, and Quick Share sends files wirelessly. **iPhones work best with Macs and iPads**, where AirDrop, Handoff and iPhone Mirroring are seamless. An iPhone still works with Windows, with fewer features. Below: Samsung and Windows, iPhone and Windows, the Apple ecosystem, sharing files from Android to Windows, and how to choose.",
+      description: "Phones that work with your laptop: Samsung and Windows (Phone Link, Quick Share), iPhone with Windows, Apple ecosystem benefits, Android-to-Windows file sharing and choosing.",
+      sections: [
+        { heading: "Samsung phones and Windows PCs", body: "Galaxy phones come with **Link to Windows** built in; on Windows 11 the **Phone Link** app connects to it. You can make and take calls from the PC, read and reply to messages, see notifications, view recent photos, copy and paste between phone and PC, and on supported Galaxy phones run phone apps in windows on the PC. **Quick Share** sends files between Galaxy phones and Windows PCs (and other Android phones). Galaxy Book laptops add extras such as using the phone as a webcam and continuing browsing across devices." },
+        { heading: "Can an iPhone work with a Windows laptop?", body: "Yes, with fewer features than on a Mac. **Phone Link for iPhone** shows notifications and lets you make calls and send messages from the PC (with limits: no group messages or photos in messages). **iCloud for Windows** syncs iCloud Photos, iCloud Drive files and passwords; the **Apple Devices** app backs up and updates the iPhone over USB. There's no AirDrop to Windows: use iCloud Drive, OneDrive, email or a USB cable for files." },
+        { heading: "Advantages of the Apple ecosystem", body: "With an iPhone, Mac, iPad, Apple Watch and AirPods on the same Apple Account: **AirDrop** file sharing, **Handoff** (start on one device, continue on another), **Universal Clipboard**, calls and iMessage on the Mac, **iPhone Mirroring** (use the iPhone from the Mac), Continuity Camera (iPhone as a webcam), automatic AirPods switching, and unlocking the Mac with the Watch. The downside: it works best when everything is Apple, and switching away later takes more effort." },
+        { heading: "Sharing files from Android to Windows wirelessly", body: "- **Quick Share for Windows** (Google's app): send files between Android phones and Windows PCs nearby.\n- **Phone Link:** recent photos and screenshots appear on the PC; drag and drop on supported Samsung phones.\n- **Cloud:** Google Drive, OneDrive or Google Photos for larger or shared folders.\n- **USB cable:** fastest for big video files (choose File transfer mode)." },
+        { heading: "How to choose a phone that works with your devices", body: `- Windows laptop + Galaxy phone: the smoothest Windows experience; consider ${L(x, "/phones/samsung-price-kenya", "Samsung phones")}.\n- Mac or iPad: an iPhone gets the most out of it: ${L(x, "/phones/iphone-price-kenya", "iPhone prices")}.\n- Mixed devices: Android with Google services (Gmail, Drive, Photos) works on any computer via the browser; iPhones work with Windows through iCloud and Phone Link.\n- Smartwatch and earbuds: Apple Watch needs an iPhone; Galaxy Watch works best with Galaxy phones.\n\nLaptops for either: ${L(x, "/learn/macbook-buying-guide-kenya", "MacBook buying guide")} and ${L(x, "/best/business-laptops-kenya", "business laptops")}.` },
+      ],
+      faq: [
+        { question: "How do Samsung phones work with Windows computers?", answer: "Through Link to Windows and Phone Link: calls, messages, notifications, photos, copy/paste and app streaming on the PC, plus Quick Share for files." },
+        { question: "Can an iPhone work seamlessly with a Windows laptop?", answer: "Partly: Phone Link handles calls, messages and notifications, and iCloud for Windows syncs photos and files, but there's no AirDrop or Handoff." },
+        { question: "What are the advantages of using devices within the Apple ecosystem?", answer: "AirDrop, Handoff, Universal Clipboard, iPhone Mirroring, calls and messages on the Mac, and automatic AirPods switching." },
+        { question: "Can Android phones share files with Windows computers wirelessly?", answer: "Yes, with Quick Share for Windows, Phone Link or cloud storage." },
+        { question: "How do I choose a smartphone that works well with my other devices?", answer: "Galaxy or Android for Windows users; iPhone for Mac and iPad users; Apple Watch requires an iPhone." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "advanced-features",
+  money: ["/phones/samsung-price-kenya", "Samsung phones with DeX, live prices"],
+  path: "/phones/samsung-dex-otg-uwb-and-satellite-features",
+  kw: "Samsung DeX",
+  secondary: ["phone to external monitor", "phones with desktop mode", "usb otg phone", "ultra wideband phone", "bluetooth le audio", "bluetooth 5.2 vs 5.3 vs 5.4", "satellite phone features", "emergency sos via satellite kenya", "phone as hotspot vs mifi", "best phone for travellers"],
+  h1: "Advanced phone features: Samsung DeX and external monitors, USB OTG, Ultra Wideband, Bluetooth LE Audio and satellite SOS",
+  title: "Samsung DeX, USB OTG, UWB and Satellite Phone Features",
+  related: ["/phones/5g-esim-and-phone-connectivity-kenya", "/phones/phone-and-laptop-ecosystem-guide", "/phones/business-smartphones-kenya"],
+  write(x) {
+    if (!enough(x)) return null;
+    return {
+      intro: "Many premium phones now go beyond calls and apps. **Samsung DeX** turns a supported Galaxy phone into a desktop computer on a monitor. **USB OTG** connects flash drives, keyboards and card readers. **Ultra Wideband (UWB)** finds tags and keys precisely. **Bluetooth LE Audio** improves wireless sound. Some phones can also send **emergency messages by satellite**. Having the hardware isn't the same as having the service: satellite features work only in countries where they've launched, and Kenya isn't on the main providers' lists at the time of writing. Below: each feature, which phones support it, and travel connectivity.",
+      description: "Advanced phone features: Samsung DeX and external monitors, USB OTG, Ultra Wideband, Bluetooth LE Audio and versions, satellite SOS availability, hotspots and travel.",
+      sections: [
+        { heading: "Connecting a phone to an external monitor; Samsung DeX", body: "A phone can output video over USB-C only if its port supports **DisplayPort Alt Mode**: most Galaxy S, Z Fold and Galaxy Tab models, iPhone 15 and later, and many recent flagships do; many budget phones (USB 2.0 ports) don't. With a USB-C-to-HDMI adapter or a USB-C monitor you can mirror the screen (presentations, video).\n\n**Samsung DeX** goes further on supported Galaxy S and Z phones: a desktop layout with resizable windows, a taskbar, and keyboard and mouse support, so you can work in Office, browsers and email on a monitor. Check that your exact model supports DeX on Samsung's site. Motorola and some other makers offer similar desktop modes; recent Android versions are adding a desktop mode of their own." },
+        { heading: "USB OTG: what you can connect", body: "USB On-The-Go lets a phone act as the host for USB devices through its USB-C port (or an adapter): **flash drives and card readers** (move photos and files), **keyboards and mice**, **USB microphones**, **game controllers**, **Ethernet adapters** and some printers. Most Android phones support it; iPhones with USB-C connect drives, keyboards and many accessories too. Power-hungry devices (external hard drives) may need their own power." },
+        { heading: "What is Ultra Wideband (UWB)?", body: "UWB is a short-range radio that measures distance and direction very precisely: **Precision Finding** for AirTags and Galaxy SmartTags, digital car keys on supported cars, and quicker file sharing direction. It's on iPhone 11 and later (except the SE models) and on many Android flagships, often only the Plus, Ultra or Pro models: check the exact model. Some countries restrict UWB use, and features depend on both devices supporting it." },
+        { heading: "Bluetooth LE Audio and Bluetooth versions", body: x.tableMd(["Version / feature", "What it adds"], [["Bluetooth 5.2", "The foundation for LE Audio (isochronous channels), better power control"], ["Bluetooth 5.3", "More efficient connections, better reliability with many devices"], ["Bluetooth 5.4", "Encrypted advertising and features for large networks of small devices (e.g. electronic shelf labels)"], ["LE Audio (LC3 codec)", "Better sound at lower bit rates, lower power, hearing-aid support"], ["Auracast", "Broadcast audio to many headphones at once"]]) + "\n\nHigher versions don't help unless your earbuds or speakers also support them; LE Audio needs both phone and earbuds to support it." },
+        { heading: "Satellite messaging and emergency SOS", body: "Some phones (iPhone 14 and later, Pixel 9 and later, some Galaxy and Huawei models) have hardware to send emergency texts or messages via satellite when there's no mobile signal. These services only work in countries where Apple, Google, Samsung or their partners have launched them, and require the phone to be in a supported region. **At the time of writing, these services are not listed as available in Kenya** in the providers' country lists, so don't rely on them here; check the maker's current country list before travelling. In Kenya, a charged phone, a power bank and telling someone your route remain the practical safety steps." },
+        { heading: "Phone hotspot vs a MiFi router, and travel connectivity", body: "A phone hotspot works well for a laptop or two for a few hours, but drains the battery and heats the phone. A **MiFi/portable router** suits all-day sharing, more devices and keeping your phone's battery free. For travellers: an **eSIM-capable dual-SIM phone** lets you keep your Kenyan line and add a local or travel eSIM abroad; check the phone supports the destination's bands; carry a USB-C PD charger with plug adapters; and enable Wi-Fi calling where your network supports it. More: " + L(x, "/phones/5g-esim-and-phone-connectivity-kenya", "5G, eSIM and dual SIM") + "." },
+      ],
+      faq: [
+        { question: "Can a smartphone connect to an external monitor?", answer: "Yes if its USB-C port supports DisplayPort Alt Mode (most Galaxy S/Z, iPhone 15 and later, many flagships); many budget phones can't." },
+        { question: "Which smartphones support desktop modes such as Samsung DeX?", answer: "Supported Galaxy S and Z models and Galaxy tablets; check your exact model on Samsung's site." },
+        { question: "What is USB OTG and what can I connect to my phone?", answer: "It lets the phone host USB devices: flash drives, card readers, keyboards, mice, mics, controllers and Ethernet adapters." },
+        { question: "What is Ultra Wideband technology in smartphones?", answer: "A precise short-range radio for finding tags, digital car keys and directional sharing, on iPhone 11+ and many Android flagships." },
+        { question: "Which smartphones support emergency satellite communication?", answer: "iPhone 14+, Pixel 9+ and some others, but only where the service has launched; it isn't listed for Kenya at the time of writing." },
+        { question: "What is the difference between Bluetooth 5.2, 5.3 and 5.4?", answer: "5.2 enabled LE Audio, 5.3 improved efficiency and reliability, 5.4 added encrypted advertising and large-network features." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "privacy",
+  money: ["/phones/smartphone-price-kenya", "Phones with long security updates, live prices"],
+  path: "/phones/phone-privacy-spyware-and-sim-swap-kenya",
+  kw: "how to tell if your phone has spyware",
+  secondary: ["end to end encryption phone", "stop phone tracking", "dangerous app permissions", "whatsapp account hacked", "sim swap fraud kenya", "secure folder android", "apple lockdown mode", "secure phone for business banking", "premium phone security features"],
+  h1: "Phone privacy in Kenya: spyware signs, app permissions, WhatsApp takeovers, SIM swap fraud and secure folders",
+  title: "Phone Spyware, WhatsApp Hacks and SIM Swap Fraud in Kenya",
+  related: ["/phones/phone-security-and-stolen-phone-kenya", "/phones/business-smartphones-kenya", "/phones/android-vs-iphone-updates-and-data-transfer"],
+  write(x) {
+    if (!enough(x)) return null;
+    return {
+      intro: "No single symptom proves a phone has spyware: battery drain, heat or slowness usually have ordinary causes. The real warning signs are an app you didn't install, an app with Accessibility or device-admin rights it doesn't need, or an unknown management profile. Below: checking for spyware safely, permissions to refuse, limiting tracking, recovering a hijacked WhatsApp account, protecting yourself from SIM swap fraud in Kenya, secure folders and Apple's Lockdown Mode, and securing a phone used for business banking. Never share PINs, passwords or one-time codes with anyone, including people claiming to be from Safaricom, your bank or WhatsApp.",
+      description: "Phone privacy in Kenya: spyware warning signs, app permissions to refuse, limiting tracking, WhatsApp takeovers, SIM swap fraud, Secure Folder, Lockdown Mode and business banking.",
+      sections: [
+        { heading: "Could my phone have spyware?", body: "**Signs worth checking** (not proof on their own): apps you don't recognise; apps with **Accessibility**, **device admin**, notification-access or \"install unknown apps\" rights; on iPhone, an unknown profile under Settings → General → **VPN & Device Management**; settings changing by themselves; your accounts showing logins you didn't make.\n\n**Safe steps:** update the phone; review Settings → Security & privacy (Android) and remove unknown apps and admin rights; run **Google Play Protect**; on iPhone remove unknown profiles; change your Google/Apple password from another device and sign out other sessions; turn on two-step verification. If you still suspect monitoring (for example by an abusive partner), back up your photos and contacts and factory reset, then restore only what you need. Be wary of \"spyware detector\" apps: many are themselves unreliable or abusive." },
+        { heading: "App permissions to refuse", body: "- **Accessibility** (lets an app read and control your screen) for anything that isn't a genuine accessibility tool.\n- **Device admin** for apps other than work management or Find Hub.\n- **SMS and call logs** for apps that don't need them (loan apps are notorious).\n- **Contacts** for loan and lottery apps.\n- **Display over other apps** and **install unknown apps**.\n- **Precise location** for apps that only need your town.\n\nReview them in Settings → Security & privacy → Privacy → Permission manager (Android) or Settings → Privacy & Security (iPhone)." },
+        { heading: "Limiting tracking", body: "Give apps **approximate** rather than precise location, and \"while using\" rather than always. On iPhone, turn off **Allow Apps to Request to Track**; on Android, delete your **advertising ID** (Settings → Privacy → Ads). Review Google's Timeline and web activity settings, turn off Bluetooth and Wi-Fi scanning if you don't need them, and check what's shared with family members in Find My or Google's location sharing. Privacy settings reduce tracking but can't stop all data collection by apps you use." },
+        { heading: "End-to-end encryption", body: "End-to-end encryption (E2EE) means only the sender and recipient can read a message: WhatsApp chats and calls, iMessage and FaceTime, Signal and Google Messages (RCS between supported users) use it. It doesn't protect messages after they reach a compromised phone, and **backups** may not be E2EE unless you turn it on (WhatsApp → Settings → Chats → Chat backup → End-to-end encrypted backup; Apple's Advanced Data Protection for iCloud)." },
+        { heading: "Someone took over my WhatsApp", body: "1. Open WhatsApp on your phone and verify your number again with the SMS code: this logs the other person out.\n2. If they set a two-step PIN you don't know, you may have to wait for the reset period WhatsApp shows.\n3. Check **Linked devices** and log out any you don't recognise.\n4. Turn on **two-step verification** (Settings → Account) and add an email.\n5. Warn your contacts not to send money to requests from your account.\n6. Contact WhatsApp support from Settings → Help if you can't get back in.\n\nTakeovers usually start with someone tricking you into sharing the 6-digit code; never share it." },
+        { heading: "Protecting yourself from SIM swap fraud in Kenya", body: "SIM swap fraud is when someone gets a replacement SIM for your number to receive your M-Pesa and bank codes. Protect yourself: never share your ID number, M-Pesa PIN or personal details with callers; keep your M-Pesa PIN secret and different from other PINs; use bank apps with app-based or biometric approval rather than SMS codes where offered; and **if your phone suddenly shows \"No service\" or \"SIM not registered\" while others have signal, call your network immediately from another phone** (Safaricom: 0722 000 100) and your bank. Forward scam SMS to 333." },
+        { heading: "Secure Folder, Private Space and Lockdown Mode", body: "- **Samsung Secure Folder** (Knox) is a separate encrypted space with its own lock for private apps, photos and files.\n- **Private Space** (Android 15 and later on many phones) hides apps in a locked area that doesn't show in notifications or recents when locked.\n- **Apple Lockdown Mode** (Settings → Privacy & Security → Lockdown Mode) is extreme protection for people who may be targeted by sophisticated spyware (journalists, activists, executives): it blocks most message attachments and link previews, unknown FaceTime calls, some web technologies and wired connections when locked. Most people don't need it; it makes some apps and sites work differently." },
+        { heading: "A phone for business banking, and security features to prioritise", body: `For business banking: use an up-to-date phone with years of security updates left; install banking apps only from Google Play or the App Store; don't root, jailbreak or sideload; use strong biometrics plus a PIN; keep the banking app off shared phones; enable transaction alerts and limits; and consider a dedicated phone for finance staff managed by your IT (MDM). When buying a premium phone, prioritise: **years of security updates**, a hardware security chip (Apple Secure Enclave, Google Titan M2, Samsung Knox Vault), strong biometrics, theft protection features, and encryption (standard on modern phones). More: ${L(x, "/phones/phone-security-and-stolen-phone-kenya", "stolen phones and M-Pesa protection")}.` },
+      ],
+      faq: [
+        { question: "How can I tell whether my smartphone has spyware?", answer: "Look for unknown apps, apps with Accessibility or device-admin rights, unknown iPhone profiles and unexplained logins; battery drain alone doesn't prove spyware." },
+        { question: "What permissions should I avoid giving mobile applications?", answer: "Accessibility, device admin, SMS, contacts, display-over-apps and install-unknown-apps for apps that don't genuinely need them." },
+        { question: "What should I do if someone gains access to my WhatsApp account?", answer: "Re-verify your number, log out unknown linked devices, turn on two-step verification and warn contacts." },
+        { question: "How do I protect my smartphone against SIM swap fraud in Kenya?", answer: "Never share ID, PINs or codes; use app-based bank approvals; and if your phone suddenly loses service, call your network and bank immediately from another phone." },
+        { question: "What is a secure folder on Android phones?", answer: "A separate encrypted space with its own lock (Samsung Secure Folder, Android Private Space) for private apps and files." },
+        { question: "How does Apple's Lockdown Mode work?", answer: "It blocks most attachments, link previews, unknown FaceTime calls and some web features to protect people targeted by advanced spyware." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "enterprise-phones",
+  money: ["/phones/business-smartphones-kenya", "Business phones and bulk quotes"],
+  path: "/phones/company-phones-mdm-and-deployment-kenya",
+  kw: "mobile device management for business",
+  secondary: ["mdm kenya", "android enterprise zero touch", "apple business manager", "remotely configure employee phones", "phone replacement cycle budget", "phones for multiple branches", "phone for doctors", "phone for construction workers", "phone for warehouse inventory", "phone for executives", "phone for field sales team", "phone for travel photographers"],
+  h1: "Company phones: mobile device management (MDM), deployment across branches, replacement budgets and phones by role",
+  title: "Mobile Device Management for Business: Company Phones Guide",
+  related: ["/phones/business-smartphones-kenya", "/phones/phone-privacy-spyware-and-sim-swap-kenya", "/learn/business-laptop-procurement-kenya"],
+  write(x) {
+    if (!enough(x)) return null;
+    const ph = phones(x);
+    const long = ph.filter((r) => /pixel-(9|10|11)|s2[56]|iphone/.test(r.slug));
+    return {
+      intro: "Mobile device management (MDM) lets a company set up, secure and control its phones centrally. You can enrol new phones automatically, push apps and Wi-Fi settings, enforce screen locks and updates, keep work data separate from personal data, track the inventory, and lock or wipe a lost phone. Any business with more than a handful of company phones, or staff using personal phones for work email, benefits from it. Below: what MDM does, how Android Enterprise and Apple Business Manager work, deploying across branches, budgeting replacements, and which phones suit doctors, site workers, warehouses, sales teams, executives and travelling photographers. ECB Technologies supplies the phones; MDM is set up by your IT team or an IT provider.",
+      description: "Company phones in Kenya: what mobile device management does, Android Enterprise and Apple Business Manager, multi-branch deployment, replacement budgets and phones by role.",
+      sections: [
+        { heading: "What MDM does, and how it differs from consumer tools", body: x.tableMd(["Capability", "Consumer tools (Find Hub, Find My, Samsung Find)", "Enterprise MDM"], [["Enrolment", "Each user sets up their own phone", "Automatic enrolment on first boot (zero-touch, Knox Mobile Enrollment, Apple Automated Device Enrollment)"], ["Configuration", "Manual", "Wi-Fi, email, VPN, apps and restrictions pushed remotely"], ["Security policies", "User's choice", "Enforced PIN/biometrics, encryption, update deadlines, blocked sideloading"], ["App management", "User installs", "Approved apps pushed and updated; work apps in a work profile"], ["Tracking and inventory", "Locate one phone", "Fleet inventory, compliance reports"], ["Lost phones", "Lock, erase", "Lock, wipe work data only, or full wipe; Factory Reset Protection for company"], ["Compliance monitoring", "None", "Flags out-of-date or rooted phones and can block access to company email"]]) },
+        { heading: "Android Enterprise and Samsung Knox", body: "Android Enterprise is Google's framework that MDM tools (Microsoft Intune, Google's endpoint management, Samsung Knox Manage, SOTI, ManageEngine and others) use. Main setups:\n\n- **Work profile (BYOD):** work apps in a separate, badge-marked profile on a personal phone; the company manages only that.\n- **Fully managed:** company-owned phones fully controlled by IT.\n- **Dedicated devices:** single-purpose phones (POS, delivery, kiosk) locked to a few apps.\n\n**Zero-touch enrolment** (through participating resellers) and **Samsung Knox Mobile Enrollment** make new phones enrol themselves on first boot. QR-code enrolment works for phones bought anywhere." },
+        { heading: "Apple Business Manager for iPhones", body: "Apple Business Manager (ABM) is a free Apple portal that links company-owned iPhones to your MDM. Phones bought from Apple or participating resellers can be added automatically (Automated Device Enrollment); others can be added with Apple Configurator, with a provisional period during which the user can remove enrolment. ABM also handles buying app licences in volume and Managed Apple Accounts for staff. Supervised iPhones allow stronger controls." },
+        { heading: "Deploying phones across several branches", body: "- **Standardise** on one or two models available for long enough to replace failures with the same model.\n- **Enrol everything in MDM** before phones leave head office, or use zero-touch/ADE so branches can unbox and go.\n- **Check coverage** for each branch's location and choose the network (or dual SIM) accordingly; agree a corporate data plan.\n- **Spares** at each branch (about 1 per 10–20 phones) and a process for swapping faulty ones.\n- **Asset register** with IMEI, user, branch, purchase date and warranty.\n- **Policies** for lost phones, leavers and personal use, in writing." },
+        { heading: "Budgeting for replacement cycles", body: "Most companies replace phones every 2–4 years, ideally before security updates end. Budget per year = (number of phones × average price) ÷ years in the cycle, plus 10–15% for repairs, batteries, cases and losses. Phones with long update support (recent Galaxy S, Pixel, iPhone, and many recent Galaxy A models) can stay in service longer, lowering the yearly cost. Stagger purchases so about a third of phones are replaced each year." },
+        { heading: "Phones by role", body: x.tableMd(["Role", "What matters"], [["Doctors and healthcare", "Strong security (patient data is sensitive under the Data Protection Act), long updates, good camera for documentation, easy cleaning; MDM with a work profile"], ["Construction and outdoor workers", "IP68, toughened glass, rugged case or rugged phone, big battery, loud speaker, bright screen"], ["Warehouse and inventory", "Fast barcode scanning (camera scanning apps work for light use; dedicated rugged scanners for heavy use), dedicated-device mode, all-shift battery"], ["Field sales", "All-day battery, GPS, dual SIM, CRM apps, mid-range model standardised across the team"], ["Executives", "Flagship or foldable, strong security, long updates, good call quality"], ["Travelling photographers", "Camera flagship with telephoto, 512 GB+, dual SIM/eSIM for travel, fast charging"]]) + "\n\nWe don't stock rugged phones or dedicated barcode scanners; for those, ask a specialist supplier." },
+        { heading: "Phones with long update support in stock", body: `${list(x, long, 8)}\n\nFor quotes on several phones, message us on WhatsApp (${x.PHONE}) with the models and quantities. More: ${L(x, "/phones/business-smartphones-kenya", "business smartphones")} and ${L(x, "/learn/business-laptop-procurement-kenya", "business laptop procurement")}.` },
+      ],
+      faq: [
+        { question: "What is mobile device management and why do businesses need it?", answer: "Software to enrol, configure, secure, track and wipe company phones centrally; it protects company data and saves IT time." },
+        { question: "How can companies remotely configure employee smartphones?", answer: "With an MDM using Android Enterprise (zero-touch or Knox Mobile Enrollment) or Apple Business Manager for iPhones." },
+        { question: "How should a business budget for smartphone replacement cycles?", answer: "Phones × average price ÷ years in the cycle (2–4), plus 10–15% for repairs and losses; stagger replacements." },
+        { question: "What should Kenyan companies consider before deploying smartphones across multiple branches?", answer: "Standard models, MDM enrolment, network coverage per branch, data plans, spares, an asset register and written policies." },
+        { question: "Which smartphone is best for doctors and healthcare professionals?", answer: "A secure phone with long updates, strong biometrics and MDM work profile, because patient data is sensitive." },
+        { question: "Which phones are suitable for warehouse and inventory management?", answer: "For light use, phones with camera-based scanning apps; for heavy scanning, rugged devices with built-in scanners." },
+      ],
+    };
+  },
+});

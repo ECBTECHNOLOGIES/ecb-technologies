@@ -1,6 +1,6 @@
-# Mobile phones, 200 questions: content map
+# Mobile phones, 300 questions: content map
 
-Separate /phones/ section. 23 live pages after expansion 2.0 (questions 1–100: 15 live pages: 10 consolidated guides and 5 live-stock price pages (smartphones, iPhone, Samsung, Google Pixel, iPad). No budget price pages under KSh 47,500 (no stock), no Tecno/Infinix/Redmi/Oppo pages (not stocked). Updated 29 Nov 2026.
+Separate /phones/ section. 30 live pages after expansion 3.0 (23 after 2.0 (questions 1–100: 15 live pages: 10 consolidated guides and 5 live-stock price pages (smartphones, iPhone, Samsung, Google Pixel, iPad). No budget price pages under KSh 47,500 (no stock), no Tecno/Infinix/Redmi/Oppo pages (not stocked). Updated 29 Nov 2026.
 
 | # | Question | Page | Decision | Notes |
 |---|---|---|---|---|
@@ -211,3 +211,110 @@ Eight new consolidated guides; network and business questions expanded on the ex
 | 198 | Managing many phones? | `/phones/business-smartphones-kenya` | Existing page expansion (sections + FAQ) | MDM not claimed as ECB service |
 | 199 | Long-term business specs? | `/phones/business-smartphones-kenya` | Existing page expansion (sections + FAQ) |  |
 | 200 | Genuine phones with business support? | `/phones/business-smartphones-kenya` | Existing page expansion (sections + FAQ) | WhatsApp quotes; no invented discounts; bulk page not built (would duplicate) |
+
+## Questions 201–300 (expansion 3.0)
+
+Seven new consolidated guides; value, camera, battery, updates, storage and longevity questions expanded on existing guides. No budget pages under KSh 47,500 (no stock), no flip-phone or rugged-phone pages (not stocked).
+
+| # | Question | Page | Decision | Notes |
+|---|---|---|---|---|
+| 201 | Best under KSh 25,000? | `/phones/smartphone-buying-guide-kenya` | Supporting FAQ | No stock under ~KSh 47,500: guidance, no landing page |
+| 202 | Best value under KSh 35,000? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion | No stock; spec guidance |
+| 203 | Worth over KSh 100,000? | `/phones/flagship-phones-kenya` | New consolidated guide | + FAQ on buying guide |
+| 204 | Budget vs mid vs flagship? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion |  |
+| 205 | Last year's flagship vs this year's mid-range? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion |  |
+| 206 | Lowest cost per year? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion | Formula; illustrative example |
+| 207 | How much for everyday use? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion |  |
+| 208 | Best time to buy? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion | Launch cycles; no price predictions |
+| 209 | Compare retailers? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion | Variant/warranty checklist; no competitor claims |
+| 210 | Hidden costs? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion |  |
+| 211 | What makes a flagship? | `/phones/flagship-phones-kenya` | New consolidated guide | Tier table |
+| 212 | Best flagship Android? | `/phones/flagship-phones-kenya` | Consolidated | Stocked flagships; no single winner |
+| 213 | Galaxy Ultra worth it? | `/phones/flagship-phones-kenya` | Consolidated | S25/S26 Ultra in stock |
+| 214 | iPhone Pro Max worth it? | `/phones/flagship-phones-kenya` | Consolidated | 16/17 Pro Max in stock |
+| 215 | Premium mid-range vs flagship? | `/phones/flagship-phones-kenya` | Consolidated |  |
+| 216 | Best overall performance? | `/phones/flagship-phones-kenya` | Consolidated | No invented benchmarks |
+| 217 | Best battery premium phone? | `/phones/flagship-phones-kenya` | Consolidated | Points to independent tests |
+| 218 | Best flagship for photography? | `/phones/flagship-phones-kenya` | Consolidated | + creators guide |
+| 219 | Older flagship vs new budget? | `/phones/flagship-phones-kenya` | Consolidated | Update-years rule |
+| 220 | Ultra vs Pro Max? | `/phones/flagship-phones-kenya` | Consolidated | Comparison table + stock |
+| 221 | What is a foldable? | `/phones/foldable-phones-kenya` | New consolidated guide | Fold 7, Fold 8 Ultra in stock |
+| 222 | Galaxy Z Fold worth it? | `/phones/foldable-phones-kenya` | Consolidated |  |
+| 223 | Foldable vs flip? | `/phones/foldable-phones-kenya` | Consolidated | No flips stocked (stated) |
+| 224 | Foldable durability? | `/phones/foldable-phones-kenya` | Consolidated | IP48 noted |
+| 225 | Foldable screen lifespan? | `/phones/foldable-phones-kenya` | Consolidated | No lifespan figures invented |
+| 226 | Foldables for business? | `/phones/foldable-phones-kenya` | Consolidated |  |
+| 227 | Foldable disadvantages? | `/phones/foldable-phones-kenya` | Consolidated |  |
+| 228 | Flip vs normal phone? | `/phones/foldable-phones-kenya` | Consolidated |  |
+| 229 | Reliable foldable makers? | `/phones/foldable-phones-kenya` | Consolidated |  |
+| 230 | Foldable or flagship? | `/phones/foldable-phones-kenya` | Consolidated |  |
+| 231 | Sensor vs megapixels? | `/phones/phone-camera-guide-kenya` | Existing page expansion |  |
+| 232 | Why sensor size matters? | `/phones/phone-camera-guide-kenya` | Existing page expansion |  |
+| 233 | Computational photography? | `/phones/phone-camera-guide-kenya` | Existing page expansion |  |
+| 234 | Optical vs periscope zoom? | `/phones/phone-camera-guide-kenya` | Existing page expansion |  |
+| 235 | Best for portraits? | `/phones/phone-camera-guide-kenya` | Existing page expansion |  |
+| 236 | Best for professional video? | `/phones/phones-for-content-creators-kenya` | New consolidated guide |  |
+| 237 | Phone replace a pro camera? | `/phones/phones-for-content-creators-kenya` | Consolidated | Not in every scenario |
+| 238 | 4K vs 8K? | `/phones/phones-for-content-creators-kenya` | Consolidated |  |
+| 239 | Low-light video? | `/phones/phones-for-content-creators-kenya` | Consolidated |  |
+| 240 | YouTube/TikTok features? | `/phones/phones-for-content-creators-kenya` | Consolidated | Creator kit in stock (DJI, Hollyland, Insta360) |
+| 241 | Silicon-carbon batteries? | `/phones/phone-battery-and-charging-guide` | Existing page expansion |  |
+| 242 | Bigger batteries always better? | `/phones/phone-battery-and-charging-guide` | Existing page expansion |  |
+| 243 | Reverse wireless charging? | `/phones/phone-battery-and-charging-guide` | Existing page expansion | Brand features, model check |
+| 244 | Bypass charging? | `/phones/phone-battery-and-charging-guide` | Existing page expansion |  |
+| 245 | Overnight charging? | `/phones/phone-battery-and-charging-guide` | Existing page expansion | No blanket claims |
+| 246 | Charge cycles? | `/phones/phone-battery-and-charging-guide` | Existing page expansion | Only published ratings (Apple) |
+| 247 | iPhone cycle count? | `/phones/phone-battery-and-charging-guide` | Existing page expansion |  |
+| 248 | Slow with fast charger? | `/phones/phone-battery-and-charging-guide` | Existing page expansion |  |
+| 249 | 100W safe? | `/phones/phone-battery-and-charging-guide` | Existing page expansion |  |
+| 250 | Maximise lifespan? | `/phones/phone-battery-and-charging-guide` | Existing page expansion |  |
+| 251 | Longest software support? | `/phones/android-vs-iphone-updates-and-data-transfer` | Existing page expansion | Existing table + FAQ |
+| 252 | When updates stop? | `/phones/android-vs-iphone-updates-and-data-transfer` | Existing page expansion |  |
+| 253 | Newer Android on old phone? | `/phones/android-vs-iphone-updates-and-data-transfer` | Existing page expansion | Custom ROM risks |
+| 254 | Android Go? | `/phones/android-vs-iphone-updates-and-data-transfer` | Existing page expansion |  |
+| 255 | Patches vs major updates? | `/phones/android-vs-iphone-updates-and-data-transfer` | Existing page expansion |  |
+| 256 | Samsung with Windows? | `/phones/phone-and-laptop-ecosystem-guide` | New consolidated guide | Cross-links to laptops |
+| 257 | iPhone with Windows? | `/phones/phone-and-laptop-ecosystem-guide` | Consolidated |  |
+| 258 | Apple ecosystem? | `/phones/phone-and-laptop-ecosystem-guide` | Consolidated |  |
+| 259 | Android–Windows file sharing? | `/phones/phone-and-laptop-ecosystem-guide` | Consolidated |  |
+| 260 | Phone that fits my devices? | `/phones/phone-and-laptop-ecosystem-guide` | Consolidated |  |
+| 261 | Satellite connectivity? | `/phones/samsung-dex-otg-uwb-and-satellite-features` | New consolidated guide | Not listed for Kenya (stated) |
+| 262 | Emergency satellite phones? | `/phones/samsung-dex-otg-uwb-and-satellite-features` | Consolidated | Hardware vs service availability |
+| 263 | Ultra Wideband? | `/phones/samsung-dex-otg-uwb-and-satellite-features` | Consolidated |  |
+| 264 | Bluetooth LE Audio? | `/phones/samsung-dex-otg-uwb-and-satellite-features` | Consolidated |  |
+| 265 | Bluetooth 5.2/5.3/5.4? | `/phones/samsung-dex-otg-uwb-and-satellite-features` | Consolidated |  |
+| 266 | Phone to external monitor? | `/phones/samsung-dex-otg-uwb-and-satellite-features` | Consolidated | DP Alt Mode |
+| 267 | Samsung DeX? | `/phones/samsung-dex-otg-uwb-and-satellite-features` | Consolidated | Primary keyword |
+| 268 | USB OTG? | `/phones/samsung-dex-otg-uwb-and-satellite-features` | Consolidated |  |
+| 269 | Phone vs MiFi? | `/phones/samsung-dex-otg-uwb-and-satellite-features` | Consolidated |  |
+| 270 | Travellers? | `/phones/samsung-dex-otg-uwb-and-satellite-features` | Consolidated |  |
+| 271 | End-to-end encryption? | `/phones/phone-privacy-spyware-and-sim-swap-kenya` | New consolidated guide |  |
+| 272 | Stop tracking? | `/phones/phone-privacy-spyware-and-sim-swap-kenya` | Consolidated |  |
+| 273 | Permissions to avoid? | `/phones/phone-privacy-spyware-and-sim-swap-kenya` | Consolidated |  |
+| 274 | Spyware signs? | `/phones/phone-privacy-spyware-and-sim-swap-kenya` | Consolidated | Symptoms not proof; no detector apps recommended |
+| 275 | WhatsApp taken over? | `/phones/phone-privacy-spyware-and-sim-swap-kenya` | Consolidated |  |
+| 276 | SIM swap fraud Kenya? | `/phones/phone-privacy-spyware-and-sim-swap-kenya` | Consolidated | Never share ID/PIN/codes |
+| 277 | Secure Folder? | `/phones/phone-privacy-spyware-and-sim-swap-kenya` | Consolidated | + Private Space |
+| 278 | Lockdown Mode? | `/phones/phone-privacy-spyware-and-sim-swap-kenya` | Consolidated |  |
+| 279 | Business banking phone? | `/phones/phone-privacy-spyware-and-sim-swap-kenya` | Consolidated |  |
+| 280 | Premium security features? | `/phones/phone-privacy-spyware-and-sim-swap-kenya` | Consolidated |  |
+| 281 | Free storage to keep? | `/phones/phone-storage-and-backup-guide` | Existing page expansion |  |
+| 282 | Full storage slows phone? | `/phones/phone-storage-and-backup-guide` | Existing page expansion |  |
+| 283 | UFS 3.1 vs 4.0? | `/phones/phone-storage-and-backup-guide` | Existing page expansion | Implementation varies |
+| 284 | Upgrade internal storage? | `/phones/phone-storage-and-backup-guide` | Existing page expansion |  |
+| 285 | Fake storage capacity? | `/phones/phone-storage-and-backup-guide` | Existing page expansion | CA IMEI check |
+| 286 | How long a phone lasts? | `/phones/phone-problems-and-fixes` | Existing page expansion | No fixed lifespan |
+| 287 | Why phones slow with age? | `/phones/phone-problems-and-fixes` | Existing page expansion |  |
+| 288 | Extend useful life? | `/phones/phone-problems-and-fixes` | Existing page expansion |  |
+| 289 | Battery vs new phone? | `/phones/phone-problems-and-fixes` | Existing page expansion |  |
+| 290 | When to stop repairing? | `/phones/phone-problems-and-fixes` | Existing page expansion | No repair prices |
+| 291 | Doctors and healthcare? | `/phones/company-phones-mdm-and-deployment-kenya` | New consolidated guide | Role table |
+| 292 | Construction/outdoor? | `/phones/company-phones-mdm-and-deployment-kenya` | Consolidated | Rugged not stocked |
+| 293 | Travelling photographers? | `/phones/company-phones-mdm-and-deployment-kenya` | Consolidated |  |
+| 294 | Field sales teams? | `/phones/company-phones-mdm-and-deployment-kenya` | Consolidated |  |
+| 295 | Warehouse/inventory? | `/phones/company-phones-mdm-and-deployment-kenya` | Consolidated | Scanners not stocked |
+| 296 | Executives? | `/phones/company-phones-mdm-and-deployment-kenya` | Consolidated |  |
+| 297 | Remote configuration? | `/phones/company-phones-mdm-and-deployment-kenya` | Consolidated | Android Enterprise, ABM |
+| 298 | What is MDM? | `/phones/company-phones-mdm-and-deployment-kenya` | Consolidated | Primary keyword; MDM not claimed as ECB service |
+| 299 | Replacement budget? | `/phones/company-phones-mdm-and-deployment-kenya` | Consolidated |  |
+| 300 | Multi-branch deployment? | `/phones/company-phones-mdm-and-deployment-kenya` | Consolidated | WhatsApp quotes |

@@ -1304,3 +1304,17 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
   their Related list and "Ask about any laptop" in the CTA; now they link to
   phone guides, /category/smartphones and /phones/smartphone-price-kenya, and
   the CTA says "phone". Laptop pages no longer pick phone guides as siblings.
+
+## 2026-11-29: mobile phone expansion 3.0 (questions 201–300)
+- Worker v119: seven new guides: flagship-phones-kenya, foldable-phones-kenya,
+  phones-for-content-creators-kenya, phone-and-laptop-ecosystem-guide,
+  samsung-dex-otg-uwb-and-satellite-features,
+  phone-privacy-spyware-and-sim-swap-kenya,
+  company-phones-mdm-and-deployment-kenya.
+- additions.json: value/cost-per-year/buying timing (buying guide), sensor size,
+  computational photography, periscope zoom, portraits (camera), silicon-carbon,
+  reverse/bypass charging, cycles, 100W (battery), patches vs updates, Android Go
+  (updates), UFS, free space, fake storage (storage), longevity and repair vs
+  replace (problems); cross-links to the new guides.
+- Sitemap v=25: 30 /phones/ URLs. Verified 200, canonical, index, one H1,
+  Article/FAQPage/Breadcrumb, internal links 200.
