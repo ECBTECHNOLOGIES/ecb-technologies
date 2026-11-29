@@ -23,7 +23,7 @@ import { execFileSync } from "node:child_process";
 const SITE = "https://www.ecbtechkenya.com";
 const ACCOUNT = "3f36c314d659d48ad634e5b5b17830c7";
 const KV = "afab40b84f974ada97e6f8c469cab40c";
-const TEMPLATES = ["list", "combo", "alternatives", "model", "compare", "profile", "phones", "local"];
+const TEMPLATES = ["list", "combo", "alternatives", "model", "compare", "profile", "phones", "local", "article"];
 const curl = (a) => execFileSync("curl", ["-s", ...a], { maxBuffer: 64 << 20 }).toString();
 const kvUrl = `https://api.cloudflare.com/client/v4/accounts/${ACCOUNT}/storage/kv/namespaces/${KV}/values/guides-disabled`;
 

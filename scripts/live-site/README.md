@@ -27,3 +27,16 @@ them on the first save.
 To convert `generate_v2.py` output into runner input, keep these fields: `id`,
 `name`, `price`, `tags` (= `meta_tags`), `description` (= `meta_description`),
 `product_tags`, `intro_html`.
+
+## pSEO system checks
+
+- `autocomplete-patterns.mjs [--az] [--out file.csv]`: mines Google
+  autocomplete (Kenya) for 20 pattern heads and lists suggestions that no
+  guide page covers. A candidate becomes a page only when stock supports it
+  (the generator's gates decide); autocomplete gives no search volumes.
+- `click-depth.mjs [--max 3]`: crawls from the homepage and lists sitemap
+  pages deeper than `--max` clicks or not linked at all.
+- `guide-templates.mjs <Pages.csv>`: impressions, clicks and CTR per page
+  template (now including `article`), to see which page types to expand.
+- `prune-guides.mjs <Pages.csv> [--days 90] [--apply]`: noindexes guides live
+  for that many days with no impressions.

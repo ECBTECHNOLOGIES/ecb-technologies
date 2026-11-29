@@ -1409,3 +1409,16 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   ("does not describe agent registration") because the shop has no agent
   registration; not faked. Other failing checks (MCP card, A2A, OAuth, DNS-AID,
   WebMCP) are not set up.
+
+## 2026-11-29: pSEO system review
+- Model pages: generation suffixes ("X1 Carbon Gen 9"), "2-in-1" versions
+  and "Lenovo X1 …" listings now group with the base model. New model pages
+  (queued, released at 15 a day): ThinkPad X1 Carbon (6 configs), Latitude
+  5300 (4), Latitude 7390 (3), XPS 13 9310 (4). Existing model URLs unchanged.
+- New tools: `autocomplete-patterns.mjs` (keyword-pattern gaps from Google
+  autocomplete) and `click-depth.mjs` (every guide is within 2 clicks of the
+  homepage; no orphans). `guide-templates.mjs` reports the article template.
+- Pruning dry run (60 days): no guide is old enough with zero impressions.
+- Gaps left on purpose: laptops under 10k–25k and phones under 10k–30k
+  (stock can't fill a 10-item list), Samsung A-series (not stocked).
+- Worker VERSION 134.

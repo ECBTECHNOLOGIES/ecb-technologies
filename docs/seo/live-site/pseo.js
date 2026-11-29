@@ -452,12 +452,16 @@ function comboCandidates() {
 
 // ---------- model pages ("{model} price in Kenya") ----------
 
-const MODEL_STOP = /^(i3|i5|i7|i9|core|ultra|ryzen|amd|intel|celeron|pentium|m[1-5]|snapdragon|price|\d+(gb|tb)|\d+(st|nd|rd|th))$/;
+const MODEL_STOP = /^(i3|i5|i7|i9|core|ultra|ryzen|amd|intel|celeron|pentium|m[1-5]|snapdragon|price|gen|\d+(gb|tb)|\d+(st|nd|rd|th))$/;
 // "hp-elitebook-840-g6-i5-8th-gen-…" -> "hp elitebook 840 g6": brand, series
 // and model number, up to the first processor or memory word.
+// Generation suffixes ("x1 carbon gen 9") and "2-in-1" versions group with
+// the base model, and "lenovo x1 …" listings with "lenovo thinkpad x1 …", so
+// one page answers "thinkpad x1 carbon price" instead of none.
 export function modelKey(slug) {
   const out = [];
-  for (const w of slug.replace(/-[a-z0-9]{9,10}$/, "").split("-")) {
+  const base = slug.replace(/-[a-z0-9]{9,10}$/, "").replace(/-2-?in-?1(?=-|$)/g, "").replace(/^lenovo-x1-/, "lenovo-thinkpad-x1-");
+  for (const w of base.split("-")) {
     if (MODEL_STOP.test(w)) break;
     out.push(w);
     if (out.length >= 6) break;
