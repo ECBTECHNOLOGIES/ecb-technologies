@@ -1,6 +1,6 @@
-# Mobile phones, 300 questions: content map
+# Mobile phones, 400 questions: content map
 
-Separate /phones/ section. 30 live pages after expansion 3.0 (23 after 2.0 (questions 1–100: 15 live pages: 10 consolidated guides and 5 live-stock price pages (smartphones, iPhone, Samsung, Google Pixel, iPad). No budget price pages under KSh 47,500 (no stock), no Tecno/Infinix/Redmi/Oppo pages (not stocked). Updated 29 Nov 2026.
+Separate /phones/ section. 33 live pages after expansion 4.0 (30 after 3.0 (23 after 2.0 (questions 1–100: 15 live pages: 10 consolidated guides and 5 live-stock price pages (smartphones, iPhone, Samsung, Google Pixel, iPad). No budget price pages under KSh 47,500 (no stock), no Tecno/Infinix/Redmi/Oppo pages (not stocked). Updated 29 Nov 2026.
 
 | # | Question | Page | Decision | Notes |
 |---|---|---|---|---|
@@ -318,3 +318,110 @@ Seven new consolidated guides; value, camera, battery, updates, storage and long
 | 298 | What is MDM? | `/phones/company-phones-mdm-and-deployment-kenya` | Consolidated | Primary keyword; MDM not claimed as ECB service |
 | 299 | Replacement budget? | `/phones/company-phones-mdm-and-deployment-kenya` | Consolidated |  |
 | 300 | Multi-branch deployment? | `/phones/company-phones-mdm-and-deployment-kenya` | Consolidated | WhatsApp quotes |
+
+## Questions 301–400 (expansion 4.0)
+
+Three new guides (AI phones, advanced Android, phone audio); displays, processors, 5G, charging, repairs, durability and buying questions expanded on existing guides. No rugged-phone, charger or power-bank commercial pages (not stocked).
+
+| # | Question | Page | Decision | Notes |
+|---|---|---|---|---|
+| 301 | AMOLED vs OLED vs LTPO? | `/phones/phone-screens-and-durability` | Existing page expansion |  |
+| 302 | Adaptive refresh rate? | `/phones/phone-screens-and-durability` | Existing page expansion |  |
+| 303 | 120Hz worth it? | `/phones/phone-screens-and-durability` | Existing page expansion |  |
+| 304 | PWM dimming? | `/phones/phone-screens-and-durability` | Existing page expansion | Reported sensitivity vs no established clinical link |
+| 305 | FHD+ vs QHD+ vs 4K? | `/phones/phone-screens-and-durability` | Existing page (already answered) | Resolution table already live (2.0) |
+| 306 | Peak brightness? | `/phones/phone-screens-and-durability` | Existing page expansion |  |
+| 307 | Curved vs flat? | `/phones/phone-screens-and-durability` | Existing page (already answered) | Covered in 2.0 |
+| 308 | HDR10+ and Dolby Vision? | `/phones/phone-screens-and-durability` | Existing page expansion |  |
+| 309 | Genuine display replacement? | `/phones/phone-screens-and-durability` | Existing page expansion | Parts and Service History |
+| 310 | Best display for reading/gaming/video? | `/phones/phone-screens-and-durability` | Existing page expansion |  |
+| 311 | Snapdragon vs Dimensity vs Apple A? | `/phones/smartphone-processors-compared` | Existing page expansion | No benchmark scores |
+| 312 | 4nm vs 3nm? | `/phones/smartphone-processors-compared` | Existing page expansion | Process names aren't measurements |
+| 313 | What is an NPU? | `/phones/smartphone-processors-compared` | Existing page expansion |  |
+| 314 | GPU importance? | `/phones/smartphone-processors-compared` | Existing page expansion |  |
+| 315 | Thermal throttling? | `/phones/smartphone-processors-compared` | Existing page expansion |  |
+| 316 | Same chip, different performance? | `/phones/smartphone-processors-compared` | Existing page expansion |  |
+| 317 | Performance vs efficiency cores? | `/phones/smartphone-processors-compared` | Existing page expansion |  |
+| 318 | RAM speed? | `/phones/smartphone-processors-compared` | Existing page expansion |  |
+| 319 | LPDDR5X? | `/phones/smartphone-processors-compared` | Existing page expansion |  |
+| 320 | Is the processor enough? | `/phones/smartphone-processors-compared` | Existing page expansion |  |
+| 321 | What is an AI smartphone? | `/phones/ai-phones-kenya` | New consolidated guide |  |
+| 322 | AI features offline? | `/phones/ai-phones-kenya` | Consolidated |  |
+| 323 | On-device AI? | `/phones/ai-phones-kenya` | Consolidated |  |
+| 324 | Cloud vs on-device AI? | `/phones/ai-phones-kenya` | Consolidated |  |
+| 325 | Galaxy AI phones? | `/phones/ai-phones-kenya` | Consolidated | Model/version/region caveats |
+| 326 | Apple Intelligence iPhones? | `/phones/ai-phones-kenya` | Consolidated | 8 GB RAM models; language/region caveat |
+| 327 | RAM for AI? | `/phones/ai-phones-kenya` | Consolidated |  |
+| 328 | AI photo/video? | `/phones/ai-phones-kenya` | Consolidated |  |
+| 329 | AI for business? | `/phones/ai-phones-kenya` | Consolidated |  |
+| 330 | Buying for AI? | `/phones/ai-phones-kenya` | Consolidated | Hardware vs software vs internet vs subscription |
+| 331 | 5G NSA vs SA? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion |  |
+| 332 | 5G on every Kenyan network? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion | No compatibility guarantee |
+| 333 | 5G bands before importing? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion | Exact model number; bands via network |
+| 334 | 5G switching to 4G? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion |  |
+| 335 | 5G battery use? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion |  |
+| 336 | Carrier aggregation? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion |  |
+| 337 | VoNR vs VoLTE? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion |  |
+| 338 | Imported phone and Safaricom/Airtel bands? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page (already answered) | Covered in 2.0 bands section + 4.0 |
+| 339 | Check eSIM support? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion | EID check |
+| 340 | 5G worth it on mostly 4G? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion |  |
+| 341 | USB Power Delivery? | `/phones/phone-accessories-and-chargers-guide` | Existing page expansion |  |
+| 342 | Qualcomm Quick Charge? | `/phones/phone-accessories-and-chargers-guide` | Existing page expansion |  |
+| 343 | USB-C vs proprietary fast charging? | `/phones/phone-accessories-and-chargers-guide` | Existing page expansion | Charger max vs phone intake |
+| 344 | Laptop USB-C charger for phone? | `/phones/phone-accessories-and-chargers-guide` | Existing page expansion |  |
+| 345 | Power bank wattage? | `/phones/phone-accessories-and-chargers-guide` | Existing page expansion |  |
+| 346 | Wireless alignment? | `/phones/phone-accessories-and-chargers-guide` | Existing page expansion |  |
+| 347 | Qi2? | `/phones/phone-accessories-and-chargers-guide` | Existing page expansion |  |
+| 348 | Slow wireless charging? | `/phones/phone-accessories-and-chargers-guide` | Existing page expansion |  |
+| 349 | Genuine charger? | `/phones/phone-accessories-and-chargers-guide` | Existing page expansion |  |
+| 350 | Accessories with new phone? | `/phones/phone-accessories-and-chargers-guide` | Existing page expansion | Chargers/power banks not listed online (stated) |
+| 351 | One UI vs HyperOS vs stock? | `/phones/android-custom-roms-recovery-and-developer-options` | New consolidated guide |  |
+| 352 | Custom ROM? | `/phones/android-custom-roms-recovery-and-developer-options` | Consolidated |  |
+| 353 | Unlock bootloader safe? | `/phones/android-custom-roms-recovery-and-developer-options` | Consolidated | Knox warranty bit; banking apps |
+| 354 | Recovery mode? | `/phones/android-custom-roms-recovery-and-developer-options` | Consolidated |  |
+| 355 | Developer mode? | `/phones/android-custom-roms-recovery-and-developer-options` | Consolidated |  |
+| 356 | Sideloading risks? | `/phones/android-custom-roms-recovery-and-developer-options` | Consolidated | No sideloading instructions |
+| 357 | Remove pre-installed apps? | `/phones/android-custom-roms-recovery-and-developer-options` | Consolidated |  |
+| 358 | Factory reset vs reinstall? | `/phones/android-custom-roms-recovery-and-developer-options` | Consolidated | Official tools only |
+| 359 | Two WhatsApp accounts? | `/phones/android-custom-roms-recovery-and-developer-options` | Consolidated |  |
+| 360 | Most customisable OS? | `/phones/android-custom-roms-recovery-and-developer-options` | Consolidated |  |
+| 361 | Touch not responding? | `/phones/phone-problems-and-fixes` | Existing page expansion |  |
+| 362 | Motherboard failure? | `/phones/phone-problems-and-fixes` | Existing page expansion | No repair prices |
+| 363 | Screen replaced? | `/phones/used-and-refurbished-phones-kenya` | Existing page (already answered) | Existing 1.0 section |
+| 364 | Refurbished vs original screen? | `/phones/phone-problems-and-fixes` | Existing page expansion | Original/refurbished/aftermarket |
+| 365 | Losing network signal? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page (already answered) |  |
+| 366 | Loose charging port? | `/phones/phone-problems-and-fixes` | Existing page expansion |  |
+| 367 | Battery replacement? | `/phones/phone-battery-and-charging-guide` | Existing page (already answered) |  |
+| 368 | Restarts on demanding apps? | `/phones/phone-problems-and-fixes` | Existing page expansion |  |
+| 369 | Water damage repair worth it? | `/phones/phone-problems-and-fixes` | Existing page expansion | No guarantees |
+| 370 | Judging a repair? | `/phones/phone-problems-and-fixes` | Existing page expansion |  |
+| 371 | Stereo vs mono? | `/phones/phone-audio-speakers-mics-and-codecs` | New consolidated guide |  |
+| 372 | Dolby Atmos? | `/phones/phone-audio-speakers-mics-and-codecs` | Consolidated |  |
+| 373 | Spatial audio? | `/phones/phone-audio-speakers-mics-and-codecs` | Consolidated |  |
+| 374 | Microphone quality? | `/phones/phone-audio-speakers-mics-and-codecs` | Consolidated |  |
+| 375 | Voice notes and interviews? | `/phones/phone-audio-speakers-mics-and-codecs` | Consolidated |  |
+| 376 | AAC vs aptX vs LDAC? | `/phones/phone-audio-speakers-mics-and-codecs` | Consolidated | Phone and earbuds must share codec |
+| 377 | Professional audio? | `/phones/phone-audio-speakers-mics-and-codecs` | Consolidated |  |
+| 378 | Distorted speaker? | `/phones/phone-problems-and-fixes` | Existing page (already answered) |  |
+| 379 | External microphone? | `/phones/phone-audio-speakers-mics-and-codecs` | Consolidated | DJI/Hollyland mics in stock |
+| 380 | Video calls features? | `/phones/phone-audio-speakers-mics-and-codecs` | Consolidated |  |
+| 381 | IP67 vs IP68? | `/phones/phone-screens-and-durability` | Existing page (already answered) | Existing 2.0 section |
+| 382 | Water resistance ageing? | `/phones/phone-screens-and-durability` | Existing page expansion |  |
+| 383 | MIL-STD-810H? | `/phones/phone-screens-and-durability` | Existing page expansion | Maker's test list |
+| 384 | Extreme heat? | `/phones/phone-screens-and-durability` | Existing page expansion |  |
+| 385 | Cold weather battery? | `/phones/phone-screens-and-durability` | Existing page expansion |  |
+| 386 | Rugged phones for Kenyan work? | `/phones/phone-screens-and-durability` | Existing page expansion | Rugged phones not stocked |
+| 387 | Protectors and fingerprint sensors? | `/phones/phone-screens-and-durability` | Existing page expansion |  |
+| 388 | Gorilla Glass Victus vs newer? | `/phones/phone-screens-and-durability` | Existing page expansion | Corning/maker spec |
+| 389 | Dust and sand? | `/phones/phone-screens-and-durability` | Existing page expansion |  |
+| 390 | Rugged vs flagship with case? | `/phones/phone-screens-and-durability` | Existing page expansion |  |
+| 391 | Authorised vs independent shop? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion |  |
+| 392 | Checks before paying? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion |  |
+| 393 | Verify IMEI and authenticity? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion | IMEI check limits; never post IMEI |
+| 394 | Global vs regional variant? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion |  |
+| 395 | Carrier-locked phones? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion |  |
+| 396 | Transfer everything Android to Android? | `/phones/android-vs-iphone-updates-and-data-transfer` | Existing page (already answered) | Existing 1.0 section |
+| 397 | Transfer WhatsApp? | `/phones/android-vs-iphone-updates-and-data-transfer` | Existing page (already answered) | Existing 1.0 section |
+| 398 | Expandable vs internal storage? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion | Existing storage sections |
+| 399 | Features for next five years? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion |  |
+| 400 | Phone that lasts four years? | `/phones/smartphone-buying-guide-kenya` | Existing page expansion |  |

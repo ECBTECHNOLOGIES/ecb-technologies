@@ -1314,6 +1314,26 @@
       {
         "heading": "DeX, USB OTG, UWB and satellite SOS",
         "body": "Desktop mode, external monitors, USB accessories, Ultra Wideband, Bluetooth LE Audio and satellite emergency features (and their availability in Kenya) are covered in [advanced phone features](https://www.ecbtechkenya.com/phones/samsung-dex-otg-uwb-and-satellite-features)."
+      },
+      {
+        "heading": "5G NSA vs 5G SA, and why phones switch back to 4G",
+        "body": "**5G NSA (non-standalone)** uses a 4G core network with 5G radio added for speed, the way most 5G networks started; **5G SA (standalone)** has its own 5G core, enabling lower latency and features like VoNR. A phone must support the mode your network uses. Phones switch back to 4G when 5G signal is weak or absent (indoors, edges of coverage), to save battery when little data is needed (\"smart 5G\" settings), or for calls if the network doesn't support voice on 5G."
+      },
+      {
+        "heading": "Does 5G use more battery?",
+        "body": "It can, especially on weak or fluctuating 5G signal where the phone keeps searching, and on older 5G modems; newer phones are much more efficient. If battery matters more than speed, use the 4G/LTE-preferred setting or the phone's adaptive 5G option."
+      },
+      {
+        "heading": "Carrier aggregation, VoLTE and VoNR",
+        "body": "**Carrier aggregation** combines several frequency bands at once for faster, steadier data; phones support specific band combinations, another reason imported variants can perform differently. **VoLTE** carries calls over 4G; **VoNR** (Voice over New Radio) carries calls over 5G standalone networks. VoNR needs SA 5G, operator support and a compatible phone; where it isn't offered, 5G phones make calls over VoLTE."
+      },
+      {
+        "heading": "Is a 5G phone worth it if you mostly use 4G?",
+        "body": "Yes if it costs little or nothing extra: most mid-range and flagship phones include 5G anyway, and coverage keeps growing. Don't pay a big premium for 5G alone if you live and work outside coverage; a 4G phone with VoLTE works well."
+      },
+      {
+        "heading": "How to check eSIM support in Kenya",
+        "body": "Look for **EID** in Settings → About phone (Android) or Settings → General → About (iPhone): a phone with an EID supports eSIM. Then check that the exact variant (not just the model name) supports eSIM, since some regional versions don't, and ask your network (Safaricom offers eSIM) to issue one."
       }
     ],
     "faq": [
@@ -1348,6 +1368,38 @@
       {
         "question": "Which smartphones support two active SIM cards?",
         "answer": "Most Android phones sold in Kenya, and iPhone XS and later via eSIM; both lines stay on standby, but only one works on a call at a time."
+      },
+      {
+        "question": "What is the difference between 5G NSA and 5G SA?",
+        "answer": "NSA adds 5G radio to a 4G core; SA uses a full 5G core with lower latency and features like VoNR."
+      },
+      {
+        "question": "Why does my 5G phone sometimes switch back to 4G?",
+        "answer": "Weak or absent 5G signal, battery-saving settings, or calls on networks without voice over 5G."
+      },
+      {
+        "question": "Does 5G consume more smartphone battery than 4G?",
+        "answer": "It can on weak signal and older modems; newer phones are efficient, and you can prefer 4G to save battery."
+      },
+      {
+        "question": "What is carrier aggregation in smartphones?",
+        "answer": "Combining several frequency bands at once for faster, steadier data; phones support specific combinations."
+      },
+      {
+        "question": "What is VoNR and how does it differ from VoLTE?",
+        "answer": "VoNR carries calls over standalone 5G; VoLTE carries them over 4G. VoNR needs network support."
+      },
+      {
+        "question": "Is buying a 5G phone worth it if I mostly use 4G?",
+        "answer": "Yes if it costs little extra; don't pay a big premium if you're outside 5G coverage."
+      },
+      {
+        "question": "How do I check whether a smartphone supports eSIM in Kenya?",
+        "answer": "Look for an EID in the phone's About screen, confirm the exact variant supports eSIM, and ask your network for an eSIM."
+      },
+      {
+        "question": "Does a 5G smartphone work on every 5G network in Kenya?",
+        "answer": "Not necessarily: it needs the network's bands, the right 5G mode (NSA/SA), operator enablement and a 5G plan."
       }
     ]
   },
@@ -1442,6 +1494,34 @@
       {
         "heading": "Comparing prices across Kenyan shops",
         "body": "Compare the **exact same variant** (storage, RAM, region and SIM type), then condition (new, refurbished or used), warranty (manufacturer, local, shop or none), what's in the box (charger), and whether the price includes delivery. A cheaper listing often differs in one of these. Check the seller has a physical address and gives a receipt with the IMEI."
+      },
+      {
+        "heading": "Authorised retailer or independent shop?",
+        "body": "**Authorised retailers** sell the maker's official stock with the maker's local warranty. **Independent shops** often have better prices and imported models but may offer a shop warranty or none; quality varies. Either can be a good choice if the shop has a physical address, gives a receipt with the IMEI, and states the condition and warranty in writing. Our listings show warranty terms per phone."
+      },
+      {
+        "heading": "What to check before paying",
+        "body": "1. The exact variant: model number, storage, RAM, region and SIM type.\n2. IMEI on the box, the phone (*#06#) and the receipt all match.\n3. The phone is new and sealed, or the condition is stated (refurbished/used).\n4. It isn't linked to someone's Google, Samsung or Apple account.\n5. It isn't network-locked: test your SIM.\n6. Warranty terms in writing.\n7. Payment to a business till or paybill, with a receipt."
+      },
+      {
+        "heading": "What an IMEI check can and can't tell you",
+        "body": "The Communications Authority's check (SMS the IMEI to 1555) confirms the IMEI is registered and type-approved. It doesn't prove the phone isn't a clone with a copied IMEI, doesn't show warranty eligibility or the original owner, and doesn't say whether it's carrier-locked or stolen-but-not-yet-reported. Combine it with the maker's warranty check (Apple, Samsung) and the checks above. Never post your IMEI, passwords or codes publicly."
+      },
+      {
+        "heading": "Global vs regional variants",
+        "body": "Makers sell different variants of the same model in different regions: different network bands, single or dual SIM, eSIM-only (some US iPhones), different chips (some Galaxy models use Exynos in some regions and Snapdragon in others), software features and warranty coverage. A \"global version\" is designed for international use; a variant made for China or the US may miss bands or features in Kenya. Check the exact model number."
+      },
+      {
+        "heading": "Are carrier-locked phones worth buying?",
+        "body": "Usually not in Kenya: a phone locked to a US or UK network won't accept Kenyan SIMs until that network unlocks it, which may not be possible. Only buy one cheaply with proof it's unlocked."
+      },
+      {
+        "heading": "Expandable storage or more internal storage?",
+        "body": "More internal storage is faster, holds apps, and can't be lost or corrupted like a card; a microSD slot is cheap extra space for photos and media. If you can, buy enough internal storage (256 GB for most people); treat a card slot as a bonus."
+      },
+      {
+        "heading": "Features that will matter over the next few years, and a phone that lasts four years",
+        "body": "Years of security updates left (the most important), 8 GB+ RAM for AI features, 256 GB storage, 5G and eSIM, a battery that can be replaced by a technician, USB-C with fast charging, and IP67/68. A phone with these and at least four years of updates left will still be useful in four years."
       }
     ],
     "faq": [
@@ -1460,6 +1540,30 @@
       {
         "question": "What hidden costs should I consider when buying a smartphone?",
         "answer": "Case, screen protector, charger, storage, insurance, a future battery replacement and out-of-warranty repairs."
+      },
+      {
+        "question": "Should I buy a smartphone from an authorised retailer or an independent electronics shop?",
+        "answer": "Either, if the shop has a physical address, gives an IMEI receipt and states condition and warranty in writing."
+      },
+      {
+        "question": "What should I check before paying for a smartphone in Kenya?",
+        "answer": "Exact variant, matching IMEIs, condition, account locks, network lock, written warranty and payment to a business till with a receipt."
+      },
+      {
+        "question": "How do I verify a smartphone's IMEI and authenticity?",
+        "answer": "Dial *#06#, match the box and receipt, SMS the IMEI to 1555, and check the maker's warranty site; an IMEI check alone doesn't prove everything."
+      },
+      {
+        "question": "What is the difference between a global version and a regional smartphone variant?",
+        "answer": "Variants differ in bands, SIM type, chips, features and warranty; check the exact model number for Kenya."
+      },
+      {
+        "question": "Are carrier-locked smartphones worth buying?",
+        "answer": "Usually not in Kenya, unless cheap and proven unlocked."
+      },
+      {
+        "question": "How do I choose a smartphone that will remain useful for at least four years?",
+        "answer": "Four or more years of updates left, 8 GB+ RAM, 256 GB, 5G and eSIM, USB-C fast charging and IP67/68."
       }
     ]
   },
@@ -1652,6 +1756,38 @@
       {
         "heading": "When to stop repairing an old phone",
         "body": "Stop when security updates have ended and you use it for money apps, when repairs keep repeating, when parts are hard to find or non-genuine, or when the next repair costs more than about half a comparable replacement. See [smartphone prices](https://www.ecbtechkenya.com/phones/smartphone-price-kenya)."
+      },
+      {
+        "heading": "Touch screen not responding",
+        "body": "Restart the phone; remove the case and screen protector; clean and dry the screen and your hands; check for a software update; test in Safe mode. If one area never responds, or the screen was dropped or replaced recently, the touch layer or its connector is damaged: a repair job."
+      },
+      {
+        "heading": "Restarts when opening demanding apps",
+        "body": "Usually a worn battery that can't supply peak power, overheating, or a faulty app. Check battery health, let the phone cool, update the app and phone, and test in Safe mode. If it restarts under load even with a healthy battery, it needs a technician."
+      },
+      {
+        "heading": "Charging port becoming loose",
+        "body": "Repeated pulling at angles, pocket lint packing the port so the plug doesn't seat, heavy cables and car mounts wear the port's contacts or mount. Clean it gently (phone off) and use a lighter, straight-pulled cable; a truly loose port needs replacing."
+      },
+      {
+        "heading": "Why motherboards fail",
+        "body": "Liquid damage and corrosion, heavy drops, power surges or faulty chargers, overheating over long periods, and failed previous repairs. Board repairs need specialist micro-soldering; often the cost approaches replacing the phone."
+      },
+      {
+        "heading": "Original, refurbished and aftermarket parts",
+        "body": "**Original (genuine):** made for the maker, best fit and features. **Refurbished original:** a genuine part repaired or reconditioned (e.g. a new glass on an original display); quality varies. **Aftermarket/compatible:** made by third parties; cheaper, often dimmer screens, weaker batteries, or lost features. Ask which you're getting and get it on the receipt."
+      },
+      {
+        "heading": "Is water damage repair worth it?",
+        "body": "Sometimes: if the phone is switched off quickly and cleaned professionally, it may recover; corrosion can appear days later, and repairs often can't be guaranteed. Back up as soon as it works, and weigh the cost against the phone's value. Most warranties don't cover liquid damage."
+      },
+      {
+        "heading": "Judging a repair before you pay",
+        "body": "Ask what was faulty and how they tested it; what part was used (original, refurbished or aftermarket); whether there's a warranty on the repair; and test the phone before paying: touch across the whole screen, Face ID or fingerprint, cameras, speakers, mics, charging, Wi-Fi and mobile network. Keep the receipt."
+      },
+      {
+        "heading": "Distorted speaker? Audio guide",
+        "body": "Speakers, microphones and external mics are covered in [phone audio](https://www.ecbtechkenya.com/phones/phone-audio-speakers-mics-and-codecs)."
       }
     ],
     "faq": [
@@ -1670,6 +1806,26 @@
       {
         "question": "When should I stop repairing an old smartphone?",
         "answer": "When updates have ended, repairs repeat, parts are scarce or the repair nears half a replacement's cost."
+      },
+      {
+        "question": "Why does my smartphone screen stop responding to touch?",
+        "answer": "Dirt or a poor protector, a software glitch, or a damaged touch layer after a drop or poor repair."
+      },
+      {
+        "question": "What causes a smartphone motherboard to fail?",
+        "answer": "Liquid damage, drops, power surges, long-term overheating and failed repairs."
+      },
+      {
+        "question": "Is a refurbished smartphone screen as good as the original?",
+        "answer": "A refurbished original can be close; aftermarket screens are often dimmer or lose features."
+      },
+      {
+        "question": "Is water damage repair worth paying for?",
+        "answer": "Sometimes, if acted on quickly; results can't always be guaranteed and warranties usually exclude it."
+      },
+      {
+        "question": "How do I evaluate the quality of a smartphone repair before paying?",
+        "answer": "Ask what part was used and the repair warranty, and test touch, biometrics, cameras, audio, charging and network before paying."
       }
     ]
   },
@@ -1678,15 +1834,185 @@
       {
         "heading": "More on foldables",
         "body": "Fold vs Flip, durability, business use and the downsides are covered in our [foldable phones guide](https://www.ecbtechkenya.com/phones/foldable-phones-kenya)."
+      },
+      {
+        "heading": "LTPO and adaptive refresh rate",
+        "body": "**Adaptive refresh rate** changes how often the screen redraws to suit what's on it: 120 Hz while scrolling or gaming, lower when reading or showing a still image. **LTPO** OLED panels can drop as low as 1–10 Hz, which saves noticeable battery and enables always-on displays; non-LTPO screens usually switch between a few fixed rates (such as 60 and 120 Hz). Is 120 Hz worth paying for? For most people yes: scrolling and animations feel much smoother, and on adaptive screens the battery cost is small."
+      },
+      {
+        "heading": "PWM dimming and eye comfort",
+        "body": "Many OLED screens control brightness at low levels by switching the pixels on and off very quickly (**PWM, pulse-width modulation**). Some people report headaches or eye strain with low-frequency PWM; others notice nothing. Research hasn't established a clear clinical link for the general population, so treat it as an individual sensitivity. If you're sensitive, look for phones with high-frequency PWM (often 1,920 Hz or more) or DC-like dimming options, try the screen in person at low brightness, and use a warmer colour setting at night."
+      },
+      {
+        "heading": "Peak brightness and HDR (HDR10+, Dolby Vision)",
+        "body": "**Peak brightness** (in nits) is how bright the screen can go, usually for small highlights in HDR video or in direct sunlight; sustained full-screen brightness is lower. For Kenyan sunshine outdoors, flagship screens of 2,000 nits peak or more stay readable; budget screens can wash out. **HDR10+** (Samsung and others) and **Dolby Vision** (iPhone and some Android phones) are HDR formats that adjust brightness scene by scene; Netflix, YouTube and others play them only on supported phones and plans."
+      },
+      {
+        "heading": "Which display is best for reading, gaming and video?",
+        "body": "**Reading:** a sharp, matte-feeling OLED or a high-quality LCD with a warm night mode and high-frequency or DC dimming. **Gaming:** 120 Hz or higher with a high touch-sampling rate and good sustained brightness. **Video:** OLED with HDR10+ or Dolby Vision, high peak brightness and stereo speakers. A flat 6.5–6.9-inch OLED at 120 Hz covers all three well."
+      },
+      {
+        "heading": "Spotting a non-genuine replacement screen",
+        "body": "Signs of an aftermarket or copy screen: duller colours or a grey tint where black should be (an LCD replacing an OLED), lower brightness, a thicker border, poor touch response, an under-screen fingerprint sensor that stops working, or missing features (True Tone, high refresh rate). On iPhones, **Parts and Service History** (Settings → General → About) shows \"Unknown Part\" for a non-genuine display. Ask the repairer whether the part is original, refurbished original, or aftermarket, and get it in writing."
+      },
+      {
+        "heading": "Durability in Kenyan conditions: heat, cold, dust and age",
+        "body": "- **Water resistance ages:** adhesive seals weaken with heat, drops and time, and repairs often break them; treat an older phone as less resistant than its rating.\n- **MIL-STD-810H** is a US military test standard; phone makers choose which tests (drops, temperature, humidity) they ran, so the label alone doesn't say how tough a phone is; read the maker's list.\n- **Heat:** phones shut down or throttle to protect themselves; repeated high heat (a dashboard in the sun) ages batteries permanently and can swell them.\n- **Cold:** batteries temporarily lose capacity and the phone may shut down early in cold weather (such as early mornings at altitude); capacity returns when warm.\n- **Dust and sand:** IP6x means dust-tight; foldables (IP48) are the exception. Use a case with port covers on sites, and don't charge with sand in the port.\n- **Rugged phones** suit construction, farms and fieldwork; a normal flagship in a good rugged case is enough for most people. We don't currently stock rugged phones."
+      },
+      {
+        "heading": "Screen protectors, fingerprint sensors and Gorilla Glass generations",
+        "body": "Thick or poorly fitted protectors can stop **ultrasonic** under-screen fingerprint sensors working; choose protectors the maker lists as compatible and re-register fingerprints after fitting. Optical sensors are more tolerant. **Gorilla Glass Victus** and **Victus 2** focus on drop resistance on rough surfaces; newer generations (such as Gorilla Armor with anti-reflection) add scratch and glare improvements; exact claims come from Corning and the phone maker's spec sheet."
       }
     ],
-    "faq": []
+    "faq": [
+      {
+        "question": "What is the difference between AMOLED, OLED and LTPO smartphone displays?",
+        "answer": "OLED is the technology, AMOLED the phone version, and LTPO an OLED that can vary its refresh rate down to very low levels to save battery."
+      },
+      {
+        "question": "Is a 120Hz smartphone display worth paying extra for?",
+        "answer": "For most people yes: smoother scrolling and games, with little battery cost on adaptive screens."
+      },
+      {
+        "question": "What is PWM dimming and can it cause eye strain?",
+        "answer": "Flicker-based dimming at low brightness; some people report discomfort, but a clinical link isn't established. Sensitive users should look for high-frequency or DC-like dimming."
+      },
+      {
+        "question": "Does water resistance deteriorate as a smartphone ages?",
+        "answer": "Yes, seals weaken with heat, drops, time and repairs."
+      },
+      {
+        "question": "What is MIL-STD-810H certification on smartphones?",
+        "answer": "A US military test standard; makers choose which tests they ran, so check their list."
+      },
+      {
+        "question": "Are rugged smartphones worth buying for Kenyan working conditions?",
+        "answer": "For construction, farms and fieldwork, yes; for most people a flagship with a rugged case is enough."
+      },
+      {
+        "question": "Do screen protectors affect fingerprint sensor performance?",
+        "answer": "They can, especially with ultrasonic sensors; use compatible protectors and re-register fingerprints."
+      }
+    ]
   },
   "/phones/phone-security-and-stolen-phone-kenya": {
     "sections": [
       {
         "heading": "Spyware, WhatsApp takeovers and SIM swap fraud",
         "body": "See [phone privacy, spyware and SIM swap fraud](https://www.ecbtechkenya.com/phones/phone-privacy-spyware-and-sim-swap-kenya) for spyware warning signs, app permissions, WhatsApp recovery, SIM swap protection, Secure Folder and Lockdown Mode."
+      }
+    ],
+    "faq": []
+  },
+  "/phones/smartphone-processors-compared": {
+    "sections": [
+      {
+        "heading": "Snapdragon vs Dimensity vs Apple A-series",
+        "body": "**Qualcomm Snapdragon** (most Android flagships, Galaxy S worldwide) is strong in graphics, modems and camera processing; **MediaTek Dimensity** (many mid-range and some flagship phones) offers strong performance per shilling and efficiency at the top end; **Apple A-series** (iPhone only) leads in single-core speed and is tuned tightly with iOS. Compare exact chips within the same year: each family spans budget to flagship."
+      },
+      {
+        "heading": "What 4 nm and 3 nm mean",
+        "body": "The nanometre number names a chip-factory process generation (from TSMC or Samsung). A newer process usually allows more transistors and better efficiency, but the names aren't true measurements, differ between factories, and the chip design matters as much. A well-designed 4 nm chip can beat a poor 3 nm one."
+      },
+      {
+        "heading": "NPU, GPU and CPU cores",
+        "body": "The **NPU** runs AI tasks (photo processing, transcription, on-device assistants) efficiently. The **GPU** draws games and effects. The **CPU** mixes large ARM performance cores (Cortex-X and A7xx series, or custom designs like Apple's and Qualcomm's Oryon) for bursts and efficiency cores (Cortex-A5xx) for background work, saving battery."
+      },
+      {
+        "heading": "Why do phones with the same chip perform differently?",
+        "body": "Cooling (vapour chamber size), how aggressively the maker tunes power and temperature limits, RAM and storage speed, screen resolution and refresh rate, and software optimisation all vary. That's why a gaming phone and a slim flagship with the same Snapdragon can differ a lot in sustained games: thermal throttling (slowing down when hot) kicks in at different points."
+      },
+      {
+        "heading": "RAM speed: LPDDR5X",
+        "body": "**LPDDR5X** is the current fast phone memory standard (LPDDR5 before it); faster RAM helps the GPU, AI features and quick app switching. It matters less than having enough RAM, and you can't upgrade it, so compare it only between otherwise similar phones."
+      },
+      {
+        "heading": "Is the processor powerful enough for you?",
+        "body": "- **Calls, WhatsApp, M-Pesa, social media:** any recent entry or mid-range chip.\n- **Photos, multitasking, casual games:** upper mid-range (Snapdragon 7-series, Dimensity 7000/8000) or better.\n- **Heavy games, 4K video editing, on-device AI:** current flagship chip.\n\nCheck reviews of the exact phone for sustained performance and battery, not just a peak benchmark."
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is the difference between Snapdragon, MediaTek Dimensity and Apple A-series processors?",
+        "answer": "Snapdragon and Dimensity power Android phones from budget to flagship; Apple's A-series is iPhone-only and tuned with iOS. Compare exact chips."
+      },
+      {
+        "question": "How do smartphone processor manufacturing processes such as 4nm and 3nm affect performance?",
+        "answer": "Newer processes usually improve efficiency, but names aren't true measurements and chip design matters as much."
+      },
+      {
+        "question": "What is thermal throttling in smartphones?",
+        "answer": "The phone slowing its chip when hot to protect itself; cooling and tuning decide how quickly it happens."
+      },
+      {
+        "question": "Why do two phones with the same processor perform differently?",
+        "answer": "Different cooling, power limits, RAM/storage speed, screens and software tuning."
+      },
+      {
+        "question": "What is LPDDR5X memory in smartphones?",
+        "answer": "The current fast phone RAM standard; it helps graphics and AI but matters less than the amount of RAM."
+      },
+      {
+        "question": "What is a smartphone NPU and what does it do?",
+        "answer": "A processor for AI tasks such as photo processing, transcription and on-device assistants."
+      }
+    ]
+  },
+  "/phones/phone-accessories-and-chargers-guide": {
+    "sections": [
+      {
+        "heading": "USB Power Delivery and Qualcomm Quick Charge",
+        "body": "**USB Power Delivery (PD)** is the USB standard in which the charger and phone agree on voltage and current over USB-C; **PPS** is a PD extension that adjusts in small steps (Samsung's Super Fast Charging uses it). **Qualcomm Quick Charge** is Qualcomm's system for phones with Snapdragon chips; Quick Charge 4 and later are compatible with USB PD. **Proprietary systems** (OnePlus SUPERVOOC, Xiaomi HyperCharge, Oppo/Realme, Tecno and Infinix fast charging) reach full speed only with their own charger and cable, and fall back to slower standard charging otherwise. A charger's maximum output isn't what the phone draws: a 65 W charger charges a 25 W phone at 25 W."
+      },
+      {
+        "heading": "Can a laptop USB-C charger charge a phone?",
+        "body": "Yes, if it's a USB-C PD charger (most laptop chargers are): the phone takes only the power it supports. Speeds depend on whether the charger supports the phone's mode (for example PPS for Samsung). Avoid laptop chargers with fixed barrel connectors and adapters to USB-C."
+      },
+      {
+        "heading": "Choosing power bank wattage",
+        "body": "Match the power bank's USB-C PD output to the phone's charging speed: **20–25 W** for most phones and iPhones, **45 W** for Galaxy phones that support 45 W (with PPS), and **65 W+** if you also charge a laptop. Capacity decides how many charges; the wattage decides how fast."
+      },
+      {
+        "heading": "Wireless charging: alignment, Qi2 and slow speeds",
+        "body": "Wireless charging works through coils that must line up; misaligned phones charge slowly, heat up or stop. **Qi2** (based on Apple's MagSafe) adds magnets that align the phone automatically and supports faster charging on compatible phones. Wireless charging is slow when the pad's wattage or adapter is low, the case is thick or has metal, the phone is hot, or the phone only supports basic Qi speeds."
+      },
+      {
+        "heading": "Is a charger genuine?",
+        "body": "Check weight (genuine chargers are noticeably heavier), clear printing with the brand and correct ratings, certification marks, a proper USB-C port and fit, and a price in line with official ones. Buy from known shops and keep the receipt. Fakes can overheat and damage phones."
+      },
+      {
+        "heading": "Charging accessories to buy with a new phone",
+        "body": "A USB-C PD charger at the phone's supported wattage (many phones don't include one), a good USB-C cable (5 A for 45 W+), a power bank for outages and travel, optionally a car charger and a Qi2 or MagSafe pad. We don't list chargers or power banks online at the moment; ask on WhatsApp."
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is USB Power Delivery and how does it work with smartphones?",
+        "answer": "A USB-C standard in which charger and phone agree on voltage and current; PPS extends it for Samsung's fastest charging."
+      },
+      {
+        "question": "What is Qualcomm Quick Charge?",
+        "answer": "Qualcomm's fast-charging system for Snapdragon phones; version 4 and later are compatible with USB PD."
+      },
+      {
+        "question": "Can I use a laptop USB-C charger to charge my smartphone?",
+        "answer": "Yes if it's a USB-C PD charger; the phone takes only the power it supports."
+      },
+      {
+        "question": "What is Qi2 wireless charging?",
+        "answer": "A wireless charging standard with magnetic alignment, based on Apple's MagSafe, for faster and more reliable charging."
+      },
+      {
+        "question": "How can I tell whether a smartphone charger is genuine?",
+        "answer": "Weight, clear printing and ratings, certification marks, proper fit and a realistic price; buy from known shops."
+      }
+    ]
+  },
+  "/phones/smartphone-specs-explained": {
+    "sections": [
+      {
+        "heading": "Displays, processors and AI in more depth",
+        "body": "For LTPO, PWM dimming and brightness see the [screens and durability guide](https://www.ecbtechkenya.com/phones/phone-screens-and-durability); for chips, NPUs and LPDDR5X see [processors compared](https://www.ecbtechkenya.com/phones/smartphone-processors-compared); for AI features see [AI phones in Kenya](https://www.ecbtechkenya.com/phones/ai-phones-kenya)."
       }
     ],
     "faq": []

@@ -1325,3 +1325,16 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
 - docs/geniuscart/laptop-price-update.sql: +5,000 on all laptop prices
   (backup table, currency check, undo), run by the owner in phpMyAdmin.
   All guide, list, comparison and research pages read live prices.
+
+## 2026-11-29: mobile phone expansion 4.0 (questions 301–400)
+- Worker v121: ai-phones-kenya, android-custom-roms-recovery-and-developer-options,
+  phone-audio-speakers-mics-and-codecs.
+- additions.json: LTPO, PWM, brightness/HDR, genuine screens, durability in Kenyan
+  conditions (screens); chip families, nm, NPU/GPU/cores, LPDDR5X (processors);
+  NSA/SA, carrier aggregation, VoNR, eSIM/EID (connectivity); PD/QC/proprietary,
+  power bank wattage, Qi2, genuine chargers (accessories); touch, motherboard,
+  parts grades, water damage, judging repairs (problems); retailers, IMEI limits,
+  variants, carrier locks, four-year phone (buying guide).
+- page-additions.mjs: sends the JSON from a file (it passed 128 KB, the limit
+  for one command-line argument, and the push failed silently).
+- Sitemap v=26: 33 /phones/ URLs.

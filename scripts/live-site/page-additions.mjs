@@ -9,6 +9,8 @@
 // Console → URL inspection → Request indexing, for each changed page. With the
 // INDEXNOW_TOKEN environment variable set, --apply also pings IndexNow (Bing).
 import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 import { execFileSync } from "node:child_process";
 
 const SITE = "https://www.ecbtechkenya.com";
@@ -45,7 +47,11 @@ try {
 const changed = Object.keys({ ...cur, ...next }).filter((p) => JSON.stringify(cur[p] || null) !== JSON.stringify(next[p] || null));
 console.log(changed.length ? `Changed pages:\n${changed.map((p) => `  ${p}`).join("\n")}` : "No changes.");
 if (!process.argv.includes("--apply") || !changed.length) process.exit(0);
-const res = JSON.parse(curl(["-X", "PUT", kvUrl, "--data", JSON.stringify(next)]));
+// Sent from a file: the JSON is larger than one command-line argument may be (128 KB).
+const tmp = path.join(os.tmpdir(), `guides-additions-${process.pid}.json`);
+fs.writeFileSync(tmp, JSON.stringify(next));
+const res = JSON.parse(curl(["-X", "PUT", kvUrl, "--data-binary", `@${tmp}`]));
+fs.unlinkSync(tmp);
 console.log("written:", res.success);
 const token = process.env.INDEXNOW_TOKEN;
 if (res.success && token) {

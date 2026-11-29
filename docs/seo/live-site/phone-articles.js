@@ -931,3 +931,118 @@ PHONE_ARTICLES.push({
     };
   },
 });
+
+// ---- Mobile expansion 4.0 (questions 301-400) ----
+
+PHONE_ARTICLES.push({
+  slug: "ai-phones",
+  money: ["/phones/flagship-phones-kenya", "AI-capable flagships in stock"],
+  path: "/phones/ai-phones-kenya",
+  kw: "AI phones in Kenya",
+  secondary: ["what is an ai smartphone", "ai features offline phone", "on-device ai phone", "cloud ai vs on-device ai", "which samsung phones support galaxy ai", "which iphones support apple intelligence", "ram for ai features phone", "ai photo editing phone", "ai phone for business"],
+  h1: "AI phones in Kenya: Galaxy AI, Apple Intelligence, on-device vs cloud AI, and what works offline",
+  title: "AI Phones in Kenya: Galaxy AI, Apple Intelligence Explained",
+  related: ["/phones/flagship-phones-kenya", "/phones/smartphone-processors-compared", "/phones/phone-privacy-spyware-and-sim-swap-kenya"],
+  write(x) {
+    if (!enough(x)) return null;
+    const ph = phones(x);
+    const sams = ph.filter((r) => /s2[56]|fold|s25-fe/.test(r.slug));
+    const ips = ph.filter((r) => /iphone/.test(r.slug));
+    const pix = ph.filter((r) => /pixel-(9|10|11)/.test(r.slug));
+    return {
+      intro: "An \"AI phone\" has a neural processing unit (NPU) and enough memory to run AI features on the phone, plus software from the maker that uses them. Examples are Samsung's **Galaxy AI**, Apple's **Apple Intelligence** and Google's **Gemini** features on Pixel. Some features run entirely on the phone and work offline; others send data to the cloud and need internet, an account, and sometimes a subscription. Availability also depends on the exact model, software version, language and country. Below: on-device vs cloud AI, which Galaxy phones and iPhones support each feature set, how much RAM you need, what works offline, and whether it's worth buying a phone for AI.",
+      description: "AI phones in Kenya: on-device vs cloud AI, which Galaxy phones support Galaxy AI and which iPhones support Apple Intelligence, RAM needs, offline features and business use.",
+      sections: [
+        { heading: "On-device AI vs cloud AI", body: x.tableMd(["", "On-device AI", "Cloud AI"], [["Where it runs", "The phone's NPU, CPU and GPU", "Servers of Samsung, Apple, Google or partners"], ["Internet needed", "No (once language or model packs are downloaded)", "Yes"], ["Privacy", "Data stays on the phone", "Data is sent to the provider (with their privacy protections)"], ["Speed and power", "Instant, limited by the phone's memory", "More powerful models, depends on connection"], ["Examples", "Live call translation with downloaded packs, offline transcription, smart photo suggestions", "Generative image edits, long summaries, chat assistants"]]) + "\n\nMany features are hybrid: they try on-device first and use the cloud for heavier tasks. Samsung phones have a setting to **process data only on device**, which keeps data local but turns off some features." },
+        { heading: "Which Samsung Galaxy phones support Galaxy AI?", body: `Galaxy AI arrived with the Galaxy S24 series and is on the S25 and S26 series and recent Galaxy Z Fold and Flip models; Samsung brought many features to the S23 series and some earlier foldables and tablets through updates, and a smaller set to selected Galaxy A models. Features differ by model and One UI version, and you need a Samsung account. Samsung has said core Galaxy AI features are free, but its terms leave room for some features to be charged in future, so check Samsung's current terms.${sams.length ? `\n\nGalaxy AI phones in stock:\n\n${list(x, sams, 5)}` : ""}` },
+        { heading: "Which iPhones support Apple Intelligence?", body: `Apple Intelligence needs an iPhone with 8 GB of RAM: the **iPhone 15 Pro and 15 Pro Max, the iPhone 16 family and the iPhone 17 family** (including iPhone Air) on a recent iOS version. Earlier iPhones, including the iPhone 15 and 15 Plus, don't support it. The device and Siri language must be set to a supported language, and Apple rolls out features and languages by region over time, so check Apple's support page for what's available in Kenya on your iPhone. Some features use Apple's Private Cloud Compute; ChatGPT integration is optional and needs your permission.${ips.length ? `\n\niPhones in stock that support it:\n\n${list(x, ips, 5)}` : ""}` },
+        { heading: "Google Pixel and other Android AI", body: `Pixels run Google's **Gemini Nano** on-device model on the Pixel 9 and later (and some Pixel 8 models), powering features like Recorder summaries and smart replies; the Gemini assistant and Magic Editor use the cloud. Some Pixel features, such as Call Screen, are only offered in certain countries. Honor, OnePlus, Xiaomi and Vivo add their own AI tools; availability varies by model and region.${pix.length ? `\n\nPixels in stock:\n\n${list(x, pix, 4)}` : ""}` },
+        { heading: "AI features that can work offline", body: "Depending on model and settings (download the language packs first):\n\n- **Translation:** Samsung Live Translate and Interpreter with downloaded packs; Google Translate and Apple Translate offline languages.\n- **Transcription:** voice recorder transcription on many Galaxy phones, Pixel Recorder, and iPhone Notes and Voice Memos on recent iOS.\n- **Photo tools:** some object erase and suggested edits; heavier generative edits usually need the cloud.\n- **Writing help:** some on-device writing tools on Apple Intelligence and Galaxy AI.\n\nChatbots such as Gemini, ChatGPT and Copilot need internet." },
+        { heading: "How much RAM do AI features need?", body: "**8 GB is the practical minimum** (Apple Intelligence requires it, and most Android on-device AI targets 8 GB or more); **12–16 GB** gives room for on-device models alongside your apps and keeps AI features from pushing other apps out of memory. Running large open models yourself (apps like PocketPal) needs 12 GB+ and still runs slowly on phones." },
+        { heading: "Can AI improve photos and videos automatically?", body: "Yes, much of it is automatic: scene detection, HDR, night processing, portrait edges and zoom enhancement all use AI. On request, tools can remove objects or people, move subjects, expand backgrounds, fix reflections, slow down video, cut background noise from video audio (Samsung Audio Eraser, Google Audio Magic Eraser) and create highlight reels. Generative edits are often labelled or watermarked as AI-edited." },
+        { heading: "Are AI phones useful for business, and should you buy one for AI?", body: `Useful features for work: call and meeting transcription and summaries, live translation for customer calls, drafting and tidying emails and messages, and summarising long documents. Check your company's policy before putting customer or confidential data into cloud AI tools.\n\nBuy for the phone first, AI second: choose a model with the camera, battery and update support you want; most current flagships include AI features, and features keep arriving through updates. Check the exact feature list for your model, language and country, which features need internet or an account, and whether any require a subscription. See ${L(x, "/phones/flagship-phones-kenya", "flagship phones")}.` },
+      ],
+      faq: [
+        { question: "What is an AI smartphone?", answer: "A phone with an NPU and enough memory to run AI features, plus maker software such as Galaxy AI, Apple Intelligence or Gemini." },
+        { question: "What is the difference between cloud AI and on-device AI?", answer: "On-device AI runs on the phone and can work offline and privately; cloud AI uses the provider's servers, needs internet and handles heavier tasks." },
+        { question: "Which Samsung Galaxy phones support Galaxy AI?", answer: "The S24, S25 and S26 series and recent Z Fold/Flip models fully; the S23 and some earlier foldables and tablets via updates; a smaller set on selected Galaxy A models." },
+        { question: "Which iPhones support Apple Intelligence?", answer: "iPhone 15 Pro and Pro Max, the iPhone 16 family and the iPhone 17 family including iPhone Air, with a supported language set." },
+        { question: "How much RAM does a smartphone need for AI features?", answer: "8 GB at minimum; 12–16 GB is better for on-device AI alongside other apps." },
+        { question: "Which smartphone AI features work without an internet connection?", answer: "Downloaded-language translation, transcription and some photo and writing tools; chat assistants need internet." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "android-advanced",
+  money: ["/phones/smartphone-price-kenya", "Android phones in stock, live prices"],
+  path: "/phones/android-custom-roms-recovery-and-developer-options",
+  kw: "custom Android ROM",
+  secondary: ["one ui vs hyperos vs stock android", "unlock bootloader safe", "android recovery mode", "android developer options", "sideloading apps risk", "remove bloatware android", "factory reset vs reinstall firmware", "two whatsapp accounts one phone", "best phone os for customisation"],
+  h1: "Advanced Android: custom ROMs, bootloader unlocking, recovery mode, developer options, sideloading and two WhatsApp accounts",
+  title: "Custom Android ROMs, Bootloaders and Recovery Mode Explained",
+  related: ["/phones/android-vs-iphone-updates-and-data-transfer", "/phones/phone-privacy-spyware-and-sim-swap-kenya", "/phones/phone-problems-and-fixes"],
+  write(x) {
+    if (!enough(x)) return null;
+    return {
+      intro: "A **custom ROM** is an unofficial version of Android, such as LineageOS, installed in place of the maker's software. Installing one requires **unlocking the bootloader**, which erases the phone. On some phones it also permanently disables security features and warranty cover, and it can stop M-Pesa and banking apps working. For most people, the safer route to a better phone is the built-in options: settings, launchers and disabling unwanted apps. Below: One UI vs HyperOS vs stock Android, custom ROMs and bootloaders, recovery mode, developer options, sideloading risks, removing pre-installed apps, reset vs reinstall, and running two WhatsApp accounts. **Back up before any of the advanced steps.**",
+      description: "Advanced Android explained: One UI vs HyperOS vs stock, custom ROMs, bootloader unlocking risks, recovery mode, developer options, sideloading, removing bloatware and two WhatsApps.",
+      sections: [
+        { heading: "One UI vs HyperOS vs stock Android", body: x.tableMd(["", "Stock Android (Pixel)", "Samsung One UI", "Xiaomi HyperOS"], [["Look", "Google's design, few extra apps", "Polished, many features", "Highly customisable, theme store"], ["Extras", "Pixel-only AI and camera features", "DeX, Secure Folder, Good Lock, S Pen tools", "Many tools, deep theming"], ["Pre-installed apps", "Few", "Samsung apps (some removable)", "More, plus recommendations in some regions"], ["Updates", "7 years on Pixel 8 and newer", "Up to 7 years on recent S and Z", "Varies by model"]]) + "\n\n**Most customisable:** Android in general (launchers, icon packs, default apps), with Samsung's Good Lock and Xiaomi's themes going furthest. iOS has added home-screen and Control Centre customisation but remains more limited." },
+        { heading: "Custom ROMs and bootloader unlocking", body: "The **bootloader** checks that the software starting the phone is the maker's. Unlocking it allows custom ROMs and root access, but:\n\n- **It erases all data** on the phone.\n- **Security:** verified boot is disabled, so modified software can run.\n- **Banking and payment apps** (and some games) check device integrity and may refuse to run.\n- **Samsung:** unlocking permanently trips the Knox warranty bit, which disables Samsung Pay, Secure Folder and some Knox features even if you relock.\n- **Warranty:** some makers void it.\n- Many carrier and some regional phones can't be unlocked at all.\n\nCustom ROMs can extend the life of an old phone that no longer gets updates, but they're for experienced users with a spare phone, not for a daily phone used for M-Pesa." },
+        { heading: "Android recovery mode", body: "Recovery mode is a small separate system for repairs: wiping the cache partition (on some phones), factory resetting when Android won't start, and applying official updates. It's usually reached by powering off, then holding **Power + Volume Up** (many Samsung and other phones, often with a USB cable connected on recent Galaxy models) or **Power + Volume Down** then choosing Recovery (Pixel). Use it when the phone won't boot normally. **A factory reset from recovery erases everything**, and the phone will still ask for the previous Google account (Factory Reset Protection)." },
+        { heading: "Developer options", body: "Settings → About phone → tap **Build number** seven times to show Developer options. Useful things: **USB debugging** for computer tools, animation speed, and showing touches for screen recordings. Leave the rest alone: wrong settings can cause instability, and USB debugging left on is a security risk if someone gets the phone. Turn Developer options off when finished." },
+        { heading: "Sideloading and its risks", body: "Sideloading means installing an app from outside Google Play (an APK file from a website, WhatsApp or Telegram). Risks: malware disguised as popular apps, fake loan and \"M-Pesa\" apps that steal codes, no automatic security updates, and permission abuse. Android asks you to allow **Install unknown apps** per source; keep it off, keep **Google Play Protect** on, and only sideload from the developer's own official site if you must. Google is also introducing developer verification for apps installed outside Play." },
+        { heading: "Removing unwanted pre-installed apps", body: "Settings → Apps → choose the app → **Uninstall**, or **Disable** if uninstall isn't offered (disabling hides it and stops it running and updating). Some system apps can't be disabled safely; don't use computer tools (ADB) to remove system apps unless you know exactly what the app does, as removing the wrong one can break updates or features." },
+        { heading: "Factory reset vs software reinstall", body: "A **factory reset** erases your data and settings but keeps the current Android version. A **software reinstall** (re-flashing the firmware) rewrites the operating system itself, used when the system is corrupted and the phone won't start or keeps crashing even after a reset. Use only official tools: Google's Android Flash Tool for Pixels, Samsung Smart Switch's emergency software recovery on a PC, or an authorised service centre. Back up first: both erase the phone." },
+        { heading: "Two WhatsApp accounts on one phone", body: `On Android, WhatsApp lets you **add a second account** in the app (Settings → the arrow next to your name → Add account), or you can run **WhatsApp and WhatsApp Business** side by side (a common choice for shop owners); Samsung's Dual Messenger and Xiaomi's Dual apps also clone WhatsApp. Each account needs its own phone number for verification. On iPhone, the simplest way is WhatsApp plus WhatsApp Business. More on moving WhatsApp: ${L(x, "/phones/android-vs-iphone-updates-and-data-transfer", "moving data and WhatsApp")}.` },
+      ],
+      faq: [
+        { question: "What is a custom Android ROM?", answer: "An unofficial Android version (such as LineageOS) installed in place of the maker's software, after unlocking the bootloader." },
+        { question: "Is it safe to unlock a smartphone bootloader?", answer: "It erases the phone, weakens security, can stop banking apps and, on Samsung, permanently disables Knox features; not recommended for a daily phone." },
+        { question: "What is Android recovery mode and when should I use it?", answer: "A separate repair system reached with a button combination; use it to reset or update when Android won't start." },
+        { question: "What is sideloading and what are its security risks?", answer: "Installing apps from outside Google Play; risks include malware, fake finance apps and no automatic updates." },
+        { question: "How do I remove unwanted pre-installed applications from Android?", answer: "Settings → Apps → Uninstall, or Disable if uninstall isn't offered." },
+        { question: "Can I use two WhatsApp accounts on one smartphone?", answer: "Yes: add a second account in WhatsApp on Android, or use WhatsApp and WhatsApp Business side by side; each needs its own number." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "phone-audio",
+  money: ["/category/Audio-Accessories", "Audio accessories and microphones in stock"],
+  path: "/phones/phone-audio-speakers-mics-and-codecs",
+  kw: "phone audio quality",
+  secondary: ["stereo vs mono speakers phone", "dolby atmos phone", "spatial audio phones", "phone microphone quality", "best phone for voice notes and interviews", "aac vs aptx vs ldac", "record professional audio with phone", "external microphone for phone", "phone for video calls"],
+  h1: "Phone audio: stereo speakers, Dolby Atmos, spatial audio, microphones, Bluetooth codecs and external mics",
+  title: "Phone Audio Quality: Speakers, Mics and Bluetooth Codecs",
+  related: ["/phones/phones-for-content-creators-kenya", "/phones/phone-accessories-and-chargers-guide", "/phones/business-smartphones-kenya"],
+  write(x) {
+    if (!enough(x)) return null;
+    const P = x.P || [];
+    const mics = P.filter((p) => /dji-mic|lark|wireless-mic/.test(p.slug)).sort((a, b) => a.price - b.price);
+    return {
+      intro: "For good phone audio, look at three things. **Stereo speakers** give fuller sound for video. **Several microphones with good processing** make calls, voice notes and video clearer. **Bluetooth codec support** that matches your earbuds affects wireless sound quality. For interviews, podcasts and professional video, a phone with an **external microphone** beats any phone's built-in mics. Below: speakers, Dolby Atmos and spatial audio, microphones, AAC vs aptX vs LDAC, recording professional audio, connecting external mics, and what matters for video calls.",
+      description: "Phone audio explained: stereo vs mono speakers, Dolby Atmos, spatial audio, microphone quality, AAC vs aptX vs LDAC, recording interviews and connecting external microphones.",
+      sections: [
+        { heading: "Stereo vs mono speakers", body: "Stereo phones use two speakers (usually the bottom speaker and the earpiece), so sound spreads left and right in landscape mode for video and games. Mono phones have one speaker, so sound is easier to block with your hand and lacks width. Most mid-range and flagship phones now have stereo speakers; check the spec sheet on budget models. Distorted or crackling sound is covered in our troubleshooting guide." },
+        { heading: "Dolby Atmos and spatial audio", body: "**Dolby Atmos** on a phone is processing that widens and positions sound for supported content; it works on the speakers and with headphones, and is a setting on many Samsung and other Android phones. **Spatial audio** places sound around you, often with **head tracking** so it stays fixed as you turn: Apple's Spatial Audio with AirPods and Beats, Samsung's 360 Audio with Galaxy Buds, and Android's spatial audio on recent Pixels and other phones with supported headphones. Both depend on the content (films and music mixed for it) and the headphones." },
+        { heading: "Microphone quality, voice notes and interviews", body: "Phones use two to four microphones with noise reduction to isolate your voice. For voice notes and calls, most current phones are good; flagships add features like wind-noise reduction, directional \"audio zoom\" when filming, and tools that separate voices from background noise afterwards (such as Samsung's Audio Eraser and Google's Audio Magic Eraser). For clear interviews, record in a quiet room, hold the phone 15–30 cm from the speaker, use the phone's voice recorder (not a video app), or better, use a clip-on microphone." },
+        { heading: "Bluetooth codecs: SBC, AAC, aptX and LDAC", body: x.tableMd(["Codec", "Where", "Notes"], [["SBC", "Every Bluetooth audio device", "Basic quality"], ["AAC", "iPhones and many Android phones", "Best choice with AirPods and on iPhone"], ["aptX / aptX Adaptive / Lossless", "Many Android phones with Qualcomm chips", "Low latency and higher quality on supported earbuds"], ["LDAC", "Most Android phones (Android 8+)", "Highest bit rate; best with Sony and other LDAC earbuds"], ["LC3 (LE Audio)", "Newer phones and earbuds", "Good quality at low power"]]) + "\n\nThe **phone and the earbuds must share a codec**; otherwise they fall back to SBC. iPhones don't support aptX or LDAC." },
+        { heading: "Can a phone record professional-quality audio?", body: "Yes with the right setup: an external microphone, a quiet space, and a recording app that saves uncompressed or high-bit-rate audio. Phones are widely used for podcasts, interviews and YouTube with clip-on wireless mics. Built-in microphones are fine for drafts and casual content, but pick up room echo and handling noise." },
+        { heading: "Connecting an external microphone", body: `- **Wireless clip-on mics** (DJI Mic, Hollyland Lark and similar) come with USB-C or Lightning receivers that plug straight into the phone.\n- **USB-C microphones** work with most Android phones and iPhone 15 and later.\n- **3.5 mm mics** need a USB-C (or Lightning) audio adapter on phones without a headphone jack.\n- **Bluetooth headsets** work for calls but compress audio; not ideal for recording.\n\nCheck the camera or recording app uses the external mic (most switch automatically).${mics.length ? `\n\nWireless microphones in stock:\n\n${mics.slice(0, 5).map((r) => `- ${x.link(r.short, `${x.SITE}/item/${r.slug}`)}: ${x.ksh(r.price)}`).join("\n")}` : ""}` },
+        { heading: "What matters for video calls and online meetings", body: `A front camera with autofocus and good low-light performance, clear microphones with noise suppression, a loud undistorted speaker or a headset, a stable Wi-Fi 6 connection, and a battery that lasts through calls. A wired or Bluetooth headset with a microphone improves calls more than upgrading the phone. More: ${L(x, "/phones/business-smartphones-kenya", "phones for business")}.` },
+      ],
+      faq: [
+        { question: "What is the difference between stereo speakers and mono speakers on smartphones?", answer: "Stereo uses two speakers for wider sound in landscape; mono has one speaker and is easier to block." },
+        { question: "What is Dolby Atmos on a smartphone?", answer: "Audio processing that widens and positions sound for supported content on speakers and headphones." },
+        { question: "What is the difference between Bluetooth codecs such as AAC, aptX and LDAC?", answer: "AAC suits iPhones and AirPods; aptX is common on Qualcomm Android phones; LDAC gives the highest bit rate. Phone and earbuds must share a codec." },
+        { question: "Can a smartphone record professional-quality audio?", answer: "Yes with an external microphone, a quiet room and a good recording app." },
+        { question: "Can I connect an external microphone to an Android phone or iPhone?", answer: "Yes: wireless mics with USB-C or Lightning receivers, USB-C mics, or 3.5 mm mics with an adapter." },
+        { question: "Which smartphone features matter most for video calls and online meetings?", answer: "An autofocus front camera, good mics with noise suppression, a clear speaker or headset, stable Wi-Fi and battery life." },
+      ],
+    };
+  },
+});
