@@ -298,8 +298,8 @@ export function computeCategoryStudy(products) {
 export const STUDIES = {
   "laptop-prices-kenya": {
     compute: computeLaptopStudy,
-    title: (s, y) => `Laptop Prices in Kenya ${y}: ${s.n} Laptops Analyzed`,
-    summary: (s) => s.findings.slice(0, 2).map((f) => f.text).join(" "),
+    title: (s, y) => (s.min ? `Laptop Prices in Kenya (${y}): ${s.n} Laptops from ${ksh(s.min.price)}` : `Laptop Prices in Kenya ${y}: ${s.n} Laptops Analyzed`),
+    summary: (s) => (s.min && s.median ? `How much is a laptop in Kenya? ${s.n} laptops from ${ksh(s.min.price)}, median ${ksh(s.median)}: prices by brand, processor, RAM and budget. Updated daily.` : s.findings.slice(0, 2).map((f) => f.text).join(" ")),
     question: "What do laptops cost in Kenya, by budget, brand and processor?",
     related: [["Laptops", "/category/laptops"], ["Student laptops under KSh 40,000", "/student-laptops-kenya"], ["HP vs Dell vs Lenovo", "/hp-vs-dell-vs-lenovo-laptops-kenya"]],
   },

@@ -46,6 +46,7 @@ import { BUNDLE_HASH, BUNDLE_CSS, THEME_VERSION } from "./bundle-css.js";
 import { REDIRECTS, CATEGORIES, CATEGORY_OF, slugBase } from "./catalog-map.js";
 import { DUPE_REDIRECTS } from "./dupes.js";
 import { SLUG_RENAMES } from "./slug-renames.js";
+import { LEGACY_PRODUCTS } from "./legacy-products.js";
 const RENAMED_TO = new Set(Object.values(SLUG_RENAMES));
 import { SKIN_CSS, SKIN_FONTS } from "./skin.js";
 import {
@@ -79,7 +80,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "127";
+const VERSION = "129";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -855,6 +856,16 @@ async function serveGuide(request, url, env, ctx) {
     const sk = built.skipped.find((s) => s.url === SITE + path);
     // Merged into another page (same products): that page, permanently.
     if (sk && sk.mergedInto) return Response.redirect(sk.mergedInto, 301);
+    // A budget list with too few laptops (e.g. after price changes): the next
+    // budget up that is live, so the searcher still gets a price list.
+    const bm = path.match(/^\/best\/(.*?)under-(\d+)k-kenya$/);
+    if (sk && bm) {
+      const up = built.pages
+        .map((d) => [d.url, d.url.replace(SITE, "").match(/^\/best\/(.*?)under-(\d+)k-kenya$/)])
+        .filter(([, mm]) => mm && mm[1] === bm[1] && +mm[2] > +bm[2])
+        .sort((a, b) => +a[1][2] - +b[1][2])[0];
+      if (up) return Response.redirect(up[0], 302);
+    }
     if (sk) return Response.redirect(`${SITE}/guides`, 302);
     return fetch(new Request(`${SITE}/ecb-not-found-${Date.now()}`, request));
   }
@@ -1224,6 +1235,17 @@ async function legacyTarget(url, ctx) {
   if (/^\/(wp-admin|wp-login\.php|wp-content|wp-includes|wp-json|xmlrpc\.php|feed|comments|author|tag)(\/|$)/.test(path)) return 410;
   if (/^\/\d{4}\/\d{2}(\/|$)/.test(path) || /^\/page\/\d+$/.test(path)) return path.startsWith("/page/") ? `${SITE}/` : 410;
   let m;
+  // The previous platform's product pages (/products/<slug>).
+  if ((m = path.match(/^\/products\/([^/]+)$/))) {
+    let slug = m[1];
+    try { slug = decodeURIComponent(slug); } catch {}
+    const t = LEGACY_PRODUCTS[slug] || LEGACY_PRODUCTS[m[1]];
+    if (t === "GONE") return 410;
+    if (t) return SITE + t;
+    await loadLive(ctx);
+    const hit = bestProduct(slug);
+    return SITE + (hit ? `/item/${hit}` : categoryFor(slug));
+  }
   if ((m = path.match(/^\/product\/([^/]+)$/))) {
     await loadLive(ctx);
     const slug = decodeURIComponent(m[1]);

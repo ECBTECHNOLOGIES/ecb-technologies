@@ -15,7 +15,7 @@ export const ARTICLES = [
     kw: "laptop processor generation explained",
     secondary: ["8th gen vs 10th gen laptop", "which intel generation is my laptop", "windows 11 8th gen laptop", "how to tell laptop generation"],
     h1: "Laptop processor generations explained (8th vs 10th vs 12th gen)",
-    title: "Laptop Processor Generations Explained: 8th vs 10th Gen",
+    title: "Which Laptop Generation Is Latest? Intel Gens Explained",
     related: ["/best/core-i5-8th-gen-laptops-kenya", "/best/core-i7-8th-gen-laptops-kenya", "/compare/core-i5-vs-core-i7-kenya"],
     write(x) {
       const { L, ksh, median, pct, link, tableMd, SITE, asOf } = x;
@@ -34,7 +34,7 @@ export const ARTICLES = [
       const i5_10 = intel.filter((r) => r.sp.cpu === "Core i5" && (r.sp.gen === 10 || r.sp.gen === 11)).map((r) => r.price);
       return {
         intro: `A laptop's processor generation is the first number after the dash in its Intel model: a Core i5-8350U is 8th gen, an i5-10310U is 10th gen and an i5-1235U is 12th gen. Newer generations are faster and use less power, and Windows 11 officially needs 8th gen or newer. At ECB Technologies, ${win11}% of laptops in stock meet that bar. An 8th-gen Core i5 has a median price of ${i5_8.length >= 3 ? ksh(median(i5_8)) : "n/a"} and a 10th or 11th-gen one ${i5_10.length >= 3 ? ksh(median(i5_10)) : "n/a"} (${asOf}).`,
-        description: `How to read a laptop's Intel generation (8th, 10th, 12th gen), what changes between them, Windows 11 support, and what each costs in Kenya.`,
+        description: `Which laptop generation is latest? The newest Intel laptops use Core Ultra chips. How 8th, 10th, 12th gen and Core Ultra compare, Windows 11 support and prices in Kenya.`,
         sections: [
           {
             heading: "How to read the generation from the model number",
@@ -325,7 +325,7 @@ export const ARTICLES = [
     kw: "thinkpad models explained",
     secondary: ["thinkpad t vs x vs e series", "thinkpad t480 vs t490", "which thinkpad to buy kenya"],
     h1: "Lenovo ThinkPad models explained: T, X, E, L and P series",
-    title: "ThinkPad Models Explained: T, X, E, L and P Series",
+    title: "Lenovo ThinkPad Models & Prices in Kenya: from {from:thinkpad}",
     related: ["/series/thinkpad-kenya", "/compare/thinkpad-vs-elitebook-kenya", "/laptops/lenovo-laptops-kenya"],
     write(x) {
       return seriesArticle(x, {
@@ -375,7 +375,7 @@ export const ARTICLES = [
     kw: "hp elitebook models explained",
     secondary: ["elitebook 840 g5 vs g6", "elitebook g number meaning", "elitebook 830 vs 840"],
     h1: "HP EliteBook models explained: 830 vs 840 vs 850 and G numbers",
-    title: "HP EliteBook Models Explained: 830, 840, 850 and G5–G9",
+    title: "HP EliteBook Models & Prices in Kenya: from {from:elitebook}",
     related: ["/series/elitebook-kenya", "/compare/elitebook-vs-probook-kenya", "/laptops/hp-laptops-kenya"],
     write(x) {
       return seriesArticle(x, {
@@ -424,7 +424,7 @@ export const ARTICLES = [
     kw: "dell latitude models explained",
     secondary: ["dell latitude 5000 vs 7000", "dell latitude 7490 vs 7400", "dell latitude numbers meaning"],
     h1: "Dell Latitude models explained: 3000, 5000 and 7000 series",
-    title: "Dell Latitude Models Explained: 3000, 5000, 7000 Series",
+    title: "Dell Latitude Models & Prices in Kenya: from {from:latitude}",
     related: ["/series/latitude-kenya", "/laptops/dell-laptops-kenya", "/hp-vs-dell-vs-lenovo-laptops-kenya"],
     write(x) {
       return seriesArticle(x, {
@@ -660,7 +660,7 @@ function seriesArticle(x, o) {
   const med = median(rows.map((r) => r.price));
   return {
     intro: `${o.brand.replace(/^(Lenovo|HP|Dell) /, "")} models explained: ${o.naming[0].replace(/\*\*/g, "").replace(/^(\w)(?=[a-z])/, (m) => m.toLowerCase())} ${o.naming[1].replace(/\*\*/g, "")} At ECB Technologies we have ${rows.length} ${o.brand} laptops from ${ksh(Math.min(...rows.map((r) => r.price)))} (median ${ksh(med)}, ${asOf}); the tables below show which models are in stock and what they cost.`,
-    description: `${o.brand} model names decoded: what the letters and numbers mean, which generation each model has, and what each costs in Kenya.`,
+    description: `${o.brand} prices in Kenya: ${rows.length} in stock from ${ksh(Math.min(...rows.map((r) => r.price)))} (median ${ksh(med)}). What each model name means, its generation, and which to buy.`,
     sections: [
       { heading: `The ${o.brand} lines`, body: tableMd(["Line", "What it is"], o.roles) },
       { heading: "How to read the model name", body: o.naming.map((n) => `- ${n}`).join("\n") + "\n\nModels were sold with several processor options, so always confirm the processor in the listing (our product names include it)." },

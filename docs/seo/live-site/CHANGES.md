@@ -1361,3 +1361,26 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
 - Verified all 351 laptops live: old address 301 -> new address, new page at
   the new price (one deactivated duplicate Surface Pro correctly redirects to
   its active twin). Guides, lists and the brand comparison show new prices.
+
+## 2026-11-29: CTR work from the Search Console export (last 3 months)
+Baseline (27 Aug–28 Nov): 1,072 clicks, 37,000 impressions, CTR 2.9%.
+Brand queries 632 clicks; non-brand laptop price queries CTR 0.2–0.9%.
+- Old platform product URLs (/products/<slug>, 388 URLs, 29% of impressions)
+  returned 404. legacy-products.js: 23 -> the same current product, 253 ->
+  matching price/category page (iPhone, Samsung, smartphones, HP/Dell/Lenovo,
+  EliteBook/ThinkPad/Latitude series, printers, accessories), 112 TVs, fridges
+  and soundbars (not sold) -> 410 Gone. Unknown /products/<slug> fall back to
+  the closest live product or category.
+- Titles matched to the searches, with live counts and starting prices:
+  research/laptop-prices-kenya, brand/processor list pages, series pages,
+  budget lists ("Laptop Prices in Kenya (2026): 349 Laptops from KSh 21,000",
+  "Lenovo Laptop Prices in Kenya (2026): 97 from KSh 21,000"); ThinkPad,
+  EliteBook and Latitude guides "Models & Prices in Kenya: from KSh X"
+  ({from:word} tokens in article titles); generations guide "Which Laptop
+  Generation Is Latest?". Price-led descriptions on the model guides and the
+  research page.
+- Budget lists with too few laptops redirect to the next live budget list
+  (under 25k -> under 30k) instead of /guides.
+- Old category URLs (/products?category=N) still go to /category: the export
+  doesn't say which category each number was.
+Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).

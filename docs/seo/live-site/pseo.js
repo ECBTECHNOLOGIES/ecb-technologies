@@ -164,6 +164,8 @@ function phoneMem(slug) {
   if (b) return { ram: +b[2], storage: +b[1] };
   return null;
 }
+// A title with the starting price when it fits in 60 characters, else the fallback.
+const withFrom = (t, fallback) => (t.length <= 60 ? t : fallback);
 // Phones and tablets that joined the catalogue after catalog-map.js was made.
 const PHONE_SLUG = /^(iphone|ipad|google-pixel|honor|oneplus|nothing-phone|xiaomi-no|vivo-|samsung-(s2|ea-|without-warranty|tab|tablet)|s2\d-|tab-s)/;
 export const phoneRamOf = (slug) => (phoneMem(slug) || {}).ram || null;
@@ -264,7 +266,7 @@ function candidates() {
   for (const b of BUDGETS) {
     c.push({
       kind: "list", playbook: "Curation", type: "utility", slug: `best-laptops-under-${k(b)}`, path: `/best/best-laptops-under-${k(b)}-kenya`,
-      kw: `best laptops under ${k(b)} in Kenya`, title: (n, y) => `Best Laptops Under ${kshK(b)} in Kenya (${y}): Top ${n}`,
+      kw: `best laptops under ${k(b)} in Kenya`, title: (n, y, s) => withFrom(`Best Laptops Under ${kshK(b)} in Kenya: ${s.pool} from ${ksh(s.from)}`, `Best Laptops Under ${kshK(b)} in Kenya (${y}): Top ${n}`),
       h1: `Best laptops under ${kshK(b)} in Kenya`, filter: (p) => p.price <= b, budget: b,
       angle: (s) => `${s.pool} laptops at ECB Technologies cost ${kshK(b)} or less. These are the ${s.n} with the best specs for the money, ranked by a published formula, not by hand.`,
     });
@@ -304,21 +306,21 @@ function candidates() {
   // Directory: brands and processors.
   for (const [brand, label] of [["HP", "HP"], ["Lenovo", "Lenovo"], ["Dell", "Dell"], ["Apple", "Apple MacBook"]]) {
     c.push({ kind: "list", playbook: "Directory", type: "utility", slug: `${brand.toLowerCase()}-laptops`, path: `/laptops/${brand.toLowerCase()}-laptops-kenya`,
-      kw: `${label} laptops price in Kenya`, h1: `${label} laptop prices in Kenya`, title: (n, y, s) => `${label} Laptops in Kenya (${y}): ${s.pool} Models & Prices`,
+      kw: `${label} laptops price in Kenya`, h1: `${label} laptop prices in Kenya`, title: (n, y, s) => withFrom(`${label} Laptop Prices in Kenya (${y}): ${s.pool} from ${ksh(s.from)}`, `${label} Laptops in Kenya (${y}): ${s.pool} Models & Prices`),
       filter: (p) => brandOf(p.slug) === brand, directory: true,
       noun: `${label} laptop`,
       angle: (s) => `${s.pool} ${label} laptops in stock, from ${ksh(s.from)} to ${ksh(s.max)}. Below: the best specified two in each budget band, and how the whole range splits by memory, storage and screen.` });
   }
   for (const [cpu, label, slug] of [["Core i5", "Core i5", "core-i5"], ["Core i7", "Core i7", "core-i7"], ["Core Ultra", "Intel Core Ultra", "core-ultra"], ["AMD Ryzen", "AMD Ryzen", "amd-ryzen"]]) {
     c.push({ kind: "list", playbook: "Directory", type: "utility", slug: `${slug}-laptops`, path: `/laptops/${slug}-laptops-kenya`,
-      kw: `${label} laptop price in Kenya`, h1: `${label} laptop prices in Kenya`, title: (n, y, s) => `${label} Laptops in Kenya (${y}): ${s.pool} Models & Prices`,
+      kw: `${label} laptop price in Kenya`, h1: `${label} laptop prices in Kenya`, title: (n, y, s) => withFrom(`${label} Laptop Prices in Kenya (${y}): ${s.pool} from ${ksh(s.from)}`, `${label} Laptops in Kenya (${y}): ${s.pool} Models & Prices`),
       filter: (p) => p.sp.cpu === cpu, directory: true, noun: `${label} laptop`,
       angle: (s) => `${s.pool} ${label} laptops in stock, from ${ksh(s.from)} to ${ksh(s.max)} (median ${ksh(s.median)}). Below: the best specified two in each budget band.` });
   }
   // Profiles: laptop series.
   for (const [key, f] of Object.entries(SERIES_FACTS)) {
     c.push({ kind: "profile", playbook: "Profiles", type: "informational", slug: `${key}-series`, path: `/series/${key}-kenya`, key,
-      kw: `${f.name} price in Kenya`, h1: `${f.name} in Kenya: models, prices and history`, title: (n, y, s) => `${f.name} in Kenya (${y}): ${s.pool} Models, Prices`,
+      kw: `${f.name} price in Kenya`, h1: `${f.name} in Kenya: models, prices and history`, title: (n, y, s) => withFrom(`${f.name} Prices in Kenya (${y}): ${s.pool} from ${ksh(s.from)}`, `${f.name} in Kenya (${y}): ${s.pool} Models, Prices`),
       filter: (p) => f.match.test(`-${p.slug}-`) });
   }
   // Comparisons.
@@ -1040,9 +1042,16 @@ function writePage(p, all, ctxAll) {
     for (const [q, a] of PHONE_FAQ[p.brand] || []) if (a) faq.push({ question: q, answer: a });
     schemaItems = rows.map((r) => ({ name: r.short, url: `${SITE}/item/${r.slug}`, price: r.price }));
   } else if (p.kind === "article") {
-    title = p.title();
+    // {from:word} / {count:word}: live starting price and count of laptops
+    // whose address contains the word (e.g. {from:thinkpad}).
+    const fill = (t) => String(t).replace(/\{(from|count):([a-z0-9-]+)\}/g, (m, k, w) => {
+      const xs = (ctxAll.laptops || []).filter((r) => r.slug.includes(w));
+      if (!xs.length) return "";
+      return k === "count" ? String(xs.length) : ksh(Math.min(...xs.map((r) => r.price)));
+    }).replace(/\s+(from|:)\s*$/, "").trim();
+    title = fill(p.title());
     intro = p.out.intro;
-    description = p.out.description;
+    description = fill(p.out.description);
     sections.push(...p.out.sections);
     faq.push(...p.out.faq);
     schemaItems = [];
