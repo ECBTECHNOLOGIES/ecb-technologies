@@ -1284,5 +1284,125 @@
         "answer": "11th-gen Intel/Ryzen 5000 or newer, 16 GB RAM, 512 GB SSD, business build, Windows 11 support and a warranty."
       }
     ]
+  },
+  "/phones/5g-esim-and-phone-connectivity-kenya": {
+    "sections": [
+      {
+        "heading": "Safaricom and Airtel 5G: which phones work?",
+        "body": "Safaricom and Airtel each publish lists of devices they have enabled for their 5G networks; check your exact model there, or ask in a shop. A phone works on 5G only if its exact variant supports the network's 5G bands, the maker or network has enabled 5G for it in Kenya, you have a 5G-capable SIM and plan, and you're in coverage. Two versions of the same model can differ (for example US and international variants), so check the model number in Settings → About phone, not just the name. We don't publish band lists because networks change them; where we can't verify a phone's 5G support on a Kenyan network, we say so."
+      },
+      {
+        "heading": "How to check a phone's network bands",
+        "body": "1. Find the exact model number (Settings → About phone; on iPhone, Settings → General → About → Model Number).\n2. Look up that model number's bands on the maker's spec page (or GSMArena, which lists bands per variant).\n3. Ask your network which 4G and 5G bands it uses where you live, and compare.\n\nFor 4G, most phones sold for African, European or Asian markets cover the common Kenyan bands; US-market and some China-market variants are the ones most often missing bands."
+      },
+      {
+        "heading": "VoLTE and Wi-Fi calling",
+        "body": "**VoLTE** (Voice over LTE) carries calls over 4G instead of older 2G/3G: clearer HD voice, faster call setup and data that keeps working during calls. It needs a VoLTE-capable phone that your network has enabled, and a 4G SIM; as older 2G/3G networks shrink, VoLTE matters more. **Wi-Fi calling** routes normal calls and SMS over Wi-Fi, which helps where indoor signal is weak; it works only where your network offers it and supports your phone model, so ask your network."
+      },
+      {
+        "heading": "Imported phones, locked and unlocked phones",
+        "body": "An **unlocked** phone accepts any network's SIM; a **network-locked** (carrier-locked) phone, common among US and UK imports, only works with the original network's SIMs until that network unlocks it. **To check:** insert a SIM from a different network: a message such as \"SIM not supported\" or \"Enter network unlock code\" means it's locked; on iPhone, Settings → General → About shows **Carrier Lock: No SIM restrictions** when unlocked. Imported phones may also lack some bands, have 5G disabled outside their home market, or (eSIM-only iPhones) have no SIM tray. Ask the seller to confirm the phone is unlocked before you pay."
+      },
+      {
+        "heading": "Two active SIM cards (dual SIM)",
+        "body": "Most Android phones sold in Kenya support two SIMs (two physical, or one physical plus eSIM) in **dual-SIM standby**: both numbers receive calls and SMS, but while you're on a call on one, the other is unreachable, and only one SIM uses mobile data at a time. iPhones from the XS onward support two lines using eSIM (or a physical SIM plus eSIM). Check the exact variant: some single-SIM versions are sold in other markets."
+      },
+      {
+        "heading": "Why does my phone keep losing signal?",
+        "body": "Weak coverage indoors or in rural areas, an old or damaged SIM (ask your network for a replacement), a thick metal case, a software bug (update), the phone forced to 5G at the edge of coverage (switch to 4G), or a damaged antenna after a drop. Test another SIM in the phone and your SIM in another phone to find out which is at fault."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which smartphones support Safaricom 5G in Kenya?",
+        "answer": "Phones whose exact variant supports Safaricom's 5G bands and that Safaricom has enabled; check Safaricom's 5G device list or ask with your model number."
+      },
+      {
+        "question": "Which smartphones support Airtel 4G and 5G networks?",
+        "answer": "Most phones support Airtel 4G; for 5G check Airtel's device list and your exact model's bands."
+      },
+      {
+        "question": "How do I check whether a phone supports Kenyan network bands?",
+        "answer": "Find the exact model number, look up its bands on the maker's spec page or GSMArena, and compare with your network's bands."
+      },
+      {
+        "question": "What is VoLTE and why does it matter?",
+        "answer": "Calls over 4G: clearer voice, faster connection and data during calls; your phone and network must both support it."
+      },
+      {
+        "question": "What is Wi-Fi calling on a smartphone?",
+        "answer": "Calls and SMS over Wi-Fi where mobile signal is weak; it needs network and phone support."
+      },
+      {
+        "question": "Can an imported smartphone work with Kenyan SIM cards?",
+        "answer": "Usually, if it's unlocked and supports the bands; network-locked US/UK phones and some variants may not."
+      },
+      {
+        "question": "How do I check whether a smartphone is network locked?",
+        "answer": "Insert another network's SIM; on iPhone, Settings → General → About shows 'No SIM restrictions' when unlocked."
+      },
+      {
+        "question": "Which smartphones support two active SIM cards?",
+        "answer": "Most Android phones sold in Kenya, and iPhone XS and later via eSIM; both lines stay on standby, but only one works on a call at a time."
+      }
+    ]
+  },
+  "/phones/business-smartphones-kenya": {
+    "sections": [
+      {
+        "heading": "Phones for WhatsApp Business and email",
+        "body": "WhatsApp Business runs on any current Android or iPhone; for shops handling many chats, choose 8 GB RAM, 256 GB storage (catalogue images and voice notes fill phones fast), a big battery and dual SIM so the business number stays separate. WhatsApp Business can be linked to up to four other devices (such as a laptop at the counter), and the multi-agent options run through Meta's business tools. For email and calendar, Outlook and Gmail apps work on both platforms; a 6.5-inch or larger screen and a good keyboard app help."
+      },
+      {
+        "heading": "Phones for sales representatives",
+        "body": "Sales reps need an all-day battery (5,000 mAh or a recent iPhone), good GPS and maps, a camera for orders and stock photos, dual SIM, 128–256 GB storage, a case and screen protector, and at least four years of updates left. Standardise on one mid-range model so chargers and cases are shared."
+      },
+      {
+        "heading": "Phones for POS and mobile payments",
+        "body": "For M-Pesa payments (Till, Paybill, Pochi la Biashara) any phone that runs the M-PESA for Business or M-PESA app works. Accepting **cards on the phone itself** (\"tap on phone\") depends on a bank or payment provider offering it in Kenya and usually needs an Android phone with NFC and recent security updates; ask your bank or provider which models they support. Bluetooth receipt printers and card readers have their own compatibility lists. Choose a phone with a long battery life and keep it updated."
+      },
+      {
+        "heading": "Mid-range or flagship phones for employees?",
+        "body": "For most staff, a good **mid-range** phone (8 GB RAM, 128–256 GB, four or more years of updates) gives the best value; budget phones with short update support cost more in the end through replacements and security risk. Reserve **flagships** for staff who need top cameras (marketing, field inspections), the longest support, or executive use. Compare the total over 3–4 years: price, cases and chargers, data plans, repairs and replacements."
+      },
+      {
+        "heading": "Managing many company phones",
+        "body": "Use a mobile device management (MDM) tool with **Android Enterprise** (and Samsung Knox Suite on Galaxy phones) or **Apple Business Manager** for iPhones. It lets IT enrol phones automatically, push apps, enforce screen locks and updates, separate work and personal data, track inventory and wipe lost phones. Keep an asset register with IMEI, user, purchase date and warranty, and collect and reset phones when staff leave. These services are set up by your IT team or provider; ECB Technologies supplies the phones."
+      },
+      {
+        "heading": "Specs that matter for long-term business use",
+        "body": "1. Years of security updates left (the most important).\n2. Battery life and battery health.\n3. Durability: IP67/IP68 and toughened glass.\n4. Storage: 256 GB for most business users.\n5. Connectivity: dual SIM, 4G/5G support on your network, VoLTE.\n6. Warranty and local service.\n7. Management support (Android Enterprise, Knox or Apple Business Manager)."
+      },
+      {
+        "heading": "Buying genuine phones with business support in Kenya",
+        "body": "Buy from a supplier with a physical address, receipts listing each IMEI, clear warranty terms per phone (our listings state the warranty, including when there is none), and stock of the same model for future staff. For quotes on several phones, message ECB Technologies on WhatsApp (0717 040 531) with the models and quantities, or visit the shop on Moi Avenue, Nairobi CBD."
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is the best smartphone for managing WhatsApp Business?",
+        "answer": "Any current phone with 8 GB RAM, 256 GB storage, a big battery and dual SIM; link a laptop for busy counters."
+      },
+      {
+        "question": "What smartphone should a company issue to sales representatives?",
+        "answer": "A mid-range phone with all-day battery, good GPS and camera, dual SIM, 128–256 GB and four or more years of updates."
+      },
+      {
+        "question": "Which smartphones are suitable for POS and mobile payment operations?",
+        "answer": "Any updated phone runs M-Pesa for business; card 'tap on phone' needs a provider that offers it and usually an Android phone with NFC."
+      },
+      {
+        "question": "Is it better to buy mid-range phones or flagship phones for employees?",
+        "answer": "Mid-range for most staff; flagships for roles that need top cameras or the longest support."
+      },
+      {
+        "question": "How can a business manage multiple employee smartphones?",
+        "answer": "With an MDM tool using Android Enterprise/Knox or Apple Business Manager, plus an asset register."
+      },
+      {
+        "question": "What smartphone specifications matter most for long-term business use?",
+        "answer": "Years of security updates left, battery, durability, storage, connectivity, warranty and management support."
+      }
+    ]
   }
 }

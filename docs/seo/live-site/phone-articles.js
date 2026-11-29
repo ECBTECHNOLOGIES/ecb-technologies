@@ -382,3 +382,299 @@ PHONE_ARTICLES.push({
     };
   },
 });
+
+// ---- Mobile expansion 2.0 (questions 101-200) ----
+
+PHONE_ARTICLES.push({
+  slug: "phone-series",
+  money: ["/phones/smartphone-price-kenya", "Phones in stock, live prices"],
+  path: "/phones/phone-series-explained-kenya",
+  kw: "Samsung Galaxy A series explained",
+  secondary: ["best samsung a series kenya", "is samsung s series worth it", "galaxy a15 vs a25 vs a35", "samsung best battery life", "tecno camon vs spark", "is tecno spark good", "infinix hot vs note vs zero", "best infinix note", "which redmi note to buy", "is pixel 7 worth it 2026"],
+  h1: "Phone series explained: Samsung Galaxy A and S, Tecno Camon and Spark, Infinix Hot, Note and Zero, Redmi Note and Pixel",
+  title: "Samsung Galaxy A Series and Other Phone Series Explained",
+  related: ["/phones/phone-brands-compared-kenya", "/phones/samsung-price-kenya", "/phones/smartphone-buying-guide-kenya"],
+  write(x) {
+    if (!enough(x)) return null;
+    const ph = phones(x);
+    const sams = ph.filter((r) => /samsung|^s2\d-/.test(r.slug));
+    return {
+      intro: "Phone makers use series names to signal price and purpose. Once you can read them, you can compare models quickly. In short: Samsung's **Galaxy A** is budget to mid-range and the **Galaxy S** is the flagship. Tecno's **Spark** is entry-level, **Camon** is camera-focused mid-range, **Pova** is battery- and gaming-focused, and **Phantom** is the flagship. Infinix's **Hot** is budget, **Note** is mid-range with fast charging and **Zero** is premium. Xiaomi's **Redmi Note** comes as standard, Pro and Pro+. Below: what each series offers, which to choose, and whether an older Pixel 7 is still worth it. We currently stock Samsung Galaxy S and Z models and Pixels; Galaxy A, Tecno, Infinix and Redmi phones are covered for guidance only.",
+      description: "Phone series explained for Kenya: Galaxy A vs S, A15/A25/A35-style numbering, Tecno Spark, Camon and Pova, Infinix Hot, Note and Zero, Redmi Note tiers and Pixel 7 in 2026.",
+      sections: [
+        { heading: "Samsung Galaxy A: how the numbers work", body: "The first digit after \"A\" shows the tier and the second shows the year: **A0x/A1x** are budget, **A2x/A3x** mid-range and **A5x** upper mid-range, and the last digit rises each year (A15, A25 and A35 were the 2024 models; A16, A26, A36 and A56 followed in 2025). Moving up a tier usually brings a faster processor, a better screen and camera, and on A3x/A5x models water resistance and longer update support.\n\n**A15 vs A25 vs A35 (2024 generation):** the A15 is the budget model (a 4G version with MediaTek Helio G99 and a 5G version with Dimensity 6100+); the A25 steps up to an Exynos 1280 with OIS on the main camera; the A35 adds an Exynos 1380, a more premium glass build and IP67 water resistance. All three have 5,000 mAh batteries. Newer generations replace them, so compare the current models and check how many years of updates each has left." },
+        { heading: "Which Galaxy A should you buy, and is the S series worth the extra?", body: `Best value in the A series is usually the **A3x or A5x** of the current year: good AMOLED screens, decent cameras, IP67 and long update support. The **S series** is worth the extra if you want the best cameras (zoom on Ultra models), faster processors, wireless charging and up to seven years of updates; an **S FE** or last year's S model is often the sweet spot. For the longest battery life, look at reviewed battery tests: Galaxy M models with 6,000 mAh batteries and the S Ultra models usually do well.${sams.length ? `\n\nSamsung phones we stock:\n\n${list(x, sams, 6)}` : ""}` },
+        { heading: "Tecno Spark, Camon, Pova and Phantom", body: x.tableMd(["Series", "Aimed at", "Typical strengths"], [["Spark", "Entry-level, first smartphones", "Big screens and batteries, low price"], ["Camon", "Camera-focused mid-range", "Better cameras and screens, slimmer designs"], ["Pova", "Battery and gaming", "Very large batteries, gaming-tuned chips"], ["Phantom", "Flagship and foldables", "Premium design, best cameras"]]) + "\n\n**Is a Tecno Spark fine for everyday use?** Yes for calls, WhatsApp, M-Pesa, social media and video; heavier games and multitasking are slower than on mid-range phones, and update support is shorter. For photography, the newest **Camon** in your budget is the Tecno to look at; compare sample photos in reviews." },
+        { heading: "Infinix Hot, Note and Zero", body: x.tableMd(["Series", "Aimed at", "Typical strengths"], [["Smart / Hot", "Budget", "Large batteries, high refresh-rate screens for the price"], ["Note", "Mid-range", "Fast charging, larger AMOLED screens, good value"], ["Zero", "Premium", "Best Infinix cameras and design"], ["GT", "Gaming", "Gaming-focused processors and cooling"]]) + "\n\nBest value is usually the **current Infinix Note** (or Note Pro) for most people; the Zero if you want the best camera Infinix makes. Tecno and Infinix share after-sales service through Carlcare." },
+        { heading: "Which Redmi Note should you buy?", body: "Each Redmi Note generation usually has a standard Note (4G and 5G versions), a **Pro** and a **Pro+**. The standard model covers everyday use; the **Pro** typically adds a better camera and screen; the **Pro+** adds the fastest charging and the strongest build. For most buyers the Pro is the best balance. Buy the current generation, and check update support and where it can be serviced in Kenya." },
+        { heading: "Is the Google Pixel 7 still worth buying in 2026?", body: `Only cheaply and with a healthy battery: Google lists the Pixel 7 series as supported until **October 2027**, so it has under a year of updates left. A Pixel 8 or newer gets seven years of updates from launch and is the better buy; the Pixel 9a and 10a are the value picks. See ${L(x, "/phones/google-pixel-price-kenya", "Google Pixel prices")}.` },
+      ],
+      faq: [
+        { question: "Which Samsung Galaxy A series phone is best to buy in Kenya?", answer: "Usually the current year's A3x or A5x model: good screen and camera, water resistance and long updates." },
+        { question: "Is the Samsung Galaxy S series worth the extra money?", answer: "Yes if you want the best cameras, speed and up to seven years of updates; an S FE or last year's S model is often the best value." },
+        { question: "What is the difference between Samsung Galaxy A15, A25 and A35?", answer: "They are 2024 budget, mid and upper-mid models: the A25 adds a faster chip and OIS, the A35 adds a faster chip, glass build and IP67." },
+        { question: "Is Tecno Spark suitable for everyday use?", answer: "Yes for calls, WhatsApp, M-Pesa and social media; heavier games and multitasking are slower and updates shorter." },
+        { question: "What is the difference between Infinix Hot, Note and Zero series?", answer: "Hot is budget, Note is mid-range with fast charging, Zero is the premium camera-focused line." },
+        { question: "Is Google Pixel 7 still worth buying in 2026?", answer: "Only cheaply: it's supported until October 2027. A Pixel 8 or newer gets seven years of updates from launch." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "phone-processors",
+  money: ["/phones/smartphone-price-kenya", "Phones in stock, live prices"],
+  path: "/phones/smartphone-processors-compared",
+  kw: "Snapdragon 7 vs Snapdragon 8",
+  secondary: ["best phone processor for gaming", "is helio g99 good", "dimensity vs helio", "compare phone processor performance", "does clock speed matter phone", "phone gpu", "ram for heavy multitasking phone", "does virtual ram help", "phone slow with enough storage"],
+  h1: "Smartphone processors compared: Snapdragon 7 vs 8, Helio vs Dimensity, GPUs, clock speeds and virtual RAM",
+  title: "Snapdragon 7 vs Snapdragon 8 and Other Phone Chips Explained",
+  related: ["/phones/smartphone-specs-explained", "/phones/gaming-phones-kenya", "/phones/phone-problems-and-fixes"],
+  write(x) {
+    if (!enough(x)) return null;
+    return {
+      intro: "Snapdragon 8-series chips are Qualcomm's flagships: the fastest processors and graphics, the best camera processing and modems. Snapdragon 7-series chips are upper mid-range, quick for everyday use and most games, but slower at heavy gaming and video. Model numbers matter more than the family name: a Snapdragon 7+ Gen 3 is much faster than a 7s Gen 2. MediaTek's **Dimensity** chips are its 5G line (from budget 6000-series to flagship 9000-series); **Helio** chips are its 4G line. Below: how to compare chips, what GPU and clock speed mean, how much RAM heavy multitaskers need, why virtual RAM is no substitute for real RAM, and why phones slow down.",
+      description: "Phone processors compared: Snapdragon 7 vs 8 series, Helio G99, Dimensity vs Helio, comparing benchmarks, clock speed, GPU, RAM for multitasking and virtual RAM.",
+      sections: [
+        { heading: "Snapdragon 7 vs Snapdragon 8 series", body: x.tableMd(["", "Snapdragon 7-series (e.g. 7 Gen 3, 7s Gen 3, 7+ Gen 3)", "Snapdragon 8-series (e.g. 8 Gen 3, 8 Elite and newer)"], [["Tier", "Upper mid-range", "Flagship"], ["Everyday speed", "Smooth", "Fastest"], ["Heavy games", "Good at medium settings", "Best, at high settings"], ["Camera and video processing", "Good", "Best (more advanced image processors)"], ["Found in", "Mid-range phones", "Flagships and some gaming phones"]]) + "\n\nNot all chips in a family perform alike: the \"+\" models sit near older flagships, the \"s\" models are lighter versions, and each generation (Gen 2, Gen 3, Elite) is faster than the last. Qualcomm also sells **8s** chips, a step below full 8-series flagships. Check the exact chip name in the phone's specifications." },
+        { heading: "Helio vs Dimensity, and is the Helio G99 good?", body: "**Helio** chips are MediaTek's 4G processors (G-series for budget phones and gaming-tuned models); **Dimensity** chips add 5G and range from budget (Dimensity 6000-series) through mid-range (7000/8000) to flagship (9000-series). The **Helio G99** is a 6 nm 4G chip with two fast and six efficient cores: good for everyday use, social media, video and light-to-moderate gaming at lower settings, and efficient on battery. It has no 5G and isn't built for heavy games at high settings." },
+        { heading: "How to compare phone processors", body: "1. Find the **exact chip** for the exact model and variant (some phones ship with different chips in different regions).\n2. Compare **reviews and benchmarks from the same tool and version**: Geekbench (CPU), 3DMark Wild Life (graphics) and its stress test (sustained performance), and AnTuTu as a rough overall guide.\n3. Look at **sustained** results, not just peak: phones with poor cooling slow down after a few minutes.\n4. Consider efficiency (battery life tests) as well as speed.\n\nWe don't publish our own benchmark scores; use reputable reviews of the exact phone." },
+        { heading: "Does a higher clock speed mean a faster phone?", body: "Not on its own. A newer CPU design does more work per clock, so a 3.0 GHz chip of a new generation can beat an older 3.2 GHz chip. Performance also depends on how many fast cores there are, the GPU, memory speed, cache and cooling. Use clock speed only to compare chips of the same design." },
+        { heading: "What is GPU performance in a phone?", body: "The GPU (graphics processor) draws games, animations and video effects: Qualcomm's is called **Adreno**, MediaTek uses **Mali** or **Immortalis**, and Apple designs its own. A strong GPU means higher game settings and frame rates, smoother high-refresh-rate screens and faster video editing. For gaming, the GPU and sustained cooling matter more than CPU clock speed." },
+        { heading: "How much RAM for heavy multitasking? Does virtual RAM help?", body: "For heavy multitasking (many apps, games, editing apps, many browser tabs) look for **8–12 GB** of real RAM on Android; 16 GB helps with on-device AI and heavy creators. **Virtual RAM** (\"extended RAM\", \"RAM Plus\") uses part of the storage as overflow memory: it can keep a few more apps paused in the background, but storage is far slower than RAM, so it doesn't make the phone faster and can't replace physical RAM. Many reviewers suggest leaving it at the default." },
+        { heading: "Why does my phone get slow even with enough storage?", body: `- Too many apps running or syncing in the background.\n- Outdated software or apps (update them).\n- **Heat:** a hot phone throttles its processor.\n- **Battery wear:** some phones reduce peak performance on worn batteries (iPhones show this under Battery Health).\n- Storage that is nearly full (keep at least 10–15% free) or slow eMMC storage on budget phones.\n- Malware or aggressive \"cleaner\" apps.\n\nSteps: restart, update, remove unused apps, clear large caches, check battery health. More: ${L(x, "/phones/phone-problems-and-fixes", "phone problems and fixes")}.` },
+      ],
+      faq: [
+        { question: "What is the difference between Snapdragon 7 and Snapdragon 8 series?", answer: "8-series are flagship chips (fastest CPU, GPU, camera processing); 7-series are upper mid-range. Exact models within each family differ a lot." },
+        { question: "Is MediaTek Helio G99 good for everyday smartphone use?", answer: "Yes: it handles everyday apps, video and light gaming efficiently, but it's 4G only and not for heavy games at high settings." },
+        { question: "What is the difference between Dimensity and Helio processors?", answer: "Dimensity chips are MediaTek's 5G line from budget to flagship; Helio chips are its 4G line." },
+        { question: "Does a higher processor clock speed mean a faster phone?", answer: "No, not on its own: newer designs do more per clock, and cores, GPU and cooling matter too." },
+        { question: "Does virtual RAM improve smartphone performance?", answer: "Not really: it uses slower storage as overflow and can keep a few more apps paused, but it isn't a substitute for real RAM." },
+        { question: "How much RAM does a smartphone need for heavy multitasking?", answer: "8–12 GB of real RAM on Android; 16 GB for heavy creators and on-device AI." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "gaming-phones",
+  money: ["/phones/smartphone-price-kenya", "Flagship phones in stock, live prices"],
+  path: "/phones/gaming-phones-kenya",
+  kw: "best gaming phone in Kenya",
+  secondary: ["best gaming phone under 20000", "best phone for pubg mobile", "phone for call of duty mobile", "ram for mobile gaming", "is 120hz important for gaming", "60hz vs 90hz vs 120hz", "phone overheats when gaming", "phones with best cooling", "gaming phone vs flagship"],
+  h1: "Gaming phones in Kenya: processors, RAM, refresh rates, cooling, PUBG Mobile and Call of Duty Mobile",
+  title: "Best Gaming Phone in Kenya: Chips, Cooling and Refresh Rates",
+  related: ["/phones/smartphone-processors-compared", "/phones/phone-screens-and-durability", "/phones/phone-battery-and-charging-guide"],
+  write(x) {
+    if (!enough(x)) return null;
+    const ph = phones(x);
+    const top = ph.filter((r) => /oneplus-15|oneplus-no-warranty-15|s2[56]-ultra|ultra-(256|512)|iphone.*17-pro|xiaomi|x300|fold-8/.test(r.slug));
+    return {
+      intro: "The best gaming phone is one with a flagship processor and graphics chip, good sustained cooling, a 120 Hz or faster screen, at least 8 GB RAM and a big battery with fast charging. RAM or refresh rate alone don't make a gaming phone. At ECB Technologies the strongest options are current flagships such as the OnePlus 15, Galaxy S Ultra, iPhone 17 Pro and Xiaomi 17 Pro Max. We don't stock phones under about KSh 47,000, but this guide explains what to look for at any budget, including for PUBG Mobile and Call of Duty Mobile.",
+      description: "Gaming phones in Kenya: processors and GPUs, RAM, 60 vs 90 vs 120 Hz, cooling and overheating, PUBG Mobile and Call of Duty Mobile, budget picks and gaming vs flagship phones.",
+      sections: [
+        { heading: "What makes a good gaming phone", body: "1. **Processor and GPU:** a current flagship chip (Snapdragon 8-series, Dimensity 9000-series, Apple A-series Pro) runs games at the highest settings; mid-range chips run them at medium.\n2. **Sustained performance:** how long it keeps that speed before heat slows it.\n3. **Screen:** 120 Hz or higher with a high touch-sampling rate.\n4. **RAM:** 8 GB minimum, 12 GB comfortable.\n5. **Battery and charging:** 5,000 mAh+ and fast charging.\n6. **Storage:** 256 GB, since big games take 5–20 GB each with updates." },
+        { heading: "PUBG Mobile and Call of Duty Mobile", body: "Both run on most phones from the last few years, but the graphics and frame-rate options each game offers depend on the phone and are set by the game's developers, who update supported devices over time. For the highest settings and frame rates, a flagship chip and 8–12 GB RAM; for smooth play at medium settings, a recent mid-range chip with 6–8 GB. We don't promise frame rates: they depend on the exact device, game version and settings, so check recent tests of the exact model." },
+        { heading: "Gaming on a budget (under KSh 20,000)", body: "At this budget, look for a chip at least at the level of a MediaTek Helio G99 or a Dimensity 6000-series, 6–8 GB of real RAM (ignore \"virtual RAM\" figures), a 90–120 Hz screen and a 5,000 mAh battery. Gaming-focused budget lines include Tecno Pova and Infinix's GT and Hot models; compare reviews of the current models. We don't currently stock phones at this price." },
+        { heading: "60 Hz vs 90 Hz vs 120 Hz", body: "The refresh rate is how many times a second the screen redraws: 60 Hz is standard, 90 Hz is noticeably smoother, 120 Hz (and 144 Hz on some gaming phones) is smoothest for scrolling and fast games. A high refresh rate only helps in games that run at those frame rates and on chips that can deliver them; many games cap frame rates per device. It also uses more battery, which adaptive (LTPO) screens reduce. Touch-sampling rate (how often the screen checks for touches) affects responsiveness too." },
+        { heading: "Why phones overheat when gaming, and which cool best", body: "Games push the processor and GPU to full power for long periods, and charging while playing adds battery heat. To reduce it: play without a thick case, don't charge while gaming, lower graphics or frame rate, keep the phone out of the sun, and close background apps. Many flagships use **vapour-chamber** cooling, and dedicated gaming phones add larger chambers or even built-in fans. If a phone overheats in light use, have it checked." },
+        { heading: "Dedicated gaming phone or a normal flagship?", body: "Gaming phones (such as ASUS ROG and RedMagic models) add shoulder triggers, bigger cooling, very high refresh rates and gaming software, and often sustain performance longer. Normal flagships use the same top chips with better cameras, slimmer designs and usually longer software support. Unless gaming is your main use, a flagship is the better all-rounder." },
+        { heading: "Flagship phones in stock for gaming", body: `${list(x, top, 8)}\n\nCompare processors: ${L(x, "/phones/smartphone-processors-compared", "phone processors explained")}. All phones: ${L(x, "/phones/smartphone-price-kenya", "smartphone prices")}.` },
+      ],
+      faq: [
+        { question: "Which smartphone is best for gaming in Kenya?", answer: "A phone with a current flagship chip, good sustained cooling, a 120 Hz screen, 8–12 GB RAM and a 5,000 mAh battery; compare tests of the exact model." },
+        { question: "What is the best gaming phone under KSh 20,000?", answer: "Look for a Helio G99 or Dimensity 6000-class chip, 6–8 GB real RAM, a 90–120 Hz screen and 5,000 mAh battery; compare current Tecno Pova and Infinix models." },
+        { question: "How much RAM is needed for mobile gaming?", answer: "8 GB minimum for smooth play, 12 GB comfortable for heavy games and multitasking." },
+        { question: "Is a 120Hz display important for gaming?", answer: "It makes fast games and scrolling smoother when the game and chip support high frame rates; it isn't enough on its own." },
+        { question: "Why does my phone overheat when playing games?", answer: "Games run the chip at full power for long periods; charging while playing and thick cases add heat. Lower settings and play unplugged." },
+        { question: "Is a dedicated gaming phone better than a normal flagship?", answer: "For long gaming sessions it can sustain performance better; for most people a flagship is the better all-rounder." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "phone-screens",
+  money: ["/phones/samsung-price-kenya", "Samsung phones including foldables, live prices"],
+  path: "/phones/phone-screens-and-durability",
+  kw: "AMOLED vs Super AMOLED",
+  secondary: ["oled vs amoled", "curved vs flat screen phone", "what is gorilla glass", "most durable phone screen", "hd+ vs fhd+ vs qhd+", "does resolution affect battery", "best phone display for videos", "are foldable phones worth it kenya", "ip67 vs ip68", "durable phone kenya"],
+  h1: "Phone screens and durability: AMOLED vs Super AMOLED, resolution, Gorilla Glass, foldables and IP67 vs IP68",
+  title: "AMOLED vs Super AMOLED, Gorilla Glass and IP68 Explained",
+  related: ["/phones/smartphone-specs-explained", "/phones/used-and-refurbished-phones-kenya", "/phones/phone-accessories-and-chargers-guide"],
+  write(x) {
+    if (!enough(x)) return null;
+    const folds = phones(x).filter((r) => /fold/.test(r.slug));
+    return {
+      intro: "OLED is the technology; AMOLED is the type used in phones; **Super AMOLED** is Samsung's name for AMOLED with the touch layer built into the screen, which makes it thinner and clearer outdoors. All three give true blacks and vivid colours compared with LCD. For durability, toughened glass (Corning Gorilla Glass, Apple's Ceramic Shield) and an IP67 or IP68 rating help, but no screen is unbreakable and water resistance isn't permanent. Below: display types and resolutions, curved vs flat, the best screens for video, whether foldables are worth it, and how to choose a durable phone.",
+      description: "Phone screens and durability: OLED vs AMOLED vs Super AMOLED, curved vs flat, Gorilla Glass, HD+ vs FHD+ vs QHD+, video screens, foldables in Kenya and IP67 vs IP68.",
+      sections: [
+        { heading: "OLED, AMOLED and Super AMOLED", body: x.tableMd(["Term", "What it means"], [["OLED", "Each pixel makes its own light: true black, high contrast"], ["AMOLED", "Active-matrix OLED, the kind used in phones"], ["Super AMOLED", "Samsung's AMOLED with the touch layer built in: thinner, less glare"], ["LTPO", "An OLED that can vary its refresh rate (e.g. 1–120 Hz) to save battery"], ["LCD (IPS)", "Backlit panel: cheaper, greyer blacks, no burn-in"]]) + "\n\nOLED screens can show burn-in after years of static images (e.g. navigation bars at full brightness); modern phones reduce the risk." },
+        { heading: "Curved or flat screen?", body: "Curved edges look sleek and make swipe gestures feel smooth, but they cause more accidental touches, reflect light at the edges, make screen protectors fit poorly, and cost more to replace. Most makers, including Samsung for its S Ultra, have moved back to flat or nearly flat screens. For most people, flat is the practical choice." },
+        { heading: "Gorilla Glass and durable screens", body: "Corning's **Gorilla Glass** (versions such as Victus 2, and Gorilla Armor with an anti-reflective coating on recent Galaxy S Ultras) and Apple's **Ceramic Shield** are toughened glass designed to survive more drops and scratches than ordinary glass. They make cracks less likely, not impossible: a drop on a corner onto concrete can still break any screen, and sand and grit can still scratch. Use a case with raised edges and a screen protector, and check the maker's spec sheet for the exact glass on the exact model." },
+        { heading: "HD+ vs Full HD+ vs QHD+", body: x.tableMd(["Name", "Typical resolution", "Found on"], [["HD+", "720 × 1600", "Budget phones"], ["Full HD+ (FHD+)", "1080 × 2400", "Most mid-range and many flagships"], ["QHD+", "1440 × 3120", "Top flagships (e.g. Galaxy S Ultra)"]]) + "\n\nOn a 6–7-inch screen, FHD+ already looks sharp; QHD+ is slightly crisper. Higher resolution uses a bit more battery, which is why many QHD+ phones run at FHD+ by default. Brightness, refresh rate and screen-on time affect battery more than resolution." },
+        { heading: "Best phone screens for watching video", body: "Look for an OLED screen with **HDR support** (HDR10, HDR10+ or Dolby Vision), high peak brightness for outdoor viewing, a size of 6.5 inches or more, and good stereo speakers. Streaming apps also need the right DRM certification (Widevine L1 on Android) to play HD; imported or modified phones sometimes lack it, so check before buying." },
+        { heading: "Are foldable phones worth buying in Kenya?", body: `A book-style foldable (like the Galaxy Z Fold) opens into a small tablet: great for documents, spreadsheets, multitasking and video. Downsides: high price, a visible crease, heavier weight, and expensive screen repairs. Recent Galaxy Z Folds are rated **IP48** (water resistant, but limited dust protection), so keep them away from sand and grit. Worth it if you'd otherwise carry a phone and a tablet.${folds.length ? `\n\nFoldables in stock:\n\n${list(x, folds, 3)}` : ""}` },
+        { heading: "IP67 vs IP68", body: "The first digit is dust protection (6 = dust-tight); the second is water: **7** means the phone survived immersion to 1 metre for 30 minutes in lab tests; **8** means a deeper or longer test set by the maker (for example 1.5 m or more for 30 minutes; check the spec sheet). Ratings are tested with new phones in fresh water. Seals wear with age, drops and repairs, and most warranties exclude liquid damage. Treat the rating as protection against accidents, not permission to swim with the phone." },
+        { heading: "Phones for people who need durability", body: `Field workers, riders and site staff should look for IP68, toughened glass, a flat screen, a large battery and a case with raised edges; rugged phones (often tested to military-style drop standards) and Samsung's Galaxy XCover line are built for harsh sites. We don't currently stock rugged phones. See also ${L(x, "/phones/business-smartphones-kenya", "phones for field workers")}.` },
+      ],
+      faq: [
+        { question: "What is the difference between AMOLED, OLED and Super AMOLED?", answer: "OLED is the technology, AMOLED the type used in phones, and Super AMOLED Samsung's AMOLED with a built-in touch layer." },
+        { question: "Is a curved smartphone screen better than a flat screen?", answer: "Curved looks sleek but causes accidental touches and costs more to repair; flat is more practical." },
+        { question: "What is Gorilla Glass and does it protect a phone?", answer: "Corning's toughened glass, which makes cracks and scratches less likely, not impossible." },
+        { question: "What is the difference between IP67 and IP68 water resistance?", answer: "IP67 survived 1 m for 30 minutes in tests; IP68 a deeper or longer test set by the maker. Neither is permanent waterproofing." },
+        { question: "Are foldable smartphones worth buying in Kenya?", answer: "Yes if you'd use the tablet-size screen for work or video; they're costly to buy and repair and need care with dust." },
+        { question: "Does screen resolution affect smartphone battery life?", answer: "A little; brightness, refresh rate and screen-on time matter more." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "phone-security",
+  money: ["/phones/smartphone-price-kenya", "Phones with long security updates, live prices"],
+  path: "/phones/phone-security-and-stolen-phone-kenya",
+  kw: "what to do if your phone is stolen in Kenya",
+  secondary: ["fingerprint vs face unlock", "is face unlock secure android", "remotely lock stolen android", "find hub google", "track lost iphone", "protect mpesa on phone", "identify malicious apps", "phone security for business", "erase phone before selling", "can data be recovered after factory reset"],
+  h1: "Phone security in Kenya: stolen phones, remote lock and erase, M-Pesa protection, biometrics and safe resets",
+  title: "Phone Stolen in Kenya? Lock, Erase and Protect M-Pesa",
+  related: ["/phones/android-vs-iphone-updates-and-data-transfer", "/phones/business-smartphones-kenya", "/phones/used-and-refurbished-phones-kenya"],
+  write(x) {
+    if (!enough(x)) return null;
+    return {
+      intro: "If your phone is stolen in Kenya, act in this order. **First, block your SIM** by calling your network from another phone, so M-Pesa and SMS codes can't be used. **Then lock the phone remotely** with Google Find Hub (Android), Samsung Find or Apple's Find My. **Change your passwords** for email, banking and social media. **Report it to the police** for an OB number. Below are the steps in detail, followed by protecting M-Pesa, spotting malicious apps, fingerprint vs face unlock, and how to erase a phone safely before selling it. No one from a bank, Safaricom or ECB Technologies will ever ask for your PIN or one-time code.",
+      description: "Phone security in Kenya: what to do if your phone is stolen, remote lock and erase (Find Hub, Find My), protecting M-Pesa, malicious apps, biometrics and safe factory resets.",
+      sections: [
+        { heading: "Your phone was stolen: step by step", body: "1. **Block the SIM:** call your network from another phone (Safaricom customer care: 100 from a Safaricom line, or 0722 000 100; Airtel: 100) and ask them to block the line; they can issue a replacement SIM with your ID.\n2. **Lock and locate:** Android at google.com/android/find (Find Hub), Samsung at samsungfind.samsung.com, iPhone at icloud.com/find (or the Find My app on another Apple device). Mark the phone lost and show a contact number on the lock screen.\n3. **Erase** if you won't get it back (after erasing you can no longer locate it).\n4. **Change passwords** for Google/Apple, email, banking and social media, and sign out of other sessions.\n5. **Report to the police** and get an OB number for insurance; ask your network about blocking the phone's IMEI.\n6. Warn contacts about scam messages sent in your name." },
+        { heading: "Remote lock and erase on Android and iPhone", body: "- **Android (Google Find Hub, formerly Find My Device):** works when the phone is signed in to Google with location on; you can ring, lock with a message, or erase. Android also offers **Theft Detection Lock** and **Offline Device Lock** (Settings → Google → All services → Theft protection on supported phones), which lock the screen if the phone is snatched or taken offline.\n- **Samsung Find:** extra options on Galaxy phones, including locating it offline with nearby Galaxy devices.\n- **iPhone (Find My):** turn on Find My iPhone and \"Send Last Location\"; **Stolen Device Protection** (Settings → Face ID & Passcode) requires Face ID for sensitive changes when away from familiar places, so a thief who saw your passcode can't change your Apple Account.\n\nSet these up **now**, before anything happens." },
+        { heading: "Protecting your M-Pesa account", body: "- Never share your **M-Pesa PIN** or any one-time code; Safaricom will never ask for them.\n- Use a strong phone lock (PIN plus fingerprint or face), and lock the M-PESA app with its own PIN or biometrics.\n- Be wary of \"wrong number, please send back\" messages and calls: check your M-Pesa statement, not the SMS.\n- Forward suspicious SMS to **333** (Safaricom's fraud reporting).\n- Only install the official M-PESA and bank apps from Google Play or the App Store.\n- If your phone or SIM is lost, block the line immediately so the SIM can't be used for M-Pesa or bank codes." },
+        { heading: "Spotting malicious apps", body: "Warning signs: an app asks for **Accessibility**, SMS, device-admin or \"display over other apps\" permissions it doesn't need; new apps you didn't install; pop-up ads everywhere; battery or data use spikes; apps installed from links in SMS or WhatsApp (APK files). Use Google Play only, keep **Google Play Protect** on, review permissions in Settings → Security & privacy, and remove anything suspicious. For loan apps, check that the lender is on the Central Bank of Kenya's list of licensed digital credit providers." },
+        { heading: "Fingerprint vs face unlock", body: "Both are secure when the phone treats them as **strong biometrics**. Fingerprint sensors (ultrasonic or optical under the screen, or in the power button) are strong on most phones. Face unlock varies: iPhone **Face ID** uses a 3D depth camera; Google Pixel 8 and newer meet Android's strongest biometric class with the front camera; on many other Android phones, face unlock uses only the camera and is classed as convenience, so it can't approve payments or banking apps and can be fooled more easily. If the phone lets a banking app use face unlock, it's using a strong method. Always set a strong PIN as the backup." },
+        { heading: "Security features for business owners", body: `Look for at least four years of security updates left, a fingerprint or strong face unlock, encryption (standard on modern phones), Samsung Knox or Android Enterprise support, or Apple Business Manager for iPhones, and remote lock/wipe. See ${L(x, "/phones/business-smartphones-kenya", "business smartphones")}.` },
+        { heading: "Erasing your phone before selling it", body: "1. Back up and transfer your data.\n2. Move authenticator apps and WhatsApp to the new phone.\n3. **Remove accounts:** Google account (Settings → Accounts), Samsung account, or sign out of your Apple Account and turn off Find My. Otherwise Factory Reset Protection or Activation Lock blocks the next owner.\n4. Remove the SIM and memory card.\n5. Factory reset: Android Settings → System → Reset options → Erase all data; iPhone Settings → General → Transfer or Reset iPhone → Erase All Content and Settings." },
+        { heading: "Can anyone recover data after a factory reset?", body: "On modern phones (iPhones, and Android phones with encryption, which is standard on Android 10 and later), a factory reset destroys the encryption keys, so the old data becomes unreadable for practical purposes. Very old Android phones without encryption could leave recoverable traces: encrypt them first (if available) and then reset. Data you synced to cloud accounts stays in those accounts until you delete it there." },
+      ],
+      faq: [
+        { question: "What should I do if my smartphone is stolen in Kenya?", answer: "Block the SIM with your network, lock or erase the phone remotely, change your passwords, report to the police for an OB number, and warn contacts." },
+        { question: "How can I remotely lock or erase a stolen Android phone?", answer: "Use Google Find Hub at google.com/android/find (or Samsung Find on Galaxy phones) to lock with a message or erase." },
+        { question: "How do I track a lost iPhone?", answer: "Use icloud.com/find or the Find My app on another Apple device; mark it as lost to lock it." },
+        { question: "How can I protect my M-Pesa account on my smartphone?", answer: "Never share your PIN or codes, lock the phone and the M-PESA app, forward scam SMS to 333 and block your SIM immediately if the phone is lost." },
+        { question: "Is fingerprint unlocking safer than face unlocking?", answer: "Fingerprint is strong on most phones; face unlock is strong on iPhone Face ID and recent Pixels but only convenience-level on many other Android phones." },
+        { question: "Can someone access my information after I factory reset my phone?", answer: "On modern encrypted phones, no in practice: the reset destroys the keys. Remove your accounts first and delete cloud data separately." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "phone-storage",
+  money: ["/phones/smartphone-price-kenya", "Phones by storage size, live prices"],
+  path: "/phones/phone-storage-and-backup-guide",
+  kw: "phone storage full",
+  secondary: ["is 256gb worth it", "internal vs expandable storage", "phones with microsd", "increase phone storage", "storage full after deleting", "transfer photos phone to computer", "back up android google drive", "back up iphone icloud", "transfer android to iphone safely", "recover deleted photos phone"],
+  h1: "Phone storage and backups: how much you need, fixing \"storage full\", microSD, and backing up Android and iPhone",
+  title: "Phone Storage Full? Storage Sizes, microSD and Backups",
+  related: ["/phones/smartphone-specs-explained", "/phones/android-vs-iphone-updates-and-data-transfer", "/phones/phone-security-and-stolen-phone-kenya"],
+  write(x) {
+    if (!enough(x)) return null;
+    const ph = phones(x).filter((r) => (storageOf(r.slug) || 0) >= 512);
+    return {
+      intro: "If your phone says its storage is full even after you've deleted files, the usual causes are files sitting in a \"Recently deleted\" bin, app caches, WhatsApp media and offline downloads. Below: how to fix it, then how much storage to buy (256 GB is worth the extra for most people who keep photos and video), internal vs microSD storage, how to add storage without a new phone, and safe backups to Google Drive, iCloud or a computer. Deleted files aren't always recoverable, so a backup is the only reliable safety net.",
+      description: "Phone storage guide: fixing 'storage full', 128 vs 256 vs 512 GB, microSD vs internal storage, adding storage, backing up Android and iPhone, moving photos and recovering deleted files.",
+      sections: [
+        { heading: "Storage full after deleting files?", body: "1. Empty **Recently deleted**: iPhone Photos → Albums → Recently Deleted (kept 30 days); Google Photos → Library → Bin; Samsung Gallery → Recycle bin; Files app bin.\n2. Clear **WhatsApp media**: WhatsApp → Settings → Storage and data → Manage storage (large files and forwarded media).\n3. Clear app **caches** (Android: Settings → Apps → app → Storage → Clear cache) and offline downloads (Netflix, Spotify, YouTube).\n4. iPhone: Settings → General → iPhone Storage → **Offload unused apps**.\n5. Restart the phone so the storage figure refreshes. \"System\" storage shrinks after updates finish." },
+        { heading: "How much storage? Is 256 GB worth it?", body: x.tableMd(["User", "Storage"], [["Calls, WhatsApp, M-Pesa, light social media", "128 GB"], ["Most people (photos, video, many apps)", "256 GB"], ["Business owners keeping documents, catalogues and WhatsApp media", "256 GB"], ["Photographers and content creators (4K video)", "512 GB–1 TB"], ["Heavy gamers", "256–512 GB"]]) + "\n\nIf the phone has no memory-card slot (most flagships), 256 GB is usually worth the extra over 128 GB: you can't add more later." },
+        { heading: "Internal storage vs microSD", body: "Internal storage is faster and holds apps and the system; a **microSD card** adds cheap space for photos, video, music and documents. Many budget and mid-range Android phones (often Galaxy A, Tecno, Infinix and Redmi models) have a card slot; most flagships (Galaxy S, Pixel, iPhone) don't. Check the exact model's spec sheet. Buy a genuine card from a known brand (fake cards report false capacity and lose data)." },
+        { heading: "Adding storage without a new phone", body: "- Move photos and videos to **Google Photos or iCloud**, then free up space on the phone.\n- Use a **microSD card** if the phone has a slot.\n- Use a **USB-C flash drive** (or a Lightning drive for older iPhones) to move files off.\n- Copy files to a computer.\n- Remove apps you don't use and clear WhatsApp media regularly." },
+        { heading: "Moving photos from phone to computer", body: "- **Android to Windows:** connect by USB, choose **File transfer** on the phone, open the phone in File Explorer (DCIM folder); or use Quick Share for Windows, or Google Photos on the web.\n- **iPhone to Windows:** connect by USB, unlock and tap Trust, then use the Windows **Photos** app's Import; or iCloud Photos for Windows.\n- **iPhone to Mac:** AirDrop or the Photos app; **Android to Mac:** Google Photos or a USB-C card reader workflow." },
+        { heading: "Backing up Android and iPhone", body: "- **Android:** Settings → Google → All services → **Backup** (Google One backup): turn it on and tap Back up now; it saves apps, settings, call history, contacts and SMS. Turn on **Google Photos** backup for photos and videos. Free Google accounts include 15 GB shared across Gmail, Drive and Photos.\n- **iPhone:** Settings → your name → iCloud → **iCloud Backup** → Back Up Now (needs Wi-Fi). Free iCloud is 5 GB; most people need an iCloud+ plan or a computer backup (Apple Devices app on Windows, Finder on Mac).\n- **WhatsApp** backs up separately: WhatsApp → Settings → Chats → Chat backup.\n\nCloud backup is a copy off the phone; storage on the phone is not a backup." },
+        { heading: "Safest way to move data between Android and iPhone", body: `Use the official tools during setup: **Move to iOS** (Android to iPhone) or the cable transfer offered when setting up a Samsung or Pixel (iPhone to Android). Keep both phones charged and on Wi-Fi, back up first, and keep the old phone until you've checked everything arrived. Details: ${L(x, "/phones/android-vs-iphone-updates-and-data-transfer", "moving data and WhatsApp")}.` },
+        { heading: "Can deleted photos and files be recovered?", body: "Check the bins first (Google Photos keeps backed-up items for 60 days, items not backed up for 30; iPhone Recently Deleted keeps 30 days), then your cloud backups. Once removed from the bin and not backed up, files on modern encrypted phones are generally not recoverable; be wary of apps or services that promise otherwise. Back up regularly." },
+        ...(ph.length ? [{ heading: "Phones with 512 GB or more in stock", body: list(x, ph, 6) }] : []),
+      ],
+      faq: [
+        { question: "Why does my phone say storage is full when I have deleted files?", answer: "Deleted photos sit in a bin for 30–60 days, and WhatsApp media, caches and downloads take space; empty the bins and restart." },
+        { question: "Is 256GB storage worth paying extra for?", answer: "For most people who keep photos and videos, yes, especially on phones without a memory-card slot." },
+        { question: "Which smartphones support microSD cards?", answer: "Many budget and mid-range Android phones do; most flagships (Galaxy S, Pixel, iPhone) don't. Check the exact model." },
+        { question: "How do I back up my Android phone to Google Drive?", answer: "Settings → Google → All services → Backup → Back up now, and turn on Google Photos backup." },
+        { question: "How do I back up an iPhone to iCloud?", answer: "Settings → your name → iCloud → iCloud Backup → Back Up Now, on Wi-Fi." },
+        { question: "How do I recover deleted photos from my smartphone?", answer: "Check the Recently deleted/Bin folders and your cloud backups; permanently deleted files on modern phones usually can't be recovered." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "phone-accessories",
+  money: ["/category/Mobile-Accessories", "Mobile accessories in stock"],
+  path: "/phones/phone-accessories-and-chargers-guide",
+  kw: "which phone charger should I buy",
+  secondary: ["fast charger compatible with my phone", "original vs third party charger", "best power bank for phone", "wireless earbuds buying guide", "are bluetooth earbuds compatible with all phones", "which phones support wireless charging", "is screen protector necessary", "tempered glass vs hydrogel", "choose a phone case"],
+  h1: "Phone chargers and accessories: fast chargers, power banks, earbuds, wireless charging, screen protectors and cases",
+  title: "Which Phone Charger Should I Buy? Chargers and Accessories",
+  related: ["/phones/phone-battery-and-charging-guide", "/phones/phone-screens-and-durability", "/phones/business-smartphones-kenya"],
+  write(x) {
+    if (!enough(x)) return null;
+    const P = x.P || [];
+    const creator = P.filter((p) => /dji-mobile|dji-mic|lark|insta360|osmo/.test(p.slug)).sort((a, b) => a.price - b.price);
+    const watches = P.filter((p) => /watch|^se3-|series-11|huawei-(gt|fit)/.test(p.slug)).sort((a, b) => a.price - b.price);
+    return {
+      intro: "Buy a charger that matches your phone's charging standard and wattage. For most Android phones and iPhone 15 or later, that's a **USB-C Power Delivery (PD)** charger of 20–45 W from the phone maker or a reputable brand, with a good USB-C cable. Samsung's fastest charging also needs **PPS** support, and brands like OnePlus and Xiaomi only reach their top speeds with their own chargers. Below: charger compatibility, original vs third-party, power banks, wireless earbuds, wireless charging, screen protectors and cases. We list some phone accessories online (gimbals, microphones, smartwatches); chargers, power banks, earbuds and cases aren't listed online at the moment, so ask us on WhatsApp.",
+      description: "Phone accessories guide: choosing a compatible fast charger, original vs third-party, power banks, wireless earbuds, wireless charging, tempered glass vs hydrogel and phone cases.",
+      sections: [
+        { heading: "Which charger works with your phone?", body: x.tableMd(["Phone", "Charging standard for fast charging"], [["iPhone 15 and later (USB-C)", "USB-C PD, 20 W or more"], ["iPhone 14 and earlier (Lightning)", "USB-C PD 20 W with a USB-C-to-Lightning cable"], ["Samsung Galaxy (Super Fast Charging)", "USB-C PD with PPS (25 W or 45 W, depending on model)"], ["Google Pixel", "USB-C PD (with PPS on recent models)"], ["OnePlus, Xiaomi, Oppo, Tecno, Infinix", "Their own fast-charging systems; standard USB-C PD charges at a lower speed"]]) + "\n\nA higher-wattage charger is safe: the phone only draws what it supports. Not every USB-C charger is equal: speed depends on the charger's standards (PD, PPS), its wattage, the cable (e.g. 3 A or 5 A rated) and the phone. The phone's settings or charging screen usually says \"Fast charging\" when it's working." },
+        { heading: "Original or third-party chargers?", body: "Original chargers are guaranteed to support your phone's fastest mode. Reputable third-party chargers (Anker, Belkin, Ugreen, Baseus and others) that state USB-C PD (and PPS for Samsung) work well and are often cheaper. Avoid unbranded and counterfeit chargers: poor insulation and missing protection circuits can overheat, damage the phone or start fires. Signs of a fake: very light weight, misspelt branding, missing certification marks, a price far below normal." },
+        { heading: "Choosing a power bank", body: "- **Capacity:** 10,000 mAh charges most phones about twice (some energy is lost in conversion); 20,000 mAh about four times.\n- **Output:** USB-C PD of 20–45 W for fast charging phones, 65 W+ if you also want to charge a laptop.\n- **Airline rules:** carry power banks in hand luggage; up to 100 Wh (about 27,000 mAh) is generally allowed; check your airline.\n- Buy known brands; a swollen or very hot power bank should be replaced." },
+        { heading: "Wireless earbuds: what to consider, and do they work with every phone?", body: "Bluetooth earbuds work with all smartphones for music and calls. Some features depend on the phone: AirPods' automatic switching and spatial audio work best with Apple devices, Galaxy Buds features need a Samsung phone or app, and high-quality codecs (LDAC, aptX) are Android features (iPhones use AAC). Consider fit and comfort, active noise cancellation (ANC), call microphones, battery life, IP rating for sweat, multipoint (connecting to phone and laptop) and the brand's app." },
+        { heading: "Which phones support wireless charging?", body: "Most flagships do: iPhone 8 and later (MagSafe on iPhone 12 and later), Galaxy S and Z models, Pixel phones (most models), and many OnePlus and Xiaomi flagships. Most budget phones don't. Qi2 and MagSafe chargers align magnetically and charge faster than basic Qi pads. Check the exact model's spec sheet." },
+        { heading: "Screen protectors: needed? Tempered glass or hydrogel?", body: "Modern toughened glass resists scratches and drops better than before, but a protector is cheap insurance against cracks and keeps resale value. **Tempered glass** is harder and absorbs impact, best for flat screens. **Hydrogel** (flexible film) wraps curved edges and self-heals light scratches but offers little impact protection. Choose glass for flat phones, hydrogel or a curved-glass protector for curved screens, and make sure it supports an under-screen fingerprint sensor." },
+        { heading: "Choosing a phone case", body: "Look for raised edges around the screen and cameras, corner protection (air-cushion corners), a grippy material, and the right cut-outs. For wireless charging, the case must be thin enough or MagSafe/Qi2-compatible. Very thick rugged cases protect most but add heat during gaming and charging." },
+        ...(creator.length ? [{ heading: "Phone accessories for creators in stock", body: `${creator.slice(0, 6).map((r) => `- ${x.link(r.short, `${x.SITE}/item/${r.slug}`)}: ${x.ksh(r.price)}`).join("\n")}${watches.length ? `\n\nSmartwatches (check compatibility with your phone):\n\n${watches.slice(0, 4).map((r) => `- ${x.link(r.short, `${x.SITE}/item/${r.slug}`)}: ${x.ksh(r.price)}`).join("\n")}` : ""}` }] : []),
+      ],
+      faq: [
+        { question: "Which phone charger should I buy for my smartphone?", answer: "One that matches your phone's standard: USB-C PD (with PPS for Samsung) of 20–45 W from the maker or a reputable brand, or the maker's own charger for OnePlus and Xiaomi top speeds." },
+        { question: "How do I know whether a fast charger is compatible with my phone?", answer: "Check that it supports your phone's charging standard (PD, PPS or the brand's own) and wattage; the phone shows 'Fast charging' when it works." },
+        { question: "Are original phone chargers better than third-party chargers?", answer: "Originals guarantee top speed; reputable third-party PD chargers are fine. Avoid unbranded or counterfeit chargers." },
+        { question: "Are Bluetooth earbuds compatible with all smartphones?", answer: "Yes for music and calls; some features (auto-switching, codecs, apps) depend on the phone brand." },
+        { question: "Is a screen protector necessary for modern smartphones?", answer: "Not essential but cheap insurance against cracks and scratches." },
+        { question: "What is the difference between tempered glass and hydrogel screen protectors?", answer: "Tempered glass is harder and absorbs impacts; hydrogel is a flexible film that fits curved screens but protects less against drops." },
+      ],
+    };
+  },
+});
+
+PHONE_ARTICLES.push({
+  slug: "phone-problems",
+  money: ["/phones/smartphone-price-kenya", "Replacement phones in stock, live prices"],
+  path: "/phones/phone-problems-and-fixes",
+  kw: "phone restarts randomly",
+  secondary: ["phone not charging", "phone hot while charging", "phone screen flickering", "ghost touch phone", "phone speaker distorted", "phone microphone not working", "phone keeps disconnecting from wifi", "when to replace phone battery", "repair old phone or buy new"],
+  h1: "Common phone problems and fixes: random restarts, charging, heat, flicker, ghost touches, audio and Wi-Fi",
+  title: "Phone Restarts Randomly? Fixes for Common Phone Problems",
+  related: ["/phones/used-and-refurbished-phones-kenya", "/phones/phone-battery-and-charging-guide", "/phones/smartphone-processors-compared"],
+  write(x) {
+    if (!enough(x)) return null;
+    return {
+      intro: "Most phone problems come from software, apps, heat, a worn battery, or a dirty or damaged port. Start with the safe checks below, from simple to more involved. **Back up before trying a factory reset.** Stop and see a professional if the battery is swollen, the phone got wet, or the problem continues after the basic steps. Never open a phone or puncture a battery yourself. ECB Technologies sells phones; we don't currently advertise phone repairs, so use the brand's authorised service centre for repairs.",
+      description: "Fixes for common phone problems: random restarts, not charging, heat while charging, screen flicker, ghost touches, distorted speakers, microphones, Wi-Fi drops and battery replacement.",
+      sections: [
+        { heading: "Phone restarts randomly", body: "**Common causes:** a buggy app or update, overheating, a worn battery that can't supply peak power, full storage, or a hardware fault.\n**Checks:** update the phone and apps; free up storage; note whether restarts happen when hot or at low battery; boot into **Safe mode** (third-party apps disabled) and see if it stops: if so, remove recently installed apps.\n**Next:** check battery health; back up and consider a reset. Frequent restarts with a healthy battery and no apps point to hardware: see a service centre." },
+        { heading: "Phone won't charge", body: "1. Try another cable, charger and wall socket.\n2. Clean the port gently with a wooden or plastic toothpick (phone off) to remove lint.\n3. Check for a moisture warning: let the phone dry fully.\n4. Restart; try charging with the phone off.\n5. If it charges only at an angle or not at all, the port or charging circuit needs a technician." },
+        { heading: "Phone gets hot while charging", body: "Some warmth is normal, especially with fast or wireless charging. Too hot: charging under a pillow, in the sun or a hot car, gaming while charging, a thick case, a damaged or counterfeit charger, or a worn battery. Charge on a hard surface, remove the case, and stop using the phone while it charges. **If the phone is very hot, smells or the battery is swelling, unplug it and stop using it.**" },
+        { heading: "Screen flickering and ghost touches", body: "**Flicker:** turn off adaptive brightness and any power-saving refresh options, update the software, and check whether it happens in Safe mode. Flicker at low brightness can be normal on some OLED screens. Persistent flicker, lines or patches after a drop mean a damaged screen or connector.\n**Ghost touches** (the screen tapping by itself): remove the screen protector and case, clean the screen, use the original charger (poor chargers cause electrical noise), and update. If it continues, the touch layer is likely damaged, often after a drop or a low-quality replacement screen." },
+        { heading: "Distorted speaker or a microphone that doesn't work", body: "**Speaker:** clean the grille gently with a soft dry brush, turn off sound effects and equalisers, test with different apps, and check for moisture. Crackling at all volumes after a drop or water exposure usually means the speaker needs replacing.\n**Microphone:** check app permissions (Settings → Privacy → Microphone), test with the voice recorder and a call, remove the case, clean the small mic holes gently, and disconnect Bluetooth headsets that may be taking over. If no app can record, it's a hardware fault." },
+        { heading: "Phone keeps disconnecting from Wi-Fi", body: "Restart the phone and router; **forget the network** and reconnect; turn off battery-saver options that limit Wi-Fi; turn off \"switch to mobile data\" or \"adaptive Wi-Fi\" if the network is weak; update the phone; and try another network. If only one router causes problems, update its firmware or change its channel. Settings → System → Reset options → **Reset Wi-Fi, mobile & Bluetooth** (Android) or Reset Network Settings (iPhone) clears network settings without erasing your data." },
+        { heading: "When to replace the battery", body: `Replace it when battery health is below about 80%, the phone shuts down at 20–30%, it no longer lasts a day, or it gets unusually hot. **Replace immediately** if the battery is swelling (screen lifting or back bulging). Use an authorised service centre and genuine parts. More: ${L(x, "/phones/phone-battery-and-charging-guide", "battery and charging guide")}.` },
+        { heading: "Repair an old phone or buy a new one?", body: `Repair when the fix (battery, port, screen) costs well under half the price of a comparable replacement and the phone still gets security updates. Replace when the repair approaches half its value, it no longer receives security updates (risky for M-Pesa and banking apps), or several things are failing at once. Get a written quote first. Current phones: ${L(x, "/phones/smartphone-price-kenya", "smartphone prices")}.` },
+      ],
+      faq: [
+        { question: "Why does my smartphone restart randomly?", answer: "Usually a buggy app or update, overheating, a worn battery or full storage; test in Safe mode and check battery health." },
+        { question: "What should I do when my phone refuses to charge?", answer: "Try another cable, charger and socket, clean the port gently, let it dry if wet, and restart; then see a technician." },
+        { question: "What causes ghost touches on smartphone screens?", answer: "Dirty screens or protectors, poor chargers, software bugs or a damaged touch layer, often after a drop or a poor screen replacement." },
+        { question: "Why is my smartphone microphone not working?", answer: "Check app permissions, test the voice recorder, clean the mic holes and disconnect Bluetooth; if nothing records, it's hardware." },
+        { question: "When should I replace my smartphone battery?", answer: "Below about 80% health, shutdowns at 20–30%, or immediately if it swells." },
+        { question: "Is repairing an old smartphone cheaper than buying a new one?", answer: "Often, if the repair costs well under half a replacement and the phone still gets security updates." },
+      ],
+    };
+  },
+});

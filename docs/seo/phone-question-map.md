@@ -1,6 +1,6 @@
-# Mobile phones, first 100 questions: content map
+# Mobile phones, 200 questions: content map
 
-Separate /phones/ section. 15 live pages: 10 consolidated guides and 5 live-stock price pages (smartphones, iPhone, Samsung, Google Pixel, iPad). No budget price pages under KSh 47,500 (no stock), no Tecno/Infinix/Redmi/Oppo pages (not stocked). Updated 29 Nov 2026.
+Separate /phones/ section. 23 live pages after expansion 2.0 (questions 1–100: 15 live pages: 10 consolidated guides and 5 live-stock price pages (smartphones, iPhone, Samsung, Google Pixel, iPad). No budget price pages under KSh 47,500 (no stock), no Tecno/Infinix/Redmi/Oppo pages (not stocked). Updated 29 Nov 2026.
 
 | # | Question | Page | Decision | Notes |
 |---|---|---|---|---|
@@ -104,3 +104,110 @@ Separate /phones/ section. 15 live pages: 10 consolidated guides and 5 live-stoc
 | 98 | Company phones? | `/phones/business-smartphones-kenya` | Consolidated | MDM, Knox, ABM; not claimed as ECB service |
 | 99 | Bulk phones in Kenya? | `/phones/business-smartphones-kenya` | Consolidated + CTA | WhatsApp quote; no invented discounts |
 | 100 | Phone that lasts five years? | `/phones/smartphone-buying-guide-kenya` | Consolidated | Section |
+
+## Questions 101–200 (expansion 2.0)
+
+Eight new consolidated guides; network and business questions expanded on the existing connectivity and business guides (no competing URLs). No Tecno/Infinix/Redmi/Galaxy A pages (not stocked), no gaming-under-20k page (no stock), no separate bulk page (duplicates the business guide).
+
+| # | Question | Page | Decision | Notes |
+|---|---|---|---|---|
+| 101 | Best Galaxy A series? | `/phones/phone-series-explained-kenya` | New consolidated guide |  |
+| 102 | Galaxy S worth extra? | `/phones/phone-series-explained-kenya` | Consolidated |  |
+| 103 | A15 vs A25 vs A35? | `/phones/phone-series-explained-kenya` | Consolidated | 2024 models explained as a generation, not as current stock |
+| 104 | Samsung best battery? | `/phones/phone-series-explained-kenya` | Consolidated |  |
+| 105 | Best Tecno Camon for photos? | `/phones/phone-series-explained-kenya` | Consolidated | Not stocked; informational |
+| 106 | Tecno Spark for everyday use? | `/phones/phone-series-explained-kenya` | Consolidated | Not stocked; informational |
+| 107 | Best-value Infinix Note? | `/phones/phone-series-explained-kenya` | Consolidated | Not stocked; informational |
+| 108 | Infinix Hot vs Note vs Zero? | `/phones/phone-series-explained-kenya` | Consolidated | Not stocked; informational |
+| 109 | Which Redmi Note? | `/phones/phone-series-explained-kenya` | Consolidated | Not stocked; informational |
+| 110 | Pixel 7 in 2026? | `/phones/phone-series-explained-kenya` | Consolidated | Corrected: supported to Oct 2027 (Pixel price page fixed too) |
+| 111 | Best gaming processor? | `/phones/smartphone-processors-compared` | New consolidated guide | No invented benchmarks |
+| 112 | Snapdragon 7 vs 8? | `/phones/smartphone-processors-compared` | Consolidated |  |
+| 113 | Helio G99 good? | `/phones/smartphone-processors-compared` | Consolidated | Exact chip |
+| 114 | Dimensity vs Helio? | `/phones/smartphone-processors-compared` | Consolidated |  |
+| 115 | Compare processors? | `/phones/smartphone-processors-compared` | Consolidated |  |
+| 116 | Clock speed? | `/phones/smartphone-processors-compared` | Consolidated |  |
+| 117 | GPU performance? | `/phones/smartphone-processors-compared` | Consolidated |  |
+| 118 | RAM for heavy multitasking? | `/phones/smartphone-processors-compared` | Consolidated |  |
+| 119 | Virtual RAM? | `/phones/smartphone-processors-compared` | Consolidated | Virtual RAM vs physical |
+| 120 | Slow with enough storage? | `/phones/smartphone-processors-compared` | Consolidated |  |
+| 121 | Best gaming phone in Kenya? | `/phones/gaming-phones-kenya` | New consolidated guide |  |
+| 122 | Gaming phone under KSh 20,000? | `/phones/gaming-phones-kenya` | Consolidated | No stock under 20k: guidance only, no page |
+| 123 | PUBG Mobile phone? | `/phones/gaming-phones-kenya` | Consolidated | No frame-rate promises |
+| 124 | Call of Duty Mobile phone? | `/phones/gaming-phones-kenya` | Consolidated | No frame-rate promises |
+| 125 | RAM for gaming? | `/phones/gaming-phones-kenya` | Consolidated |  |
+| 126 | 120Hz for gaming? | `/phones/gaming-phones-kenya` | Consolidated |  |
+| 127 | 60 vs 90 vs 120Hz? | `/phones/gaming-phones-kenya` | Consolidated |  |
+| 128 | Overheats when gaming? | `/phones/gaming-phones-kenya` | Consolidated |  |
+| 129 | Best cooling? | `/phones/gaming-phones-kenya` | Consolidated | Vapour chambers, gaming phones (not stocked) |
+| 130 | Gaming phone vs flagship? | `/phones/gaming-phones-kenya` | Consolidated |  |
+| 131 | AMOLED vs OLED vs Super AMOLED? | `/phones/phone-screens-and-durability` | New consolidated guide |  |
+| 132 | Curved vs flat? | `/phones/phone-screens-and-durability` | Consolidated |  |
+| 133 | Gorilla Glass? | `/phones/phone-screens-and-durability` | Consolidated | Not unbreakable |
+| 134 | Most durable screens? | `/phones/phone-screens-and-durability` | Consolidated |  |
+| 135 | HD+ vs FHD+ vs QHD+? | `/phones/phone-screens-and-durability` | Consolidated |  |
+| 136 | Resolution and battery? | `/phones/phone-screens-and-durability` | Consolidated |  |
+| 137 | Best display for video? | `/phones/phone-screens-and-durability` | Consolidated |  |
+| 138 | Foldables worth it? | `/phones/phone-screens-and-durability` | Consolidated | Fold 7 in stock; IP48 noted |
+| 139 | IP67 vs IP68? | `/phones/phone-screens-and-durability` | Consolidated | Not permanent |
+| 140 | Durable phones? | `/phones/phone-screens-and-durability` | Consolidated | Rugged phones not stocked |
+| 141 | Fingerprint vs face unlock? | `/phones/phone-security-and-stolen-phone-kenya` | New consolidated guide | Strong vs convenience biometrics |
+| 142 | Android face recognition security? | `/phones/phone-security-and-stolen-phone-kenya` | Consolidated |  |
+| 143 | Phone stolen in Kenya? | `/phones/phone-security-and-stolen-phone-kenya` | Consolidated | SIM block, Find Hub/Find My, OB number |
+| 144 | Remote lock/erase Android? | `/phones/phone-security-and-stolen-phone-kenya` | Consolidated |  |
+| 145 | Track lost iPhone? | `/phones/phone-security-and-stolen-phone-kenya` | Consolidated |  |
+| 146 | Protect M-Pesa? | `/phones/phone-security-and-stolen-phone-kenya` | Consolidated | Never share PIN; 333 |
+| 147 | Malicious apps? | `/phones/phone-security-and-stolen-phone-kenya` | Consolidated | CBK licensed lender list |
+| 148 | Business security features? | `/phones/phone-security-and-stolen-phone-kenya` | Consolidated |  |
+| 149 | Erase before selling? | `/phones/phone-security-and-stolen-phone-kenya` | Consolidated |  |
+| 150 | Data after factory reset? | `/phones/phone-security-and-stolen-phone-kenya` | Consolidated | Encryption-key reset |
+| 151 | Safaricom 5G phones? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion (sections + FAQ) | Device lists per network; no band claims |
+| 152 | Airtel 4G/5G phones? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion (sections + FAQ) |  |
+| 153 | Check Kenyan bands? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion (sections + FAQ) | Variant-level check |
+| 154 | VoLTE? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion (sections + FAQ) |  |
+| 155 | Wi-Fi calling? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion (sections + FAQ) |  |
+| 156 | Losing signal? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion (sections + FAQ) |  |
+| 157 | Imported phone with Kenyan SIM? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion (sections + FAQ) | Locked/variant caveats |
+| 158 | Locked vs unlocked? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion (sections + FAQ) |  |
+| 159 | Check network lock? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion (sections + FAQ) |  |
+| 160 | Two active SIMs? | `/phones/5g-esim-and-phone-connectivity-kenya` | Existing page expansion (sections + FAQ) |  |
+| 161 | Is 256GB worth it? | `/phones/phone-storage-and-backup-guide` | New consolidated guide |  |
+| 162 | Internal vs expandable? | `/phones/phone-storage-and-backup-guide` | Consolidated |  |
+| 163 | microSD support? | `/phones/phone-storage-and-backup-guide` | Consolidated | Model-level check; no per-model claim |
+| 164 | Increase storage? | `/phones/phone-storage-and-backup-guide` | Consolidated |  |
+| 165 | Storage full after deleting? | `/phones/phone-storage-and-backup-guide` | Consolidated |  |
+| 166 | Photos to computer? | `/phones/phone-storage-and-backup-guide` | Consolidated |  |
+| 167 | Android backup to Google? | `/phones/phone-storage-and-backup-guide` | Consolidated |  |
+| 168 | iPhone backup to iCloud? | `/phones/phone-storage-and-backup-guide` | Consolidated |  |
+| 169 | Android–iPhone transfer? | `/phones/phone-storage-and-backup-guide` | Consolidated |  |
+| 170 | Recover deleted files? | `/phones/phone-storage-and-backup-guide` | Consolidated | No recovery promise |
+| 171 | Which charger? | `/phones/phone-accessories-and-chargers-guide` | New consolidated guide | PD/PPS/proprietary table |
+| 172 | Fast charger compatibility? | `/phones/phone-accessories-and-chargers-guide` | Consolidated |  |
+| 173 | Original vs third-party? | `/phones/phone-accessories-and-chargers-guide` | Consolidated |  |
+| 174 | Best power bank? | `/phones/phone-accessories-and-chargers-guide` | Consolidated | 100 Wh airline rule |
+| 175 | Choosing earbuds? | `/phones/phone-accessories-and-chargers-guide` | Consolidated |  |
+| 176 | Earbuds with all phones? | `/phones/phone-accessories-and-chargers-guide` | Consolidated |  |
+| 177 | Wireless charging phones? | `/phones/phone-accessories-and-chargers-guide` | Consolidated | Check exact model |
+| 178 | Screen protector needed? | `/phones/phone-accessories-and-chargers-guide` | Consolidated |  |
+| 179 | Tempered glass vs hydrogel? | `/phones/phone-accessories-and-chargers-guide` | Consolidated |  |
+| 180 | Choosing a case? | `/phones/phone-accessories-and-chargers-guide` | Consolidated |  |
+| 181 | Random restarts? | `/phones/phone-problems-and-fixes` | New consolidated guide | Safe mode; back up before reset |
+| 182 | Won't charge? | `/phones/phone-problems-and-fixes` | Consolidated | No DIY battery work |
+| 183 | Hot while charging? | `/phones/phone-problems-and-fixes` | Consolidated |  |
+| 184 | Screen flicker? | `/phones/phone-problems-and-fixes` | Consolidated |  |
+| 185 | Ghost touches? | `/phones/phone-problems-and-fixes` | Consolidated |  |
+| 186 | Distorted speaker? | `/phones/phone-problems-and-fixes` | Consolidated |  |
+| 187 | Microphone not working? | `/phones/phone-problems-and-fixes` | Consolidated |  |
+| 188 | Wi-Fi disconnects? | `/phones/phone-problems-and-fixes` | Consolidated |  |
+| 189 | Replace battery when? | `/phones/phone-problems-and-fixes` | Consolidated |  |
+| 190 | Repair or buy new? | `/phones/phone-problems-and-fixes` | Consolidated | No repair prices; ECB phone repairs not claimed |
+| 191 | Phones for small business owners? | `/phones/business-smartphones-kenya` | Existing page expansion (sections + FAQ) |  |
+| 192 | WhatsApp Business phone? | `/phones/business-smartphones-kenya` | Existing page expansion (sections + FAQ) |  |
+| 193 | Business email phone? | `/phones/business-smartphones-kenya` | Existing page expansion (sections + FAQ) |  |
+| 194 | Sales rep phones? | `/phones/business-smartphones-kenya` | Existing page expansion (sections + FAQ) |  |
+| 195 | POS and mobile payments? | `/phones/business-smartphones-kenya` | Existing page expansion (sections + FAQ) | Tap-on-phone depends on provider |
+| 196 | Buying phones for staff? | `/phones/business-smartphones-kenya` | Existing page expansion (sections + FAQ) |  |
+| 197 | Mid-range or flagship for staff? | `/phones/business-smartphones-kenya` | Existing page expansion (sections + FAQ) |  |
+| 198 | Managing many phones? | `/phones/business-smartphones-kenya` | Existing page expansion (sections + FAQ) | MDM not claimed as ECB service |
+| 199 | Long-term business specs? | `/phones/business-smartphones-kenya` | Existing page expansion (sections + FAQ) |  |
+| 200 | Genuine phones with business support? | `/phones/business-smartphones-kenya` | Existing page expansion (sections + FAQ) | WhatsApp quotes; no invented discounts; bulk page not built (would duplicate) |

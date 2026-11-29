@@ -1287,3 +1287,15 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
 - Verified: 15 URLs 200, self-canonical, index, one H1, structured data,
   15 in sitemap, no horizontal scroll at 390 px, internal links 200.
 - docs/seo/phone-question-map.md (100 questions).
+
+## 2026-11-29: mobile phone expansion 2.0 (questions 101–200)
+- Worker v117: eight new guides in phone-articles.js: phone-series-explained-kenya,
+  smartphone-processors-compared, gaming-phones-kenya, phone-screens-and-durability,
+  phone-security-and-stolen-phone-kenya, phone-storage-and-backup-guide,
+  phone-accessories-and-chargers-guide, phone-problems-and-fixes.
+- additions.json: network compatibility (VoLTE, Wi-Fi calling, locked phones,
+  bands, dual SIM) on the connectivity guide; WhatsApp Business, sales reps,
+  POS, mid-range vs flagship, MDM, long-term specs on the business guide.
+- Correction: Pixel 7 series supported to October 2027 (Pixel price page).
+- Sitemap cache v=24: 23 /phones/ URLs. Verified 200, canonical, index, one H1,
+  Article/FAQPage/Breadcrumb.
