@@ -1252,3 +1252,7 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
   the server. Test: paystack-submit → 302 to checkout.paystack.com (key, KES
   amount accepted). Two unpaid test orders (Test Buyer, test.buyer@example.com)
   left as Pending. Next: Paystack "Checkout: Showed" in admin, one real payment.
+- 29 Nov: Paystack on at checkout and confirmed by a real payment. Worker v112:
+  payment wording updated (M-Pesa or card through Paystack at checkout, or cash
+  on delivery) in the buy-safely FAQ, guide "Buying in Nairobi" sections,
+  llms/markdown "How to buy", and schema paymentAccepted (+ Cash).

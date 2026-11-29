@@ -71,7 +71,7 @@ const STORE = {
   email: "ecbtechnologies001@gmail.com",
   priceRange: "KSh",
   currenciesAccepted: "KES",
-  paymentAccepted: "M-Pesa, Credit Card, Debit Card",
+  paymentAccepted: "M-Pesa, Credit Card, Debit Card, Cash",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue",

@@ -215,7 +215,7 @@ function renderProduct(html, seo) {
   if (specs.length) lines.push("## Specifications", "", "| Spec | Value |", "| --- | --- |", ...specs.map(([k, v]) => `| ${k.replace(/\|/g, "\\|")} | ${v.replace(/\|/g, "\\|")} |`));
   else if (rest.trim()) lines.push("## Description", "", htmlToMd(rest));
   if (p.image) lines.push("", "## Photo", "", `![${esc(p.name)}](${p.image})`);
-  lines.push("", "## How to buy", "", "- Order online on the product page, or on WhatsApp: +254717040531", "- Pay by M-Pesa or card", "- Free pickup in Nairobi CBD, rider delivery in Nairobi, courier to all 47 counties");
+  lines.push("", "## How to buy", "", "- Order online on the product page, or on WhatsApp: +254717040531", "- Pay online at checkout by M-Pesa or card (Paystack), or cash on delivery", "- Free pickup in Nairobi CBD, rider delivery in Nairobi, courier to all 47 counties");
   return {
     title: p.name || seo.title,
     summary: seo.description || `${p.name} at ECB Technologies, Nairobi CBD.`,

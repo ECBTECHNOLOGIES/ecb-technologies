@@ -902,7 +902,7 @@ function writePage(p, all, ctxAll) {
       const f = SERIES_FACTS[seriesKey];
       sections.push({ heading: `About the ${f.name} line`, body: `${f.about} ${f.timeline.map(([y, t]) => `${y}: ${t}`).join("; ")}. See all ${link(`${f.name} laptops in Kenya`, `${SITE}/series/${seriesKey}-kenya`)}.` });
     }
-    sections.push({ heading: "Buying in Nairobi", body: `See it at the shop (Techmart Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD; Monday to Saturday, 9am to 7pm) or order online with delivery across Kenya. Ask on WhatsApp (${PHONE}) about stock, photos or warranty for a configuration.` });
+    sections.push({ heading: "Buying in Nairobi", body: `See it at the shop (Techmart Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD; Monday to Saturday, 9am to 7pm) or order online with delivery across Kenya, paying by M-Pesa or card at checkout. Ask on WhatsApp (${PHONE}) about stock, photos or warranty for a configuration.` });
     const has16 = rows.filter((r) => r.sp.ram >= 16);
     faq.push(
       { question: `How much is the ${p.name} in Kenya?`, answer: `At ECB Technologies the ${p.name} costs ${ksh(st.from)} to ${ksh(st.max)} depending on configuration (${rows.length} in stock, ${asOf}).` },
@@ -944,7 +944,7 @@ function writePage(p, all, ctxAll) {
     sections.push({ heading: "What the listings tell you", body: facts.map((f) => `- ${f}`).join("\n") });
     sections.push({
       heading: "Buying in Nairobi",
-      body: `Visit the shop at Techmart Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD (Monday to Saturday, 9am to 7pm) to see a model before you pay, or order online. Riders deliver within Nairobi and couriers deliver to all 47 counties; pickup at the shop is free. More about ${link("the shop in Nairobi CBD", `${SITE}/laptop-shop-nairobi`)} and ${link("delivery across Kenya", `${SITE}/delivery`)}.`,
+      body: `Visit the shop at Techmart Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD (Monday to Saturday, 9am to 7pm) to see a model before you pay, or order online and pay by M-Pesa or card at checkout. Riders deliver within Nairobi and couriers deliver to all 47 counties; pickup at the shop is free. More about ${link("the shop in Nairobi CBD", `${SITE}/laptop-shop-nairobi`)} and ${link("delivery across Kenya", `${SITE}/delivery`)}.`,
     });
     faq.push(
       { question: `What is the cheapest ${p.label} at ECB Technologies?`, answer: `The ${cheapest.short} at ${ksh(cheapest.price)} (${asOf}).` },
