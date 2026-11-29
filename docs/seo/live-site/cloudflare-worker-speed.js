@@ -77,7 +77,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "110";
+const VERSION = "111";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -158,20 +158,40 @@ const IMAGE_RULES = [
 export default {
   async fetch(request, env, ctx) {
     const res = await handle(request, env, ctx);
-    return res.status >= 500 ? await scrubError(res) : res;
+    return res.status >= 500 ? await scrubError(res, request, env) : res;
   },
 };
 
 // The shop runs with Laravel's debug mode on, so any server error returns a
 // full stack trace (file paths, code, sometimes settings). Until APP_DEBUG is
 // set to false in the server's .env, replace those bodies with a plain error.
-async function scrubError(res) {
+async function scrubError(res, request, env) {
   const type = res.headers.get("Content-Type") || "";
   if (!/json|html|text/.test(type)) return res;
   const body = await res.text();
   if (!/"exception"|"trace"|Whoops|Illuminate\\|vendor\/laravel|Symfony\\|ignition/i.test(body)) {
     return new Response(body, res);
   }
+  // Keep the cause (message, file, line; never the trace) for an hour in KV
+  // "last-error", readable only with the Cloudflare token, so a broken page
+  // can be diagnosed without showing customers the debug page.
+  try {
+    if (env && env.PAGES) {
+      const pick = (re) => (body.match(re) || [])[1] || "";
+      const note = {
+        at: new Date().toISOString(),
+        method: request.method,
+        path: new URL(request.url).pathname,
+        status: res.status,
+        title: pick(/<title>([^<]{0,300})/i).trim(),
+        message: pick(/"message"\s*:\s*"((?:[^"\\]|\\.){0,600})"/),
+        exception: pick(/"exception(?:_class)?"\s*:\s*"([^"]{0,200})"/),
+        file: pick(/"file"\s*:\s*"([^"]{0,300})"/),
+        line: pick(/"line(?:_number)?"\s*:\s*(\d+)/),
+      };
+      await env.PAGES.put("last-error", JSON.stringify(note), { expirationTtl: 3600 });
+    }
+  } catch {}
   const headers = new Headers({ "Cache-Control": "no-store", "X-Robots-Tag": "noindex" });
   if (/json/.test(type)) {
     headers.set("Content-Type", "application/json");

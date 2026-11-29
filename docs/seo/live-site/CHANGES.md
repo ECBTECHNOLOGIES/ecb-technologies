@@ -1229,3 +1229,20 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
 - gsc-opportunities.mjs list 5: queries grouped by intent (impressions,
   clicks, position, top query).
 - docs/seo/gsc-regex.md: copy-paste filters and useful combinations.
+
+## 2026-11-29: Paystack checkout (blocked by a server code bug)
+- Admin: Paystack already configured (live secret key, KES). Turned it on for
+  checkout; the worker puts it first and preselects it at /checkout/step3.
+- Test order (stopped before payment): "Place Order" → POST
+  /checkout/payment/paystack-submit → HTTP 500,
+  `BadMethodCallException: PaystackController::mergeCheckoutInput does not
+  exist` (app/Http/Controllers/Payment/Checkout/PaystackController.php calls a
+  helper missing from the server's code, likely lost in the hosting rollback).
+  Paystack is never reached.
+- Turned Paystack back off at checkout so customers don't hit the error; cash
+  on delivery works as before. Turn it back on (Payment Gateways → Paystack →
+  Checkout: Showed) once the PHP is fixed.
+- Worker v111: on any 5xx debug page, the cause (message, exception, file,
+  line; no trace) is saved for an hour to KV key `last-error` for diagnosis.
+- scripts/live-site/deploy-worker.mjs: worker upload script (keeps bindings
+  and secrets), replacing the lost /tmp/up-final.sh.
