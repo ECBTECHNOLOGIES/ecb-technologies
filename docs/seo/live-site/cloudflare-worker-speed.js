@@ -43,7 +43,7 @@
 
 import { USED_FOR, USED_CSS } from "./used-css.js";
 import { BUNDLE_HASH, BUNDLE_CSS, THEME_VERSION } from "./bundle-css.js";
-import { REDIRECTS, CATEGORIES, CATEGORY_OF } from "./catalog-map.js";
+import { REDIRECTS, CATEGORIES, CATEGORY_OF, slugBase } from "./catalog-map.js";
 import { DUPE_REDIRECTS } from "./dupes.js";
 import { SKIN_CSS, SKIN_FONTS } from "./skin.js";
 import {
@@ -77,7 +77,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "121";
+const VERSION = "122";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -1145,7 +1145,11 @@ export function liveSlugFor(slug) {
       queue.push(n);
     }
   }
-  return null;
+  // Renamed in the admin (same name part, new code at the end): redirect when
+  // exactly one live product shares the name part.
+  const base = slugBase(slug);
+  const same = [...LIVE].filter((s) => slugBase(s) === base);
+  return same.length === 1 ? same[0] : null;
 }
 
 // ---------- legacy addresses (the site was WordPress/WooCommerce before) ----------

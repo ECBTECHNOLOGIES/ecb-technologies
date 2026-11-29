@@ -341,7 +341,7 @@ function candidates() {
   c.push({ kind: "local", playbook: "Locations", type: "informational", slug: "laptop-shop-nairobi", path: "/laptop-shop-nairobi",
     kw: "laptop shop in Nairobi", h1: "Laptop and phone shop in Nairobi CBD", title: () => "Laptop Shop in Nairobi CBD | ECB Technologies, Moi Avenue" });
   // Phones and tablets by brand (whole catalogue, not just laptops).
-  const TABLET = /ipad|tab-|tablet|kindle|fire-hd|surface|idea-tab/;
+  const TABLET = /ipad|tab-|tablet|kindle|fire-hd|surface|idea-tab|omen|victus|laptop|gaming-ultra/;
   for (const [slug, label, re, kw, extra, brand] of [
     ["smartphone-price", "Smartphone", /./, "smartphone prices in Kenya", "smartphones", "all"],
     ["iphone-price", "iPhone", /iphone/, "iPhone price in Kenya", "iPhones", "apple"],
