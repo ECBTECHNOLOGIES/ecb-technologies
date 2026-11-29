@@ -1384,3 +1384,14 @@ Brand queries 632 clicks; non-brand laptop price queries CTR 0.2–0.9%.
 - Old category URLs (/products?category=N) still go to /category: the export
   doesn't say which category each number was.
 Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
+
+## 2026-11-29: mobile speed (PageSpeed mobile 62, LCP 8.2 s lab / 4.8 s field)
+- Cause: the theme's ecb-theme.css version changed (v=1794834542), so the Worker
+  correctly stopped using its CSS bundle built for the old version, and every
+  page loaded 13 render-blocking stylesheets again. Rebuilt bundle-css.js
+  (build-css.py) and used-css.js (critical CSS per page type) for the current
+  theme. Re-run both whenever the theme CSS changes.
+- Hero slider: the 5 s autoplay made slide 2 the LCP element at ~6.5 s on
+  phones. The Worker holds the rotation until the first scroll/tap/key.
+- Throttled phone test (Moto G4, slow 4G, 4x CPU): FCP 3.1 s -> 1.3–1.7 s,
+  LCP ~9 s -> 2.0–2.2 s, no render-blocking stylesheets.

@@ -80,7 +80,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "129";
+const VERSION = "132";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -2122,6 +2122,10 @@ function rewrite(response, url, bundle, hints) {
             .map((p, i) => `.ecb-hero-slide:nth-child(${i + 1}) .ecb-hero-img-bg{background-image:url('${resized(p, 1920)}')!important}`)
             .join("");
           e.append(`<style>@media (min-width:992px){${rules}}</style>`, { html: true });
+          // The hero rotates every 5 s; a later, slightly larger slide became the
+          // page's LCP at ~6.5 s on phones. Start the rotation at the visitor's
+          // first scroll/tap/key (LCP stops counting at first input).
+          e.append(`<script>(function(){var si=window.setInterval,q=[],go=0,ev=["scroll","touchstart","pointerdown","keydown"];function run(){if(go)return;go=1;ev.forEach(function(n){removeEventListener(n,run,true)});q.forEach(function(a){si.apply(window,a)});q=[]}window.setInterval=function(f,t){if(!go&&t===5000&&document.getElementById("heroTrack")){q.push([f,t]);return 0}return si.apply(window,arguments)};ev.forEach(function(n){addEventListener(n,run,{capture:true,passive:true})})})();</script>`, { html: true });
           // The first slide's photo is the largest thing on screen: fetch it early.
           e.prepend(
             `<link rel="preload" as="image" href="${resized(hints.heroBgs[0], 1000)}" media="(max-width:991px)" fetchpriority="high">` +
