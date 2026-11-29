@@ -758,10 +758,13 @@ function writePage(p, all, ctxAll) {
   const { year, changedAt } = ctxAll;
   const url = SITE + p.path;
   const asOf = new Date(changedAt).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Africa/Nairobi" });
+  // Phones and laptops are separate sections: related links stay in-section.
+  const isPhone = /^\/phones\//.test(p.path);
+  const same = all.filter((a) => /^\/phones\//.test(a.path) === isPhone);
   const { sib, cross } = p.related
-    ? { sib: all.filter((a) => a.kind === "article" && a !== p).slice(0, 2), cross: p.related.map((path) => all.find((a) => a.path === path)).filter(Boolean) }
-    : relatedOf(p, all);
-  const parent = `${SITE}/category/laptops`;
+    ? { sib: same.filter((a) => a.kind === "article" && a !== p && !p.related.includes(a.path)).slice(0, 2), cross: p.related.map((path) => all.find((a) => a.path === path)).filter(Boolean) }
+    : relatedOf(p, same);
+  const parent = isPhone ? `${SITE}/category/smartphones` : `${SITE}/category/laptops`;
   const sections = [];
   const faq = [];
   let intro;
@@ -1187,16 +1190,23 @@ function writePage(p, all, ctxAll) {
   }
   // Links.
   const guideLinks = [...sib, ...cross].map((a) => ({ url: SITE + a.path, title: a.h1 }));
-  const extra = [
-    { url: parent, title: "Laptops in Kenya: all prices" },
-    { url: `${SITE}/guides`, title: "All laptop guides" },
-    { url: `${SITE}/categories`, title: "All product categories" },
-    { url: `${SITE}/research/laptop-prices-kenya`, title: "Laptop prices in Kenya" },
-  ];
-  if (/student|budget|under/i.test(p.kw) || (p.budget && p.budget <= 50000)) extra.push({ url: `${SITE}/student-laptops-kenya`, title: "Best laptops for students" });
-  if (/HP|Dell|Lenovo|ThinkPad|EliteBook|Latitude/.test(p.kw)) extra.push({ url: `${SITE}/hp-vs-dell-vs-lenovo-laptops-kenya`, title: "HP vs Dell vs Lenovo" });
+  const extra = isPhone
+    ? [
+        { url: parent, title: "Phones and tablets: all prices" },
+        ...(p.path !== "/phones/smartphone-price-kenya" ? [{ url: `${SITE}/phones/smartphone-price-kenya`, title: "Smartphone prices in Kenya" }] : []),
+        { url: `${SITE}/guides`, title: "All guides" },
+        { url: `${SITE}/categories`, title: "All product categories" },
+      ]
+    : [
+        { url: parent, title: "Laptops in Kenya: all prices" },
+        { url: `${SITE}/guides`, title: "All laptop guides" },
+        { url: `${SITE}/categories`, title: "All product categories" },
+        { url: `${SITE}/research/laptop-prices-kenya`, title: "Laptop prices in Kenya" },
+      ];
+  if (!isPhone && (/student|budget|under/i.test(p.kw) || (p.budget && p.budget <= 50000))) extra.push({ url: `${SITE}/student-laptops-kenya`, title: "Best laptops for students" });
+  if (!isPhone && /HP|Dell|Lenovo|ThinkPad|EliteBook|Latitude/.test(p.kw)) extra.push({ url: `${SITE}/hp-vs-dell-vs-lenovo-laptops-kenya`, title: "HP vs Dell vs Lenovo" });
   sections.push({ heading: "Related guides", body: [...guideLinks, ...extra].map((l) => `- ${link(l.title, l.url)}`).join("\n") });
-  const cta = `Ask about any laptop here on WhatsApp (${PHONE}) or visit the shop on Moi Avenue, Nairobi CBD, Monday to Saturday, 9am–7pm. Delivery to all 47 counties, or free pickup at the shop.`;
+  const cta = `Ask about any ${isPhone ? "phone" : "laptop"} here on WhatsApp (${PHONE}) or visit the shop on Moi Avenue, Nairobi CBD, Monday to Saturday, 9am–7pm. Delivery to all 47 counties, or free pickup at the shop.`;
   const internal_links = [...new Set([parent, ...guideLinks.map((l) => l.url), ...extra.map((l) => l.url)])];
   const itemList = {
     "@type": "ItemList", name: title, numberOfItems: schemaItems.length,

@@ -1299,3 +1299,8 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
 - Correction: Pixel 7 series supported to October 2027 (Pixel price page).
 - Sitemap cache v=24: 23 /phones/ URLs. Verified 200, canonical, index, one H1,
   Article/FAQPage/Breadcrumb.
+- Worker v118: related links stay in-section. Phone pages had two arbitrary
+  laptop guides, "Laptops in Kenya: all prices" and "All laptop guides" in
+  their Related list and "Ask about any laptop" in the CTA; now they link to
+  phone guides, /category/smartphones and /phones/smartphone-price-kenya, and
+  the CTA says "phone". Laptop pages no longer pick phone guides as siblings.
