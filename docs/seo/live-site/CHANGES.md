@@ -1493,3 +1493,19 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   with prices as supplied, descriptions, SEO and a labelled illustration
   ("photo coming soon") until real photos are uploaded. Added to
   catalog-map.js as phones. Product list cache v7, worker VERSION 142.
+
+## 2026-11-30: sitemaps and predictive search
+- Sitemap index now lists 9 sitemaps instead of 4: pages, categories, buying
+  guides, learn articles, phone guides, and products split into laptops,
+  phones, accessories and other. Product sitemaps carry image entries (the
+  listing photo). /sitemap-products.xml (all products) still answers for
+  the address already in Search Console. Cache key v=28.
+- Predictive search (`predictive.js`): every search box shows up to 8
+  products (photo, name, price), matching guides and "See all N results"
+  while typing. The browser loads /api/search-index.json once (all
+  products and guides) and matches locally: suggestions in under 0.1 s.
+  Arrow keys + Enter, Esc to close; WhatsApp prompt when nothing matches.
+- Price limits in searches: "laptop under 30k", "hp below 25000",
+  "phone under 100k" (dropdown and results page).
+- Search pages for visitors without a session use the edge page cache.
+- Worker VERSION 145.

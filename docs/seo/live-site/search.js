@@ -50,6 +50,12 @@ const JOIN = [["think pad", "thinkpad"], ["elite book", "elitebook"], ["pro book
 
 export function parseQuery(q) {
   let norm = normalize(q);
+  // "under 30k", "below 30000", "less than ksh 45 000": a price limit.
+  let max = 0;
+  norm = norm.replace(/ (?:under|below|less than|max|upto|up to) (?:ksh |kes )?(\d+)(k| 000)? /, (m, a, k) => {
+    max = Number(a) * (k || Number(a) < 1000 ? 1000 : 1);
+    return " ";
+  });
   for (const [a, b] of JOIN) norm = norm.replace(` ${a} `, ` ${b} `);
   const words = norm.trim().split(" ").filter(Boolean);
   let category = null;
@@ -59,7 +65,7 @@ export function parseQuery(q) {
     if (STOP.has(w) || w.length > 40) continue;
     terms.push(w);
   }
-  return { category, terms: terms.slice(0, 8) };
+  return { category, terms: terms.slice(0, 8), max };
 }
 
 function categoryOf(slug) {
@@ -71,13 +77,14 @@ function categoryOf(slug) {
 // whole word: "840" doesn't match "8400"). Best matches first: more words in
 // the visible name, then the query as one phrase, then the shop's own order.
 export function searchProducts(list, q, onlyCategory) {
-  const { category, terms } = parseQuery(q);
+  const { category, terms, max } = parseQuery(q);
   const cat = onlyCategory || category;
-  if (!terms.length && !cat) return [];
+  if (!terms.length && !cat && !max) return [];
   const phrase = normalize(q);
   const out = [];
   list.forEach((p, i) => {
     if (cat && categoryOf(p.slug) !== cat) return;
+    if (max && !(p.price > 0 && p.price <= max)) return;
     const name = normalize(p.name);
     const hay = `${name}${normalize(p.slug.replace(/-[a-z0-9]{9,10}$/, ""))}`;
     let inName = 0;
@@ -97,7 +104,8 @@ export function searchProducts(list, q, onlyCategory) {
     }
     out.push({ p, score: inName * 10 + (phrase.trim() && name.includes(phrase.trim()) ? 5 : 0) - fuzzy * 3, i });
   });
-  out.sort((a, b) => b.score - a.score || a.i - b.i);
+  // With a price limit, the best laptops for the money come first (highest price within budget).
+  out.sort(max ? (a, b) => b.score - a.score || b.p.price - a.p.price : (a, b) => b.score - a.score || a.i - b.i);
   return out.map((x) => x.p);
 }
 

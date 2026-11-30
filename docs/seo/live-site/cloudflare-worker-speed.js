@@ -65,6 +65,7 @@ import { CATEGORY_SEO } from "./keyword-map.js";
 import { specsOf, specLine, shortName, brandsComparison } from "./pseo.js";
 import { searchProducts, resultCards, searchInfo, infoBox, pagerHtml, SEARCH_PER_PAGE } from "./search.js";
 import { FAVICONS } from "./favicons.js";
+import { searchIndex, PREDICTIVE_JS, PREDICTIVE_CSS } from "./predictive.js";
 import { groupOf as guideGroupOf, modelKey as pModelKey, modelName as pModelName, SERIES_FACTS as P_SERIES } from "./pseo.js";
 import { brandOf as rBrandOf } from "./research.js";
 import { buildPages, publicJson, pageHtml as guideHtml, pageMarkdown as guideMarkdown, hubHtml as guidesHubHtml, hubMarkdown as guidesHubMarkdown, PSEO_CSS, GUIDE_PATH } from "./pseo.js";
@@ -85,7 +86,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "142";
+const VERSION = "145";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -258,6 +259,23 @@ function favicon(path) {
   const bin = Uint8Array.from(atob(f[1]), (c) => c.charCodeAt(0));
   return new Response(bin, { headers: { "Content-Type": f[0], "Cache-Control": "public, max-age=604800", "X-Robots-Tag": "noindex" } });
 }
+// Predictive search index (see predictive.js), rebuilt at most every 5
+// minutes per isolate from the cached product list and live guide titles.
+let SEARCH_INDEX = { at: 0, body: null };
+async function searchIndexResponse(request, ctx) {
+  if (!SEARCH_INDEX.body || Date.now() - SEARCH_INDEX.at > 300000) {
+    const list = await productList(ctx);
+    let guides = [];
+    try {
+      const st = ENV && ENV.PAGES ? await ENV.PAGES.get("guides-state", { type: "json", cacheTtl: 300 }) : null;
+      guides = Object.entries((st && st.titles) || {}).map(([u, title]) => ({ url: u, title }));
+    } catch {}
+    SEARCH_INDEX = { at: Date.now(), body: JSON.stringify(searchIndex(list, guides)) };
+  }
+  return new Response(request.method === "HEAD" ? null : SEARCH_INDEX.body, { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=600, stale-while-revalidate=3600", "X-Robots-Tag": "noindex" } });
+}
+const PREDICTIVE_TAG = `<style>${PREDICTIVE_CSS}</style><script>${PREDICTIVE_JS}</script>`;
+
 // Streaming pages: drop inline scripts that carry the dead UA id.
 function scriptFilter() {
   let buf = "";
@@ -322,6 +340,7 @@ const handler = {
         const body = JSON.stringify({ status: n >= MIN_PRODUCTS_ABSOLUTE ? "ok" : "degraded", products: n, checked: new Date().toISOString() });
         return new Response(request.method === "HEAD" ? null : body, { status: n >= MIN_PRODUCTS_ABSOLUTE ? 200 : 503, headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...corsHeaders() } });
       }
+      if (url.pathname === "/api/search-index.json") return await searchIndexResponse(request, ctx);
       if (url.pathname === "/api/md/_catalog") return await mdCatalog(request, env, ctx);
       if (url.pathname === "/ecb-research-state") return await researchStateResponse(env, ctx);
       if (url.pathname === "/guides/pages.json") return await guidesJson(request, env, ctx);
@@ -381,8 +400,10 @@ const handler = {
       if (request.method === "GET" && SKIP.test(url.pathname)) return privatePage(request, url);
       if (request.method === "HEAD") return agentHeaders(await fetch(request), url);
       if (request.method !== "GET") return fetch(request);
-      // Search results always come live from the shop (never from the page cache).
-      const res = hasSession(request) || url.searchParams.has("search") ? await live(request, ctx) : await cached(request, url, env, ctx);
+      // Logged-in visitors (cart, account) always get the live page; everyone
+      // else, search results included, gets the edge copy (refreshed in the
+      // background when stale), so a repeated search answers instantly.
+      const res = hasSession(request) ? await live(request, ctx) : await cached(request, url, env, ctx);
       return agentHeaders(res, url);
     } catch (error) {
       return fetch(request);
@@ -1161,6 +1182,7 @@ async function privatePage(request, url) {
       .on("body", {
         element(e) {
           e.prepend(NOTICE_HTML, { html: true });
+          e.append(PREDICTIVE_TAG, { html: true });
           if (/^\/checkout(\/|$)/.test(url.pathname)) e.append(`<script>${PAYSTACK_FIRST_JS}</script>`, { html: true });
         },
       })
@@ -2371,6 +2393,7 @@ function rewrite(response, url, bundle, hints) {
       element(e) {
         e.prepend(NOTICE_HTML, { html: true });
         e.append(TOKEN_SCRIPT, { html: true });
+        e.append(PREDICTIVE_TAG, { html: true });
         e.append(waFloat(product, seo.canonical), { html: true });
         if (useSubset) e.append(fullCssLoader(bundle), { html: true });
       },
