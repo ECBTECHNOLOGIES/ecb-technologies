@@ -1444,3 +1444,9 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - VAT notice bar on every page (dismissible, remembered per browser).
 - New terms and conditions at /terms (`terms.js`).
 - Worker VERSION 136.
+
+## 2026-11-30: favicon
+- New favicon from the ECB logo (red "ECB" on white): favicon.ico (16/32/48),
+  32, 192, 512 px PNGs, 180 px apple-touch-icon and /site.webmanifest, all
+  served by the worker (`favicons.js`, sources in `favicon/`). Every page's
+  old icon link is replaced. Worker VERSION 137.

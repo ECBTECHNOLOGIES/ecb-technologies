@@ -64,6 +64,7 @@ STATIC_PAGES["/terms"] = TERMS;
 import { CATEGORY_SEO } from "./keyword-map.js";
 import { specsOf, specLine, shortName, brandsComparison } from "./pseo.js";
 import { searchProducts, resultCards, SEARCH_LIMIT } from "./search.js";
+import { FAVICONS } from "./favicons.js";
 import { groupOf as guideGroupOf, modelKey as pModelKey, modelName as pModelName, SERIES_FACTS as P_SERIES } from "./pseo.js";
 import { brandOf as rBrandOf } from "./research.js";
 import { buildPages, publicJson, pageHtml as guideHtml, pageMarkdown as guideMarkdown, hubHtml as guidesHubHtml, hubMarkdown as guidesHubMarkdown, PSEO_CSS, GUIDE_PATH } from "./pseo.js";
@@ -84,7 +85,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "136";
+const VERSION = "137";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -208,6 +209,24 @@ async function scrubError(res, request, env) {
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Something went wrong | ECB Technologies</title></head><body style="font-family:system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:0 16px;color:#1a2840"><h1 style="font-size:24px">Something went wrong</h1><p>Please try again in a minute, or order on WhatsApp: <a href="https://wa.me/254717040531">0717 040 531</a>.</p><p><a href="${SITE}/">Back to the shop</a></p></body></html>`, { status: res.status, headers });
 }
 
+// Favicon (ECB logo): every size is served by this worker; pages link them.
+const ICON_V = "1";
+const ICON_LINKS = `<link rel="icon" href="/favicon.ico?v=${ICON_V}" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=${ICON_V}"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=${ICON_V}"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=${ICON_V}"><link rel="manifest" href="/site.webmanifest?v=${ICON_V}"><meta name="theme-color" content="#ffffff">`;
+const WEBMANIFEST = JSON.stringify({ name: "ECB Technologies", short_name: "ECB", start_url: "/", display: "browser", background_color: "#ffffff", theme_color: "#ffffff", icons: [{ src: "/favicon-192.png", sizes: "192x192", type: "image/png" }, { src: "/favicon-512.png", sizes: "512x512", type: "image/png" }] });
+function favicon(path) {
+  if (path === "/site.webmanifest") return new Response(WEBMANIFEST, { headers: { "Content-Type": "application/manifest+json", "Cache-Control": "public, max-age=86400" } });
+  const f = FAVICONS[path];
+  if (!f) return null;
+  const bin = Uint8Array.from(atob(f[1]), (c) => c.charCodeAt(0));
+  return new Response(bin, { headers: { "Content-Type": f[0], "Cache-Control": "public, max-age=604800", "X-Robots-Tag": "noindex" } });
+}
+const ICON_SWAP = {
+  element(e) {
+    const rel = (e.getAttribute("rel") || "").toLowerCase();
+    if (/(^|\s)(icon|apple-touch-icon|apple-touch-icon-precomposed|manifest)(\s|$)/.test(rel)) e.remove();
+  },
+};
+
 // Site-wide notice bar (top of every page, dismissible; remembered in the
 // visitor's browser). Change NOTICE_ID when the text changes so it shows again.
 const NOTICE_ID = "vat-1";
@@ -222,6 +241,10 @@ const handler = {
     const url = new URL(request.url);
     SKIN = !!(env && env.SKIN === "1");
     ENV = env || null;
+    if (request.method === "GET" || request.method === "HEAD") {
+      const icon = favicon(url.pathname);
+      if (icon) return icon;
+    }
     if (COD_ROUTE.test(url.pathname)) return new Response(null, { status: 303, headers: { Location: `${SITE}/checkout/step3`, "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } });
     try {
       // ---- AI-readable files (markdown.js) ----
@@ -1063,6 +1086,12 @@ async function privatePage(request, url) {
   const COUNTER_STUB = '<script>if(window.jQuery&&!jQuery.fn.counterUp)jQuery.fn.counterUp=function(){return this};</script>';
   if (/^\/(carts?|checkout)(\/|$)/.test(url.pathname)) {
     return new HTMLRewriter()
+      .on("link[rel]", ICON_SWAP)
+      .on("head", {
+        element(e) {
+          e.append(ICON_LINKS, { html: true });
+        },
+      })
       .on('script[src*="jquery.min.js"]', {
         element(e) {
           e.after(COUNTER_STUB, { html: true });
@@ -2168,9 +2197,10 @@ function rewrite(response, url, bundle, hints) {
         e.replace(main + `<link rel="stylesheet" href="${GOOGLE_FONTS}">`, { html: true });
       },
     })
+    .on("link[rel]", ICON_SWAP)
     .on("head", {
       element(e) {
-        e.append(`<style>${RESERVE_CSS}${INTRO_CSS}${SEO_CSS}</style>`, { html: true });
+        e.append(`<style>${RESERVE_CSS}${INTRO_CSS}${SEO_CSS}</style>${ICON_LINKS}`, { html: true });
         if (hints.banner && !SKIN) {
           const pri = hints.mainImg ? "auto" : "high";
           e.prepend(
