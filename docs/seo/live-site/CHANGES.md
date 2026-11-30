@@ -1474,3 +1474,13 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - Worker VERSION 139.
 - GA4 connected: G-XPGD5PEKXM (stream 5228086065), in KV `site-config` and
   as the code default. Worker VERSION 141.
+
+## 2026-11-30: Kenya-only traffic
+- Cloudflare WAF custom rule (zone ecbtechkenya.com, rule 438795b2…): block
+  when the visitor's country is not KE, except verified bots
+  (`cf.client.bot`: Googlebot, Bingbot, Applebot, link-preview crawlers and
+  other Cloudflare-verified bots), the Paystack return/notify pages,
+  /robots.txt, /favicon.ico, /ads.txt, and requests with the private
+  `x-ecb-ops` header (token kept outside the repo, for audits and scripts).
+- Audit scripts run from outside Kenya need that header now.
+- To undo: Cloudflare → Security → WAF → Custom rules → disable the rule.
