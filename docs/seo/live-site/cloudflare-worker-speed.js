@@ -81,7 +81,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "134";
+const VERSION = "135";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -1534,6 +1534,18 @@ async function similarProducts(url) {
 // "Compare before you buy": links each laptop product page to the money
 // pages that help decide on it (model prices, alternatives, series, brand,
 // budget, explainer). Only guide pages that are live are linked.
+// Live guide URLs without building the guides: a product page must not pay
+// for buildPages (~200 ms CPU) on a fresh isolate, which hit Cloudflare's CPU
+// limit (error 1102). Uses this isolate's memo when present, else the list
+// guides() saves to KV for the sitemap.
+async function liveGuideUrls() {
+  if (guidesMemo) return new Set(guidesMemo.built.pages.map((d) => d.url));
+  try {
+    const st = ENV && ENV.PAGES ? await ENV.PAGES.get("guides-state", { type: "json", cacheTtl: 300 }) : null;
+    return new Set((st && st.urls) || []);
+  } catch { return new Set(); }
+}
+
 async function decisionLinks(url) {
   const slug = (url.pathname.match(/^\/item\/([^/]+)/) || [])[1];
   if (!slug) return null;
@@ -1543,8 +1555,7 @@ async function decisionLinks(url) {
   if (cat === undefined || (CATEGORIES[cat][0] !== "laptops" && !gamingLaptop) || /all-in-one|desktop/.test(slug)) return null;
   const list = await productList(NOOP_CTX);
   const self = list.find((p) => p.slug === slug);
-  const built = await guides(ENV, NOOP_CTX);
-  const live = new Set(built.pages.map((d) => d.url));
+  const live = await liveGuideUrls();
   const out = [];
   const add = (path, text) => {
     if (live.has(SITE + path) && !out.some((o) => o.path === path)) out.push({ path, text });

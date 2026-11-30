@@ -1422,3 +1422,9 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - Gaps left on purpose: laptops under 10k–25k and phones under 10k–30k
   (stock can't fill a 10-item list), Samsung A-series (not stocked).
 - Worker VERSION 134.
+
+## 2026-11-30: product pages hit Cloudflare error 1102
+- Product pages ran the full guide build (~200 ms CPU) on every fresh worker
+  instance just to know which guide links are live, which can exceed the
+  Worker CPU limit. They now read the saved list of live guide URLs (KV
+  `guides-state`, or the instance's memo). Worker VERSION 135.
