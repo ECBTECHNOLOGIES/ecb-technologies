@@ -17,6 +17,8 @@
 //   ecbtechkenya.com/robots.txt, www.ecbtechkenya.com/robots.txt,
 //   ecbtechkenya.com/assets/images/brands/*, www.ecbtechkenya.com/assets/images/brands/*
 
+import { CATEGORY_OF, CATEGORIES } from "./catalog-map.js";
+
 const CACHE_SECONDS = 6 * 60 * 60;
 // Every URL in the sitemap uses the canonical host (the bare domain redirects
 // to www), whichever host the sitemap is requested on.
@@ -47,7 +49,7 @@ export default {
 
 async function cached(request, ctx, build) {
   const cache = caches.default;
-  const key = new Request(`${request.url}?v=27`, { method: "GET" });
+  const key = new Request(`${request.url}?v=28`, { method: "GET" });
   const hit = await cache.match(key);
   if (hit) return hit;
   const response = await build();
@@ -98,6 +100,13 @@ async function collect(env) {
   for (const m of all.matchAll(/href="https?:\/\/(?:www\.)?ecbtechkenya\.com\/item\/([A-Za-z0-9-]+)"/g)) {
     if (!["compare", "show"].includes(m[1]) && !SKIP_ITEMS.has(m[1]) && !dupes[m[1]]) products.add(`/item/${m[1]}`);
   }
+  // Product photo (the listing thumbnail) for the image entries.
+  const images = {};
+  for (const card of all.split('<div class="ecb-fp-card"').slice(1)) {
+    const a = card.match(/href="https?:\/\/(?:www\.)?ecbtechkenya\.com\/item\/([A-Za-z0-9-]+)"/);
+    const img = card.match(/data-o="(https:\/\/www\.ecbtechkenya\.com\/assets\/images\/[^"]+)"/) || card.match(/<img[^>]*\ssrc="(https:\/\/www\.ecbtechkenya\.com\/assets\/images\/[^"]+)"/);
+    if (a && img && !images[a[1]]) images[a[1]] = img[1];
+  }
   if (products.size < 300) throw new Error(`only ${products.size} products found`);
   const categories = new Set();
   const pages = new Set(["/", "/about", "/contact", "/faq", "/delivery", "/hp-vs-dell-vs-lenovo-laptops-kenya", "/categories", "/site-map"]);
@@ -122,18 +131,40 @@ async function collect(env) {
     }
   } catch {}
   for (const g of guides) pages.delete(g);
-  return { pages, categories, guides, products, changedAt };
+  return { pages, categories, guides, products, images, changedAt };
 }
 // Pages that now redirect (keyword map merges): never list them.
 const REDIRECTED = /^\/(laptop-prices-in-kenya|best\/best-laptops-under-40k-kenya|best\/best-laptops-under-100k-kenya|laptops\/apple-laptops-kenya)$/;
 
 // Static pages have no honest change date, so they carry no lastmod; the
 // catalogue-driven sitemaps carry the date the catalogue last changed.
+// Products by section and guides by type, so Search Console reports
+// indexing per sitemap. /sitemap-products.xml (all products) stays for the
+// address already submitted, but the index lists the split ones.
+const catOf = (path) => {
+  const c = CATEGORY_OF[path.slice(6)];
+  return c === undefined || !CATEGORIES[c] ? "" : CATEGORIES[c][0];
+};
+const GROUP = (path) => {
+  const c = catOf(path);
+  if (c === "laptops") return "laptops";
+  if (c === "smartphones") return "phones";
+  if (/Accessories$/i.test(c)) return "accessories";
+  return "other";
+};
+const isLearn = (p) => p.startsWith("/learn/");
+const isPhoneGuide = (p) => p.startsWith("/phones/");
 const SITEMAPS = {
   "/sitemap-pages.xml": { pick: (c) => c.pages, dated: false, priority: (p) => (p === "/" ? "1.0" : "0.5") },
   "/sitemap-categories.xml": { pick: (c) => c.categories, dated: true, priority: () => "0.8" },
-  "/sitemap-guides.xml": { pick: (c) => c.guides, dated: true, priority: () => "0.6" },
-  "/sitemap-products.xml": { pick: (c) => c.products, dated: true, priority: () => "0.7" },
+  "/sitemap-guides.xml": { pick: (c) => [...c.guides].filter((p) => !isLearn(p) && !isPhoneGuide(p)), dated: true, priority: () => "0.6" },
+  "/sitemap-learn.xml": { pick: (c) => [...c.guides].filter(isLearn), dated: true, priority: () => "0.5" },
+  "/sitemap-phone-guides.xml": { pick: (c) => [...c.guides].filter(isPhoneGuide), dated: true, priority: () => "0.6" },
+  "/sitemap-products-laptops.xml": { pick: (c) => [...c.products].filter((p) => GROUP(p) === "laptops"), dated: true, images: true, priority: () => "0.7" },
+  "/sitemap-products-phones.xml": { pick: (c) => [...c.products].filter((p) => GROUP(p) === "phones"), dated: true, images: true, priority: () => "0.7" },
+  "/sitemap-products-accessories.xml": { pick: (c) => [...c.products].filter((p) => GROUP(p) === "accessories"), dated: true, images: true, priority: () => "0.6" },
+  "/sitemap-products-other.xml": { pick: (c) => [...c.products].filter((p) => GROUP(p) === "other"), dated: true, images: true, priority: () => "0.6" },
+  "/sitemap-products.xml": { pick: (c) => c.products, dated: true, images: true, priority: () => "0.7", unlisted: true },
 };
 
 const xml = (body) =>
@@ -154,7 +185,7 @@ async function buildIndex(env) {
       [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-        ...Object.entries(SITEMAPS).map(([path, s]) => `  <sitemap><loc>${SITE}${path}</loc>${s.dated ? lastmod : ""}</sitemap>`),
+        ...Object.entries(SITEMAPS).filter(([, s]) => !s.unlisted && [...s.pick(c)].length).map(([path, s]) => `  <sitemap><loc>${SITE}${path}</loc>${s.dated ? lastmod : ""}</sitemap>`),
         "</sitemapindex>",
         "",
       ].join("\n"),
@@ -172,8 +203,11 @@ async function buildSitemap(path, env) {
     return xml(
       [
         '<?xml version="1.0" encoding="UTF-8"?>',
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-        ...[...s.pick(c)].sort().map((p) => `  <url><loc>${xmlEscape(SITE + p)}</loc>${lastmod}<priority>${s.priority(p)}</priority></url>`),
+        `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${s.images ? ' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"' : ""}>`,
+        ...[...s.pick(c)].sort().map((p) => {
+          const img = s.images && c.images[p.slice(6)] ? `<image:image><image:loc>${xmlEscape(c.images[p.slice(6)])}</image:loc></image:image>` : "";
+          return `  <url><loc>${xmlEscape(SITE + p)}</loc>${lastmod}<priority>${s.priority(p)}</priority>${img}</url>`;
+        }),
         "</urlset>",
         "",
       ].join("\n"),
