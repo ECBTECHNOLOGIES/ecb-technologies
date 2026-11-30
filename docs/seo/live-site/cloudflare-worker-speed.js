@@ -85,7 +85,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "139";
+const VERSION = "141";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -214,6 +214,8 @@ async function scrubError(res, request, env) {
 // passed the same id to the Facebook Pixel: nothing was measured. Both are
 // removed; Google Analytics 4 is added when KV "site-config" holds
 // {"ga4": "G-..."} (and the Pixel when it holds {"fbPixel": "<digits>"}).
+// GA4 web stream "ecbtechkenya.com" (stream 5228086065).
+const GA4_DEFAULT = "G-XPGD5PEKXM";
 let SITE_CFG = { at: 0, v: {} };
 async function loadSiteConfig(env) {
   if (Date.now() - SITE_CFG.at < 300000) return SITE_CFG.v;
@@ -229,7 +231,7 @@ function stripBrokenTracking(html) {
     .replace(/<script>\s*"use strict";\s*!\s*function\s*\(f,\s*b,\s*e[\s\S]*?<\/script>\s*(<noscript>[\s\S]*?<\/noscript>)?/g, (m) => (m.includes(BROKEN_UA) ? "" : m));
 }
 function analyticsTags(url) {
-  const cfg = SITE_CFG.v || {};
+  const cfg = { ga4: GA4_DEFAULT, ...(SITE_CFG.v || {}) };
   const id = /^G-[A-Z0-9]{4,15}$/.test(cfg.ga4 || "") ? cfg.ga4 : null;
   let out = "";
   if (id) {

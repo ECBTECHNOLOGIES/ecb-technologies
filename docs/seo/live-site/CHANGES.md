@@ -1472,3 +1472,5 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   add_to_cart, begin_checkout, add_payment_info, purchase (Paystack return
   page), plus the existing whatsapp_click / call taps.
 - Worker VERSION 139.
+- GA4 connected: G-XPGD5PEKXM (stream 5228086065), in KV `site-config` and
+  as the code default. Worker VERSION 141.
