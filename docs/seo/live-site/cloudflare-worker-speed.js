@@ -85,7 +85,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "138";
+const VERSION = "139";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -209,6 +209,42 @@ async function scrubError(res, request, env) {
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Something went wrong | ECB Technologies</title></head><body style="font-family:system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:0 16px;color:#1a2840"><h1 style="font-size:24px">Something went wrong</h1><p>Please try again in a minute, or order on WhatsApp: <a href="https://wa.me/254717040531">0717 040 531</a>.</p><p><a href="${SITE}/">Back to the shop</a></p></body></html>`, { status: res.status, headers });
 }
 
+// Analytics. The shop's theme printed a Universal Analytics snippet
+// (UA-137437974-1, a service Google shut down) without loading gtag.js, and
+// passed the same id to the Facebook Pixel: nothing was measured. Both are
+// removed; Google Analytics 4 is added when KV "site-config" holds
+// {"ga4": "G-..."} (and the Pixel when it holds {"fbPixel": "<digits>"}).
+let SITE_CFG = { at: 0, v: {} };
+async function loadSiteConfig(env) {
+  if (Date.now() - SITE_CFG.at < 300000) return SITE_CFG.v;
+  let v = {};
+  try { v = (env && env.PAGES && (await env.PAGES.get("site-config", { type: "json", cacheTtl: 300 }))) || {}; } catch {}
+  SITE_CFG = { at: Date.now(), v };
+  return v;
+}
+const BROKEN_UA = "UA-137437974-1";
+function stripBrokenTracking(html) {
+  return html
+    .replace(/<script>\s*"use strict";\s*window\.dataLayer[\s\S]*?<\/script>/g, (m) => (m.includes(BROKEN_UA) ? "" : m))
+    .replace(/<script>\s*"use strict";\s*!\s*function\s*\(f,\s*b,\s*e[\s\S]*?<\/script>\s*(<noscript>[\s\S]*?<\/noscript>)?/g, (m) => (m.includes(BROKEN_UA) ? "" : m));
+}
+function analyticsTags(url) {
+  const cfg = SITE_CFG.v || {};
+  const id = /^G-[A-Z0-9]{4,15}$/.test(cfg.ga4 || "") ? cfg.ga4 : null;
+  let out = "";
+  if (id) {
+    const path = url.pathname;
+    // Shop events: product views, add to cart, checkout steps, paid orders
+    // (Paystack returns to /checkout/payment/return), WhatsApp and call taps.
+    const ev = `(function(){function g(){if(window.gtag)gtag.apply(null,arguments)}var p=${JSON.stringify(path)};if(/^\\/item\\//.test(p)){var n=document.querySelector('h1'),pr=document.querySelector('meta[property="product:price:amount"]');g('event','view_item',{currency:'KES',value:pr?+pr.content:undefined,items:[{item_id:p.slice(6),item_name:n?n.textContent.trim():p}]})}if(/^\\/checkout\\/?$/.test(p))g('event','begin_checkout',{currency:'KES'});if(/^\\/checkout\\/step3/.test(p))g('event','add_payment_info',{currency:'KES',payment_type:'Paystack'});if(/^\\/checkout\\/payment\\/return/.test(p))g('event','purchase',{currency:'KES',transaction_id:'web-'+Date.now()});document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.add_cart_click,[data-href*="/addcart/"]');if(a){var m=(a.getAttribute('data-href')||'').match(/addcart\\/(\\d+)/);g('event','add_to_cart',{currency:'KES',items:[{item_id:m?m[1]:''}]})}},true)})();`;
+    out += `<script async src="https://www.googletagmanager.com/gtag/js?id=${id}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${id}');${ev}</script>`;
+  }
+  if (/^\d{10,20}$/.test(cfg.fbPixel || "")) {
+    out += `<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${cfg.fbPixel}');fbq('track','PageView');</script>`;
+  }
+  return out;
+}
+
 // Favicon (ECB logo): every size is served by this worker; pages link them.
 const ICON_V = "1";
 const ICON_LINKS = `<link rel="icon" href="/favicon.ico?v=${ICON_V}" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=${ICON_V}"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=${ICON_V}"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=${ICON_V}"><link rel="manifest" href="/site.webmanifest?v=${ICON_V}"><meta name="theme-color" content="#ffffff">`;
@@ -219,6 +255,20 @@ function favicon(path) {
   if (!f) return null;
   const bin = Uint8Array.from(atob(f[1]), (c) => c.charCodeAt(0));
   return new Response(bin, { headers: { "Content-Type": f[0], "Cache-Control": "public, max-age=604800", "X-Robots-Tag": "noindex" } });
+}
+// Streaming pages: drop inline scripts that carry the dead UA id.
+function scriptFilter() {
+  let buf = "";
+  return {
+    text(t) {
+      buf += t.text;
+      t.remove();
+      if (t.lastInTextNode) {
+        if (!buf.includes(BROKEN_UA)) t.after(buf, { html: true });
+        buf = "";
+      }
+    },
+  };
 }
 const ICON_SWAP = {
   element(e) {
@@ -244,6 +294,7 @@ const handler = {
     const url = new URL(request.url);
     SKIN = !!(env && env.SKIN === "1");
     ENV = env || null;
+    await loadSiteConfig(env);
     if (request.method === "GET" || request.method === "HEAD") {
       const icon = favicon(url.pathname);
       if (icon) return icon;
@@ -1095,9 +1146,11 @@ async function privatePage(request, url) {
       .on("link[rel]", ICON_SWAP)
       .on("head", {
         element(e) {
-          e.append(ICON_LINKS, { html: true });
+          e.append(ICON_LINKS + analyticsTags(url), { html: true });
         },
       })
+      .on("script:not([src])", scriptFilter())
+      .on("noscript", scriptFilter())
       .on('script[src*="jquery.min.js"]', {
         element(e) {
           e.after(COUNTER_STUB, { html: true });
@@ -1807,6 +1860,7 @@ function fixHtml(html, url) {
   // shared by every store on it): kept for visitors, not indexed, until the
   // owner replaces them with ECB's own.
   if (/^\/(terms|privacy)$/.test(path)) noindex = true;
+  html = stripBrokenTracking(html);
   return { html, title, description, noindex, crumb: crumb ? crumb.replace(/&amp;/g, "&") : "" };
 }
 
@@ -2226,7 +2280,7 @@ function rewrite(response, url, bundle, hints) {
     .on("link[rel]", ICON_SWAP)
     .on("head", {
       element(e) {
-        e.append(`<style>${RESERVE_CSS}${INTRO_CSS}${SEO_CSS}</style>${ICON_LINKS}`, { html: true });
+        e.append(`<style>${RESERVE_CSS}${INTRO_CSS}${SEO_CSS}</style>${ICON_LINKS}${analyticsTags(url)}`, { html: true });
         if (hints.banner && !SKIN) {
           const pri = hints.mainImg ? "auto" : "high";
           e.prepend(

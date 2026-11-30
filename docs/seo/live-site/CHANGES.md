@@ -1462,3 +1462,13 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   closing hides it for the visit only.
 - iPhone 18 product sheet for the admin: docs/geniuscart/iphone-18-products.md.
 - Worker VERSION 138.
+
+## 2026-11-30: analytics
+- The theme's tracking was dead: `gtag('config','UA-137437974-1')` (Universal
+  Analytics, shut down by Google) without gtag.js, and the same UA id passed to
+  the Facebook Pixel. Both snippets are stripped from every page.
+- GA4 is injected from KV `site-config` (`{"ga4":"G-…"}`, optional
+  `"fbPixel"`), no deploy needed to change it. Events: page_view, view_item,
+  add_to_cart, begin_checkout, add_payment_info, purchase (Paystack return
+  page), plus the existing whatsapp_click / call taps.
+- Worker VERSION 139.
