@@ -9,7 +9,7 @@
 
 import { CATEGORY_OF, CATEGORIES } from "./catalog-map.js";
 
-const STOP = new Set(["the", "a", "an", "for", "in", "of", "and", "with", "price", "prices", "kenya", "nairobi", "buy", "cheap", "best", "new", "ksh", "kes", "sale", "shop"]);
+const STOP = new Set(["the", "a", "an", "for", "in", "of", "and", "with", "price", "prices", "kenya", "nairobi", "buy", "cheap", "best", "new", "ksh", "kes", "sale", "shop", "model", "models", "series", "specs", "spec", "review", "reviews", "deal", "deals", "offer", "offers", "original", "genuine", "latest", "available", "stock", "brand"]);
 const CATEGORY_WORDS = {
   laptop: "laptops", laptops: "laptops", notebook: "laptops", notebooks: "laptops",
   phone: "smartphones", phones: "smartphones", smartphone: "smartphones", smartphones: "smartphones", mobile: "smartphones",
@@ -30,8 +30,28 @@ function normalize(s) {
     .trim()} `;
 }
 
+// Edit distance of at most 1 (one letter changed, added or removed).
+function within1(a, b) {
+  if (a === b) return true;
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0, j = 0, edits = 0;
+  while (i < a.length && j < b.length) {
+    if (a[i] === b[j]) { i++; j++; continue; }
+    if (++edits > 1) return false;
+    if (a.length > b.length) i++;
+    else if (b.length > a.length) j++;
+    else { i++; j++; }
+  }
+  return edits + (a.length - i) + (b.length - j) <= 1;
+}
+
+// Words people split or join differently from the listings.
+const JOIN = [["think pad", "thinkpad"], ["elite book", "elitebook"], ["pro book", "probook"], ["z book", "zbook"], ["mac book", "macbook"], ["i phone", "iphone"], ["ipad pro", "ipad pro"], ["play station", "playstation"], ["x 360", "x360"], ["2 in 1", "2in1"]];
+
 export function parseQuery(q) {
-  const words = normalize(q).trim().split(" ").filter(Boolean);
+  let norm = normalize(q);
+  for (const [a, b] of JOIN) norm = norm.replace(` ${a} `, ` ${b} `);
+  const words = norm.trim().split(" ").filter(Boolean);
   let category = null;
   const terms = [];
   for (const w of words) {
@@ -61,13 +81,21 @@ export function searchProducts(list, q, onlyCategory) {
     const name = normalize(p.name);
     const hay = `${name}${normalize(p.slug.replace(/-[a-z0-9]{9,10}$/, ""))}`;
     let inName = 0;
+    let fuzzy = 0;
+    const words = hay.trim().split(" ");
     for (const t of terms) {
       const forms = SAME[t] || [t];
       const hit = (h) => forms.some((f) => h.includes(` ${f} `) || (!/^\d+$/.test(f) && f.length >= 3 && h.includes(` ${f}`)));
-      if (!hit(hay)) return;
-      if (hit(name)) inName++;
+      if (hit(hay)) {
+        if (hit(name)) inName++;
+        continue;
+      }
+      // Typos: one letter wrong, missing or extra in a word of 5+ letters
+      // ("thinkpd", "elitbook", "iphnoe" is too far and stays unmatched).
+      if (t.length >= 5 && !/\d/.test(t) && words.some((w) => Math.abs(w.length - t.length) <= 1 && within1(w, t))) { fuzzy++; continue; }
+      return;
     }
-    out.push({ p, score: inName * 10 + (phrase.trim() && name.includes(phrase.trim()) ? 5 : 0), i });
+    out.push({ p, score: inName * 10 + (phrase.trim() && name.includes(phrase.trim()) ? 5 : 0) - fuzzy * 3, i });
   });
   out.sort((a, b) => b.score - a.score || a.i - b.i);
   return out.map((x) => x.p);
@@ -96,4 +124,47 @@ export function resultCards(items) {
     .join("");
 }
 
-export const SEARCH_LIMIT = 60;
+export const SEARCH_PER_PAGE = 24;
+
+// Guides and help pages whose title holds every word (or that answer the
+// question: delivery, warranty, returns, payment, location).
+const INFO_WORDS = [
+  [/deliver|shipping|courier|rider|county|counties|pickup|pick up/, "/delivery", "Delivery across Kenya"],
+  [/warrant|return|refund|exchange|terms|condition/, "/terms", "Terms and conditions (warranty and returns)"],
+  [/pay|mpesa|m pesa|paystack|card|vat|etims|invoice/, "/faq", "Ordering and payment questions"],
+  [/where|location|address|shop|visit|contact|call|whatsapp|hours|open/, "/contact", "Contact and directions (Moi Avenue, Nairobi CBD)"],
+];
+export function searchInfo(q, guides) {
+  const norm = normalize(q);
+  const { terms } = parseQuery(q);
+  const out = [];
+  for (const [re, path, title] of INFO_WORDS) if (re.test(norm)) out.push({ href: path, title });
+  if (terms.length) {
+    for (const g of guides || []) {
+      const t = normalize(g.title);
+      if (terms.every((w) => t.includes(` ${w} `) || (w.length >= 3 && !/^\d+$/.test(w) && t.includes(` ${w}`)))) out.push({ href: g.url, title: g.title });
+      if (out.length >= 8) break;
+    }
+  }
+  return out.slice(0, 8);
+}
+
+export function infoBox(items, q) {
+  if (!items.length) return "";
+  return `<div class="ecb-search-info" style="grid-column:1/-1;background:#f3f7fd;border:1.5px solid #dbe6f5;border-radius:10px;padding:12px 16px;margin:0 0 16px"><strong style="display:block;margin-bottom:6px;color:#0c1a2e">Guides and information for "${esc(q)}"</strong><ul style="margin:0;padding-left:18px">${items.map((i) => `<li style="margin:2px 0"><a href="${esc(i.href)}" style="color:#1565d8">${esc(i.title)}</a></li>`).join("")}</ul></div>`;
+}
+
+export function pagerHtml(url, page, pages) {
+  if (pages <= 1) return "";
+  const href = (n) => {
+    const u = new URL(url.toString());
+    if (n > 1) u.searchParams.set("page", String(n)); else u.searchParams.delete("page");
+    return esc(u.pathname + u.search);
+  };
+  const a = (n, t, cur) => `<a href="${href(n)}" style="display:inline-block;min-width:38px;padding:8px 10px;margin:3px;border-radius:8px;text-align:center;text-decoration:none;border:1.5px solid ${cur ? "#1565d8" : "#dbe6f5"};background:${cur ? "#1565d8" : "#fff"};color:${cur ? "#fff" : "#0c1a2e"};font-weight:600"${cur ? ' aria-current="page"' : ""}>${t}</a>`;
+  const list = [];
+  if (page > 1) list.push(a(page - 1, "‹"));
+  for (let n = 1; n <= pages; n++) if (n === 1 || n === pages || Math.abs(n - page) <= 2) list.push(a(n, String(n), n === page)); else if (list[list.length - 1] !== "…") list.push("…");
+  if (page < pages) list.push(a(page + 1, "›"));
+  return `<nav aria-label="Search result pages" style="text-align:center;margin:8px 0 28px">${list.join("")}</nav>`;
+}

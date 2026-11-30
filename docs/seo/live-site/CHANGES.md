@@ -1450,3 +1450,15 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   32, 192, 512 px PNGs, 180 px apple-touch-icon and /site.webmanifest, all
   served by the worker (`favicons.js`, sources in `favicon/`). Every page's
   old icon link is replaced. Worker VERSION 137.
+
+## 2026-11-30: search everywhere, announcements
+- Search: all results with paging (24 per page) and sorting, typo tolerance
+  (one letter), split/joined words ("think pad"), "Guides and information"
+  box (guide titles saved in KV `guides-state.titles`, plus delivery,
+  warranty/returns, payment and contact pages), and a WhatsApp prompt when
+  nothing matches. /search/<term>, /products?search= and /shop?q= keep the
+  words. Fixed: a zero-result search cut the page short (v138 only).
+- Announcement bar rotates VAT and the iPhone 18 Pro/Pro Max stock message;
+  closing hides it for the visit only.
+- iPhone 18 product sheet for the admin: docs/geniuscart/iphone-18-products.md.
+- Worker VERSION 138.

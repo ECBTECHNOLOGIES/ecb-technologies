@@ -63,7 +63,7 @@ import { TERMS, TERMS_UPDATED } from "./terms.js";
 STATIC_PAGES["/terms"] = TERMS;
 import { CATEGORY_SEO } from "./keyword-map.js";
 import { specsOf, specLine, shortName, brandsComparison } from "./pseo.js";
-import { searchProducts, resultCards, SEARCH_LIMIT } from "./search.js";
+import { searchProducts, resultCards, searchInfo, infoBox, pagerHtml, SEARCH_PER_PAGE } from "./search.js";
 import { FAVICONS } from "./favicons.js";
 import { groupOf as guideGroupOf, modelKey as pModelKey, modelName as pModelName, SERIES_FACTS as P_SERIES } from "./pseo.js";
 import { brandOf as rBrandOf } from "./research.js";
@@ -85,7 +85,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "137";
+const VERSION = "138";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -227,10 +227,13 @@ const ICON_SWAP = {
   },
 };
 
-// Site-wide notice bar (top of every page, dismissible; remembered in the
-// visitor's browser). Change NOTICE_ID when the text changes so it shows again.
-const NOTICE_ID = "vat-1";
-const NOTICE_HTML = `<div id="ecb-notice" role="note" style="background:#1565d8;color:#fff;font:500 14px/1.45 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;position:relative;z-index:1000"><div style="max-width:1200px;margin:0 auto;padding:10px 48px 10px 16px;display:flex;align-items:center;gap:12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="10"/><line x1="12" y1="11" x2="12" y2="16"/><circle cx="12" cy="7.5" r=".6" fill="currentColor"/></svg><span><strong>VAT:</strong> Prices on the website are VAT exclusive. For an eTIMS invoice we charge 16% VAT on all items.</span><button type="button" aria-label="Close notice" onclick="try{localStorage.setItem('ecb-notice','${NOTICE_ID}')}catch(e){}document.getElementById('ecb-notice').remove()" style="position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:26px;line-height:1;padding:6px 10px;cursor:pointer">&times;</button></div></div><script>try{if(localStorage.getItem('ecb-notice')==='${NOTICE_ID}')document.getElementById('ecb-notice').remove()}catch(e){}</script>`;
+// Announcements: each is shown in turn (6 s each). Closing hides the bar
+// for the rest of the visit only, so announcements are never missed for good.
+const NOTICES = [
+  ["VAT:", "Prices on the website are VAT exclusive. For an eTIMS invoice we charge 16% VAT on all items.", null, null],
+  ["NEW:", "iPhone 18 Pro &amp; Pro Max in stock: physical SIM and eSIM, Burgundy and Blue, from KSh 170,000.", "/category?search=iphone+18", "Shop now"],
+];
+const NOTICE_HTML = `<div id="ecb-notice" role="region" aria-label="Announcements" style="background:#1565d8;color:#fff;font:500 14px/1.45 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;position:relative;z-index:1000"><div style="max-width:1200px;margin:0 auto;padding:10px 48px 10px 16px;display:flex;align-items:center;gap:12px;min-height:42px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="10"/><line x1="12" y1="11" x2="12" y2="16"/><circle cx="12" cy="7.5" r=".6" fill="currentColor"/></svg><div aria-live="polite">${NOTICES.map(([label, text, href, cta], i) => `<span class="ecb-notice-msg"${i ? ' hidden' : ""}><strong>${label}</strong> ${text}${href ? ` <a href="${href}" style="color:#fff;font-weight:700;text-decoration:underline;white-space:nowrap">${cta} &rsaquo;</a>` : ""}</span>`).join("")}</div><button type="button" aria-label="Close announcements" onclick="try{sessionStorage.setItem('ecb-notice','x')}catch(e){}document.getElementById('ecb-notice').remove()" style="position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:26px;line-height:1;padding:6px 10px;cursor:pointer">&times;</button></div></div><script>(function(){var n=document.getElementById('ecb-notice');try{if(sessionStorage.getItem('ecb-notice')){n.remove();return}}catch(e){}var m=n.querySelectorAll('.ecb-notice-msg'),i=0;if(m.length<2)return;var t=setInterval(function(){if(!document.body.contains(n))return clearInterval(t);m[i].hidden=true;i=(i+1)%m.length;m[i].hidden=false},6000);n.addEventListener('mouseenter',function(){clearInterval(t)})})();</script>`;
 
 // Cash on delivery is switched off: online payment (Paystack) only. The
 // option is removed from checkout and its order routes are refused.
@@ -881,8 +884,11 @@ async function guides(env, ctx) {
     const urls = built.pages.filter((d) => !d._pruned).map((d) => d.url);
     try {
       const prev = await env.PAGES.get("guides-state", { type: "json", cacheTtl: 300 });
-      if (!prev || prev.changedAt !== changedAt || prev.urls.join() !== urls.join()) {
-        (ctx || NOOP_CTX).waitUntil(env.PAGES.put("guides-state", JSON.stringify({ changedAt, urls })));
+      if (!prev || prev.changedAt !== changedAt || prev.urls.join() !== urls.join() || !prev.titles) {
+        // Titles for the site search's "guides and information" box.
+        const titles = {};
+        for (const d of built.pages) if (!d._pruned) titles[d.url] = (d.content && d.content.h1) || (d.seo && d.seo.title) || d.url;
+        (ctx || NOOP_CTX).waitUntil(env.PAGES.put("guides-state", JSON.stringify({ changedAt, urls, titles })));
       }
     } catch {}
   }
@@ -1306,6 +1312,14 @@ async function legacyTarget(url, ctx) {
   if (path === "/" && q.has("s")) return `${SITE}/category?search=${encodeURIComponent(q.get("s") || "")}`;
   if (path === "/" && (q.has("p") || q.has("page_id") || q.has("post_type") || q.has("product") || q.has("add-to-cart"))) return `${SITE}/`;
   if (path === "/search") return `${SITE}/category?search=${encodeURIComponent(q.get("q") || q.get("search") || "")}`;
+  // Searches typed into old or guessed addresses keep their words.
+  const sm = path.match(/^\/search\/([^/]+)$/);
+  if (sm) {
+    let term = sm[1];
+    try { term = decodeURIComponent(term); } catch {}
+    return `${SITE}/category?search=${encodeURIComponent(term.replace(/[-+]/g, " "))}`;
+  }
+  if (/^\/(products|shop)$/.test(path) && (q.get("search") || q.get("q") || q.get("s"))) return `${SITE}/category?search=${encodeURIComponent(q.get("search") || q.get("q") || q.get("s"))}`;
   if (STATIC_LEGACY[path]) return SITE + STATIC_LEGACY[path];
   if (/^\/(wp-admin|wp-login\.php|wp-content|wp-includes|wp-json|xmlrpc\.php|feed|comments|author|tag)(\/|$)/.test(path)) return 410;
   if (/^\/\d{4}\/\d{2}(\/|$)/.test(path) || /^\/page\/\d+$/.test(path)) return path.startsWith("/page/") ? `${SITE}/` : 410;
@@ -1812,7 +1826,7 @@ async function rewriteText(res, url, extra) {
   // Listing pages past the last one (e.g. ?page=99) are empty: a real 404,
   // not an indexable empty page (Google's "Soft 404").
   const pg = parseInt(url.searchParams.get("page") || "1", 10);
-  if (pg > 1 && /^\/category(\/|$)/.test(url.pathname) && !raw.includes('class="ecb-fp-card"') && !raw.includes("ecb-cat-list-view-btn")) {
+  if (pg > 1 && /^\/category(\/|$)/.test(url.pathname) && !url.searchParams.get("search") && !raw.includes('class="ecb-fp-card"') && !raw.includes("ecb-cat-list-view-btn")) {
     return new Response(raw.replace("<head>", '<head><meta name="robots" content="noindex, follow">'), { status: 404, headers: { "Content-Type": "text/html; charset=UTF-8", "X-Robots-Tag": "noindex, follow", "Cache-Control": "no-cache, private" } });
   }
   res = new Response(raw, res);
@@ -1847,12 +1861,24 @@ async function rewriteText(res, url, extra) {
   // Site search: word-by-word matches when the shop's phrase search finds
   // fewer (see search.js). Page 1 of a plain search only.
   const sq = (url.searchParams.get("search") || "").trim();
-  if (sq && /^\/category(\/|$)/.test(url.pathname) && !url.searchParams.get("min") && !url.searchParams.get("max") && (url.searchParams.get("page") || "1") === "1") {
+  if (sq && /^\/category(\/|$)/.test(url.pathname) && !url.searchParams.get("min") && !url.searchParams.get("max")) {
     try {
       const seg = (url.pathname.split("/")[2] || "").toLowerCase();
       const only = seg ? (CATEGORIES.find(([c]) => c.toLowerCase() === seg) || [null])[0] : null;
-      const found = searchProducts(await productList(NOOP_CTX), sq, only);
-      if (found.length) hints.search = { total: found.length, items: found.slice(0, SEARCH_LIMIT) };
+      const sort = url.searchParams.get("sort") || "";
+      let found = searchProducts(await productList(NOOP_CTX), sq, only);
+      if (/price_asc|low/.test(sort)) found = [...found].sort((a, b) => a.price - b.price);
+      if (/price_desc|high/.test(sort)) found = [...found].sort((a, b) => b.price - a.price);
+      if (/date_asc/.test(sort)) found = [...found].reverse();
+      const pages = Math.max(1, Math.ceil(found.length / SEARCH_PER_PAGE));
+      const page = Math.min(Math.max(parseInt(url.searchParams.get("page") || "1", 10) || 1, 1), pages);
+      let guides = [];
+      try {
+        const st = ENV && ENV.PAGES ? await ENV.PAGES.get("guides-state", { type: "json", cacheTtl: 300 }) : null;
+        guides = Object.entries((st && st.titles) || {}).map(([u, title]) => ({ url: u, title }));
+      } catch {}
+      const info = page === 1 ? searchInfo(sq, guides) : [];
+      hints.search = { q: sq, total: found.length, items: found.slice((page - 1) * SEARCH_PER_PAGE, page * SEARCH_PER_PAGE), info: infoBox(info, sq), pager: pagerHtml(url, page, pages), page };
     } catch {}
   }
   const bundle = hints.themeVersion === THEME_VERSION ? BUNDLE_PATH : null;
@@ -2356,21 +2382,34 @@ function rewrite(response, url, bundle, hints) {
         searchShopCount += t.text;
         if (t.lastInTextNode) {
           const n = parseInt(searchShopCount.replace(/\D/g, ""), 10) || 0;
-          useSearch = hints.search.total > n;
+          // Ours, unless the shop's phrase search found more.
+          useSearch = hints.search.total > 0 && hints.search.total >= n;
           t.replace(useSearch ? String(hints.search.total) : searchShopCount);
         } else t.remove();
       },
     })
     .on("#catGridPane .ecb-cat-grid", {
       element(e) {
-        if (useSearch) e.setInnerContent(resultCards(hints.search.items) + (hints.search.total > hints.search.items.length ? `<p style="grid-column:1/-1;margin:8px 0;color:#6b7a99">Showing the first ${hints.search.items.length} of ${hints.search.total} matches. Add a word (for example the generation or RAM) to narrow the list.</p>` : ""), { html: true });
+        if (useSearch) {
+          e.before(hints.search.info, { html: true });
+          e.setInnerContent(resultCards(hints.search.items), { html: true });
+          e.after(hints.search.pager, { html: true });
+        }
       },
     })
     .on(".ecb-cat-empty", {
       element(e) {
         if (!hints.search) return;
+        if (!hints.search.total) {
+          // Nothing listed matches: offer guides and help pages, and ask us
+          // (new stock is often on WhatsApp before it's listed).
+          const q = hints.search.q;
+          const wa = `https://wa.me/254717040531?text=${encodeURIComponent(`Hello ECB, do you have: ${q}`)}`;
+          e.before(`${hints.search.info}<div style="background:#effaf3;border:1.5px solid #bfe8cf;border-radius:10px;padding:12px 16px;margin:0 0 16px"><strong>Can't find "${escapeHtml(q)}"?</strong> Ask us: new stock often arrives before it's listed. <a href="${wa}" style="color:#128c4a;font-weight:700">WhatsApp 0717 040 531 &rsaquo;</a></div>`, { html: true });
+          return;
+        }
         useSearch = true;
-        e.replace(`<div class="ecb-cat-grid">${resultCards(hints.search.items)}</div>`, { html: true });
+        e.replace(`${hints.search.info}<div class="ecb-cat-grid">${resultCards(hints.search.items)}</div>${hints.search.pager}`, { html: true });
       },
     })
     .on("#catListPane", {
