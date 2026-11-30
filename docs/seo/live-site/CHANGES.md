@@ -1484,3 +1484,12 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   `x-ecb-ops` header (token kept outside the repo, for audits and scripts).
 - Audit scripts run from outside Kenya need that header now.
 - To undo: Cloudflare → Security → WAF → Custom rules → disable the rule.
+
+## 2026-11-30: laptops under KSh 45,000 and iPhone 18 (admin)
+- 141 laptops that were under KSh 45,000 before the +5,000 change are back at
+  their normal price (admin edit form; verified 141/141 live, no address
+  changed, no other price touched).
+- 8 iPhone 18 Pro / Pro Max products added (ids 1119–1126, SmartPhones),
+  with prices as supplied, descriptions, SEO and a labelled illustration
+  ("photo coming soon") until real photos are uploaded. Added to
+  catalog-map.js as phones. Product list cache v7, worker VERSION 142.
