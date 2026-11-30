@@ -59,8 +59,11 @@ import {
   lowerName,
 } from "./research.js";
 import { STATIC_PAGES } from "./static-pages.js";
+import { TERMS, TERMS_UPDATED } from "./terms.js";
+STATIC_PAGES["/terms"] = TERMS;
 import { CATEGORY_SEO } from "./keyword-map.js";
 import { specsOf, specLine, shortName, brandsComparison } from "./pseo.js";
+import { searchProducts, resultCards, SEARCH_LIMIT } from "./search.js";
 import { groupOf as guideGroupOf, modelKey as pModelKey, modelName as pModelName, SERIES_FACTS as P_SERIES } from "./pseo.js";
 import { brandOf as rBrandOf } from "./research.js";
 import { buildPages, publicJson, pageHtml as guideHtml, pageMarkdown as guideMarkdown, hubHtml as guidesHubHtml, hubMarkdown as guidesHubMarkdown, PSEO_CSS, GUIDE_PATH } from "./pseo.js";
@@ -81,7 +84,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "135";
+const VERSION = "136";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -205,11 +208,21 @@ async function scrubError(res, request, env) {
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Something went wrong | ECB Technologies</title></head><body style="font-family:system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:0 16px;color:#1a2840"><h1 style="font-size:24px">Something went wrong</h1><p>Please try again in a minute, or order on WhatsApp: <a href="https://wa.me/254717040531">0717 040 531</a>.</p><p><a href="${SITE}/">Back to the shop</a></p></body></html>`, { status: res.status, headers });
 }
 
+// Site-wide notice bar (top of every page, dismissible; remembered in the
+// visitor's browser). Change NOTICE_ID when the text changes so it shows again.
+const NOTICE_ID = "vat-1";
+const NOTICE_HTML = `<div id="ecb-notice" role="note" style="background:#1565d8;color:#fff;font:500 14px/1.45 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;position:relative;z-index:1000"><div style="max-width:1200px;margin:0 auto;padding:10px 48px 10px 16px;display:flex;align-items:center;gap:12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="10"/><line x1="12" y1="11" x2="12" y2="16"/><circle cx="12" cy="7.5" r=".6" fill="currentColor"/></svg><span><strong>VAT:</strong> Prices on the website are VAT exclusive. For an eTIMS invoice we charge 16% VAT on all items.</span><button type="button" aria-label="Close notice" onclick="try{localStorage.setItem('ecb-notice','${NOTICE_ID}')}catch(e){}document.getElementById('ecb-notice').remove()" style="position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:26px;line-height:1;padding:6px 10px;cursor:pointer">&times;</button></div></div><script>try{if(localStorage.getItem('ecb-notice')==='${NOTICE_ID}')document.getElementById('ecb-notice').remove()}catch(e){}</script>`;
+
+// Cash on delivery is switched off: online payment (Paystack) only. The
+// option is removed from checkout and its order routes are refused.
+const COD_ROUTE = /^\/checkout\/payment\/cod(-submit)?(\/|$)/i;
+
 const handler = {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     SKIN = !!(env && env.SKIN === "1");
     ENV = env || null;
+    if (COD_ROUTE.test(url.pathname)) return new Response(null, { status: 303, headers: { Location: `${SITE}/checkout/step3`, "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } });
     try {
       // ---- AI-readable files (markdown.js) ----
       if (request.method === "OPTIONS" && isAgentPath(url.pathname)) return new Response(null, { status: 204, headers: corsHeaders() });
@@ -376,7 +389,7 @@ function textFile(request, body, maxAge, type = "text/plain") {
 const MIN_SHARE_OF_LAST_GOOD = 0.8;
 const MIN_PRODUCTS_ABSOLUTE = 300; // the catalogue has had 600+ products since November 2026
 async function productList(ctx) {
-  const key = `${SITE}/__ecb/products/v5`;
+  const key = `${SITE}/__ecb/products/v6`;
   const hit = await caches.default.match(key);
   if (hit) return hit.json();
   let lastGood = null;
@@ -673,12 +686,13 @@ async function staticPage(request, url, env, ctx) {
       if (env && env.PAGES) ctx.waitUntil(env.PAGES.put("static-page-error", JSON.stringify({ at: new Date().toISOString(), error: String(e && e.stack || e).slice(0, 1500) }), { expirationTtl: 3600 }));
     }
   }
+  if (url.pathname === "/terms") modified = TERMS_UPDATED;
   return shellPage(request, url, {
     h1: p.title,
     title: `${p.title} | ECB Technologies`.length <= 60 ? `${p.title} | ECB Technologies` : p.title,
     description: p.meta,
     content: `<style>${RESEARCH_CSS}${PSEO_CSS}</style><div class="ecb-rs ecb-pg ecb-guide-page">${p.body}</div>`,
-    crumbs: [["Guides", `${SITE}/guides`]],
+    crumbs: p.crumbs || [["Guides", `${SITE}/guides`]],
     modified,
     faq,
   });
@@ -1056,7 +1070,25 @@ async function privatePage(request, url) {
       })
       .on("body", {
         element(e) {
+          e.prepend(NOTICE_HTML, { html: true });
           if (/^\/checkout(\/|$)/.test(url.pathname)) e.append(`<script>${PAYSTACK_FIRST_JS}</script>`, { html: true });
+        },
+      })
+      // No cash on delivery.
+      .on('label.ecb-payment-option[data-form*="/cod-submit"], [data-href*="/checkout/payment/cod/"]', {
+        element(e) {
+          e.remove();
+        },
+      })
+      .on(".ecb-payment-info__sub", {
+        text(t) {
+          if (/^\s*Use Paystac\s*$/.test(t.text)) t.replace("Pay securely by M-Pesa or card");
+        },
+      })
+      // The shop's phone on the order summary was a placeholder.
+      .on(".ecb-vendor-strip__item span", {
+        text(t) {
+          if (/^\s*0900000\s*$/.test(t.text)) t.replace("0717 040 531");
         },
       })
       .transform(out);
@@ -1064,7 +1096,6 @@ async function privatePage(request, url) {
   if (/^\/checkout(\/|$)/.test(url.pathname)) {
     // Paystack is the primary payment method: when the shop offers it (it's
     // switched on in the admin), list it first and select it by default.
-    // Does nothing while Paystack is off, so Cash on Delivery stays as is.
     return new HTMLRewriter()
       .on("body", {
         element(e) {
@@ -1784,6 +1815,17 @@ async function rewriteText(res, url, extra) {
       hints.money = await decisionLinks(url);
     } catch {}
   }
+  // Site search: word-by-word matches when the shop's phrase search finds
+  // fewer (see search.js). Page 1 of a plain search only.
+  const sq = (url.searchParams.get("search") || "").trim();
+  if (sq && /^\/category(\/|$)/.test(url.pathname) && !url.searchParams.get("min") && !url.searchParams.get("max") && (url.searchParams.get("page") || "1") === "1") {
+    try {
+      const seg = (url.pathname.split("/")[2] || "").toLowerCase();
+      const only = seg ? (CATEGORIES.find(([c]) => c.toLowerCase() === seg) || [null])[0] : null;
+      const found = searchProducts(await productList(NOOP_CTX), sq, only);
+      if (found.length) hints.search = { total: found.length, items: found.slice(0, SEARCH_LIMIT) };
+    } catch {}
+  }
   const bundle = hints.themeVersion === THEME_VERSION ? BUNDLE_PATH : null;
   if (hints.banner && /["'()<>\s]/.test(hints.banner)) hints.banner = null;
   if (hints.mainImg && /["'()<>\s]/.test(hints.mainImg)) hints.mainImg = null;
@@ -1802,6 +1844,8 @@ function rewrite(response, url, bundle, hints) {
   let bundleAdded = false;
   let brandMissing = false;
   let h1Seen = 0;
+  let searchShopCount = "";
+  let useSearch = false;
   let heroLabels = 0;
   const seen = new Set();
   const seo = hints.seo || { graph: [], type: "page" };
@@ -2213,6 +2257,7 @@ function rewrite(response, url, bundle, hints) {
     })
     .on("body", {
       element(e) {
+        e.prepend(NOTICE_HTML, { html: true });
         e.append(TOKEN_SCRIPT, { html: true });
         e.append(waFloat(product, seo.canonical), { html: true });
         if (useSubset) e.append(fullCssLoader(bundle), { html: true });
@@ -2271,6 +2316,41 @@ function rewrite(response, url, bundle, hints) {
         // attribute the theme's script leaves it alone.
         const path = imagePath(e.getAttribute("data-background") || "");
         if (path && path === hints.banner) e.removeAttribute("data-background");
+      },
+    })
+    // Search results (hints.search): used when they beat the shop's count,
+    // which comes before the grid in the page.
+    .on(".ecb-cat-count strong", {
+      text(t) {
+        if (!hints.search) return;
+        searchShopCount += t.text;
+        if (t.lastInTextNode) {
+          const n = parseInt(searchShopCount.replace(/\D/g, ""), 10) || 0;
+          useSearch = hints.search.total > n;
+          t.replace(useSearch ? String(hints.search.total) : searchShopCount);
+        } else t.remove();
+      },
+    })
+    .on("#catGridPane .ecb-cat-grid", {
+      element(e) {
+        if (useSearch) e.setInnerContent(resultCards(hints.search.items) + (hints.search.total > hints.search.items.length ? `<p style="grid-column:1/-1;margin:8px 0;color:#6b7a99">Showing the first ${hints.search.items.length} of ${hints.search.total} matches. Add a word (for example the generation or RAM) to narrow the list.</p>` : ""), { html: true });
+      },
+    })
+    .on(".ecb-cat-empty", {
+      element(e) {
+        if (!hints.search) return;
+        useSearch = true;
+        e.replace(`<div class="ecb-cat-grid">${resultCards(hints.search.items)}</div>`, { html: true });
+      },
+    })
+    .on("#catListPane", {
+      element(e) {
+        if (useSearch) e.setInnerContent(`<div class="ecb-cat-grid">${resultCards(hints.search.items)}</div>`, { html: true });
+      },
+    })
+    .on(".ecb-cat-pagination", {
+      element(e) {
+        if (useSearch) e.remove();
       },
     })
     .on("img#ecbMainImg", {

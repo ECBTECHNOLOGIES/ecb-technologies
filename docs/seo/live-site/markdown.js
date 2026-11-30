@@ -154,7 +154,10 @@ export function productCards(html) {
     const a = card.match(/href="(https:\/\/www\.ecbtechkenya\.com\/item\/([A-Za-z0-9-]+))"/);
     const name = card.match(/class="ecb-fp-name">\s*([^<]+?)\s*</);
     const price = card.match(/class="ecb-fp-price">\s*([^<]+?)\s*</);
-    if (a && name) out.push({ url: a[1], slug: a[2], name: decode(name[1]).replace(/\.\.\.$/, "…"), price: parseKsh(price && price[1]) });
+    // Thumbnail and product id: used by the site search (search.js).
+    const img = card.match(/data-o="(https:\/\/www\.ecbtechkenya\.com\/assets\/images\/thumbnails\/[^"]+)"/) || card.match(/<img[^>]*\ssrc="([^"]+)"/);
+    const id = card.match(/\/addcart\/(\d+)"/);
+    if (a && name) out.push({ url: a[1], slug: a[2], name: decode(name[1]).replace(/\.\.\.$/, "…"), price: parseKsh(price && price[1]), ...(img ? { img: img[1] } : {}), ...(id ? { id: Number(id[1]) } : {}) });
   }
   return out;
 }
@@ -215,7 +218,7 @@ function renderProduct(html, seo) {
   if (specs.length) lines.push("## Specifications", "", "| Spec | Value |", "| --- | --- |", ...specs.map(([k, v]) => `| ${k.replace(/\|/g, "\\|")} | ${v.replace(/\|/g, "\\|")} |`));
   else if (rest.trim()) lines.push("## Description", "", htmlToMd(rest));
   if (p.image) lines.push("", "## Photo", "", `![${esc(p.name)}](${p.image})`);
-  lines.push("", "## How to buy", "", "- Order online on the product page, or on WhatsApp: +254717040531", "- Pay online at checkout by M-Pesa or card (Paystack), or cash on delivery", "- Free pickup in Nairobi CBD, rider delivery in Nairobi, courier to all 47 counties");
+  lines.push("", "## How to buy", "", "- Order online on the product page, or on WhatsApp: +254717040531", "- Pay online at checkout by M-Pesa or card (Paystack)", "- Free pickup in Nairobi CBD, rider delivery in Nairobi, courier to all 47 counties");
   return {
     title: p.name || seo.title,
     summary: seo.description || `${p.name} at ECB Technologies, Nairobi CBD.`,

@@ -1096,7 +1096,7 @@ function writePage(p, all, ctxAll) {
         ["Opening hours", "Monday to Saturday, 9am to 7pm; closed Sunday"],
         ["Phone and WhatsApp", PHONE],
         ["Delivery", "Rider delivery within Nairobi; courier to all 47 counties; free pickup at the shop"],
-        ["Online checkout", "Order online and pay on delivery, or order on WhatsApp"],
+        ["Online checkout", "Order online and pay by M-Pesa or card, or order on WhatsApp"],
         ["Products listed", `${P.length} (${L.length} laptops)`],
         ["Laptop prices", `${ksh(lst.from)} to ${ksh(lst.max)}, median ${ksh(lst.median)}`],
       ]),
@@ -1129,7 +1129,7 @@ function writePage(p, all, ctxAll) {
       heading: "How to buy",
       body: [
         `1. Find the laptop or phone on the site; every product page shows the current price in KSh.`,
-        `2. Order online (checkout takes your address and you pay on delivery), or send the product link on WhatsApp (${PHONE}) to ask about stock, photos or warranty first.`,
+        `2. Order online (checkout takes your address and you pay by M-Pesa or card through Paystack), or send the product link on WhatsApp (${PHONE}) to ask about stock, photos or warranty first.`,
         `3. Choose delivery: a rider within Nairobi, a courier to any of the 47 counties, or free pickup at the shop on Moi Avenue.`,
         `4. Visiting? The shop is on the 3rd floor of Techmart Iconic Business Plaza, room T12, Moi Avenue, Nairobi CBD; come Monday to Saturday between 9am and 7pm.`,
       ].join("\n"),

@@ -1428,3 +1428,19 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   instance just to know which guide links are live, which can exceed the
   Worker CPU limit. They now read the saved list of live guide URLs (KV
   `guides-state`, or the instance's memo). Worker VERSION 135.
+
+## 2026-11-30: search, checkout, VAT notice, terms
+- Site search (`search.js`): the shop matched the whole query as one phrase,
+  so "hp 840 g3", "dell 5300", "elitebook i5" or "hp laptop" found nothing.
+  The worker now matches every word in any order (840g3 = 840 g3, "laptop" =
+  the Laptops category) and shows those results when they beat the shop's
+  count (first 60). Product list cache v6 now carries thumbnail and id.
+- Cash on delivery removed: option stripped from checkout, its routes
+  (`/checkout/payment/cod*`) redirect to step 3, and site copy (markdown,
+  guides, agent docs) says M-Pesa or card through Paystack only. Paystack's
+  description "Use Paystac" reads "Pay securely by M-Pesa or card".
+- Checkout order summary showed the shop phone as "0900000": shown as
+  0717 040 531 (the admin profile still holds the placeholder).
+- VAT notice bar on every page (dismissible, remembered per browser).
+- New terms and conditions at /terms (`terms.js`).
+- Worker VERSION 136.
