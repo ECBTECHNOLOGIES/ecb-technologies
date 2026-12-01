@@ -117,8 +117,10 @@ const thumb = (src, w) => {
 
 // Cards in the shop's own markup (ecb-fp-*), so they look like the rest of
 // the category page.
+const unent = (s) => String(s).replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&amp;/g, "&");
 export function resultCards(items) {
   return items
+    .map((p) => ({ ...p, name: unent(p.name) }))
     .map((p) => {
       const href = `https://www.ecbtechkenya.com/item/${p.slug}`;
       const img = p.img

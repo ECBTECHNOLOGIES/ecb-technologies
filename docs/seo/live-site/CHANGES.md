@@ -1529,3 +1529,14 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   canonical"): /index.php/<page> and any-case category addresses now 301 to
   the canonical address; /ITEM/... to /item/....
 - Worker VERSION 148.
+
+## 2026-12-01: homepage offers slider and new arrivals
+- Hero slider: slide 1 unchanged; slides 2-5 are Black Friday Deals,
+  Christmas Offers, Holiday Offers and New in the Market (HERO_OFFERS; no
+  discount figures). Broken buttons (localhost/ECB, ecb.lumina.co.ke) now
+  point to the site. Rotates every 4 s from page load (the LCP-saving
+  autoplay deferral was removed at the owner's request).
+- "New in the market" row under the hero: 12 current-generation models,
+  newest first, mixed phones/laptops/Apple/watches (newArrivals()).
+- Product names with inch marks no longer show "&quot;" in search, the
+  dropdown and the new row. Worker VERSION 150.

@@ -19,7 +19,7 @@ export function searchIndex(products, guides) {
     return c === undefined || !CATEGORIES[c] ? "" : CATEGORIES[c][0].toLowerCase();
   };
   return {
-    p: products.map((p) => [p.slug, p.name, p.price || 0, p.img && p.img.startsWith(THUMB) ? p.img.slice(THUMB.length) : "", cat(p.slug)]),
+    p: products.map((p) => [p.slug, String(p.name).replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&amp;/g, "&"), p.price || 0, p.img && p.img.startsWith(THUMB) ? p.img.slice(THUMB.length) : "", cat(p.slug)]),
     g: guides.map((g) => [g.url.replace("https://www.ecbtechkenya.com", ""), g.title]),
   };
 }

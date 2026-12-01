@@ -86,7 +86,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "148";
+const VERSION = "150";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -1947,6 +1947,11 @@ async function rewriteText(res, url, extra) {
   // Category pages: count + year in the title and a quotable first sentence.
   if (hints.seo.type === "category" && hints.seo.category && hints.seo.category.count && !url.search) await categorySummary(hints, url);
   if (hints.seo.type === "category" && hints.seo.category && hints.seo.category.count === 0) hints.noindex = true;
+  if (url.pathname === "/") {
+    try {
+      hints.newArrivals = newArrivals(await productList(NOOP_CTX));
+    } catch {}
+  }
   if (hints.seo.type === "product") {
     try {
       hints.similar = await similarProducts(url);
@@ -1984,6 +1989,37 @@ async function rewriteText(res, url, extra) {
   return rewrite(new Response(html, res), url, bundle, hints);
 }
 
+// Home hero: slide 1 stays as the shop set it; the next slides carry the
+// season's offers (no discount figures: none were supplied) and new arrivals.
+const HERO_OFFERS = [
+  null,
+  { eyebrow: "Black Friday", title: "Black Friday Deals", sub: "Laptops, phones and accessories at our best prices of the season. Walk in on Moi Avenue or order online.", btn: "Shop Black Friday deals", href: "/category/laptops/Budget" },
+  { eyebrow: "Christmas", title: "Christmas Offers", sub: "Gifts they will love: phones, smartwatches, headsets and accessories, delivered across Kenya.", btn: "Shop Christmas gifts", href: "/category/Mobile-Accessories" },
+  { eyebrow: "Holidays", title: "Holiday Offers", sub: "Get set for the new year: student laptops, printers and back-to-school essentials.", btn: "Shop holiday offers", href: "/student-laptops-kenya" },
+  { eyebrow: "Just arrived", title: "New in the Market", sub: "iPhone 18 Pro and Pro Max, MacBook Pro M5, Galaxy Watch 9 and the latest HP, Lenovo and Dell laptops.", btn: "See new arrivals", href: "/#new-arrivals" },
+];
+const HERO_SLIDE_MS = 4000;
+
+// "New in the market" row on the home page: current-generation models only
+// (no ex-UK), newest listings first, mixed across phones, laptops, watches
+// and Apple so the row shows variety.
+const NEW_MODEL = /iphone-18|fold-8|watch-9|watch-ultra|macbook-(neo|pro-m5|air-m5|m5)|imac-m4|omnibook|-g1i-|thinkpad-t14-g6|x1-carbon-gen-12|yoga-pro-9|yoga-7|xps-13-dx|dell-14-plus|dell-pro-14|surface-laptop-13|rtx-50[67]0|hyperx|galaxy-s2[56]|pixel-1[01]/;
+function newArrivals(list) {
+  const pool = list.filter((p) => NEW_MODEL.test(p.slug) && !/ex-uk/.test(p.slug) && p.price > 0).sort((a, b) => (b.id || 0) - (a.id || 0));
+  const group = (p) => (/iphone|fold|galaxy-s|pixel/.test(p.slug) ? "phone" : /watch/.test(p.slug) ? "watch" : /macbook|imac/.test(p.slug) ? "apple" : "laptop");
+  const buckets = {};
+  const seen = new Set();
+  for (const p of pool) {
+    const base = p.slug.replace(/-[a-z0-9]{9,10}$/, "").split("-").slice(0, 5).join("-");
+    if (seen.has(base)) continue;
+    seen.add(base);
+    (buckets[group(p)] ||= []).push(p);
+  }
+  const out = [];
+  for (let i = 0; out.length < 12 && i < 12; i++) for (const g of ["phone", "laptop", "apple", "watch"]) if (buckets[g] && buckets[g][i] && out.length < 12) out.push(buckets[g][i]);
+  return out;
+}
+
 const HERO_HEADLINES = [
   "Genuine laptops.<br>Honest prices.",
   "The latest phones.<br>Honest prices.",
@@ -1999,6 +2035,7 @@ function rewrite(response, url, bundle, hints) {
   let searchShopCount = "";
   let useSearch = false;
   let heroLabels = 0;
+  let heroSlide = -1;
   const seen = new Set();
   const seo = hints.seo || { graph: [], type: "page" };
   const product = seo.product && seo.product.name ? seo.product : null;
@@ -2110,6 +2147,7 @@ function rewrite(response, url, bundle, hints) {
     })
     .on("div.ecb-hero-outer", {
       element(e) {
+        if (isHome && hints.newArrivals && hints.newArrivals.length >= 4) e.after(`<section id="new-arrivals" class="container" style="margin:28px auto 8px"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px"><h2 style="font-size:22px;font-weight:800;margin:0">New in the market</h2><a href="${SITE}/category?sort=date_desc" style="font-weight:700;color:#1565d8;white-space:nowrap">All new products &rsaquo;</a></div><div class="ecb-cat-grid ecb-new-grid">${resultCards(hints.newArrivals)}</div></section><style>.ecb-new-grid{grid-template-columns:repeat(6,1fr)}@media(max-width:1199px){.ecb-new-grid{grid-template-columns:repeat(4,1fr)}}@media(max-width:767px){.ecb-new-grid{grid-template-columns:repeat(2,1fr)}}</style>`, { html: true });
         // With the skin, the home goes straight from the hero to the categories;
         // the H1 moves into the first slide's label instead.
         // The owner wants the original homepage: no extra intro block. The
@@ -2200,6 +2238,46 @@ function rewrite(response, url, bundle, hints) {
     .on('a[href^="tel:"]', {
       element(e) {
         if ((e.getAttribute("href") || "").replace(/\D/g, "").endsWith("717040531")) e.setAttribute("href", "tel:+254717040531");
+      },
+    })
+    // Home hero: offer slides (HERO_OFFERS) and working buttons.
+    .on(".ecb-hero-slide", {
+      element() {
+        heroSlide++;
+      },
+    })
+    .on(".ecb-hero-slide p.ecb-hero-eyebrow", {
+      element(e) {
+        const o = isHome && HERO_OFFERS[heroSlide];
+        if (o) e.setInnerContent(o.eyebrow);
+      },
+    })
+    .on(".ecb-hero-slide .ecb-hero-title", {
+      element(e) {
+        const o = isHome && HERO_OFFERS[heroSlide];
+        if (!o) return;
+        e.setInnerContent(escapeHtml(o.title));
+        e.after(`<p class="ecb-hero-sub">${escapeHtml(o.sub)}</p>`, { html: true });
+      },
+    })
+    .on(".ecb-hero-slide p.ecb-hero-sub", {
+      element(e) {
+        if (isHome && HERO_OFFERS[heroSlide]) e.remove();
+      },
+    })
+    .on(".ecb-hero-slide a.ecb-hero-btn", {
+      element(e) {
+        if (!isHome) return;
+        const o = HERO_OFFERS[heroSlide];
+        if (o) {
+          e.setAttribute("href", SITE + o.href);
+          e.setInnerContent(`${escapeHtml(o.btn)} <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>`, { html: true });
+        } else if (!/^https:\/\/www\.ecbtechkenya\.com\//.test(e.getAttribute("href") || "")) e.setAttribute("href", `${SITE}/category`);
+      },
+    })
+    .on("script:not([src])", {
+      text(t) {
+        if (isHome && t.text.includes("heroTrack") && t.text.includes("}, 5000)")) t.replace(t.text.replace("}, 5000)", `}, ${HERO_SLIDE_MS})`), { html: true });
       },
     })
     // Home hero: one headline per slide instead of a small label and a
@@ -2348,7 +2426,7 @@ function rewrite(response, url, bundle, hints) {
           // The hero rotates every 5 s; a later, slightly larger slide became the
           // page's LCP at ~6.5 s on phones. Start the rotation at the visitor's
           // first scroll/tap/key (LCP stops counting at first input).
-          e.append(`<script>(function(){var si=window.setInterval,q=[],go=0,ev=["scroll","touchstart","pointerdown","keydown"];function run(){if(go)return;go=1;ev.forEach(function(n){removeEventListener(n,run,true)});q.forEach(function(a){si.apply(window,a)});q=[]}window.setInterval=function(f,t){if(!go&&t===5000&&document.getElementById("heroTrack")){q.push([f,t]);return 0}return si.apply(window,arguments)};ev.forEach(function(n){addEventListener(n,run,{capture:true,passive:true})})})();</script>`, { html: true });
+          // Hero autoplay runs from the start (owner's request: offers rotate every 4 s).
           // The first slide's photo is the largest thing on screen: fetch it early.
           e.prepend(
             `<link rel="preload" as="image" href="${resized(hints.heroBgs[0], 1000)}" media="(max-width:991px)" fetchpriority="high">` +
