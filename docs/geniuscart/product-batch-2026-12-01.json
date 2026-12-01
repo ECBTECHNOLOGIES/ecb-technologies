@@ -1,0 +1,1780 @@
+[
+ {
+  "section": "Phones",
+  "cat": 22,
+  "cond": "new",
+  "name": "Samsung Galaxy Z Fold 8 Ultra 12GB/512GB",
+  "price": 224000,
+  "flags": [],
+  "id": 545
+ },
+ {
+  "section": "Samsung watches",
+  "cat": 25,
+  "cond": "new",
+  "name": "Samsung Galaxy Watch 7 44mm",
+  "price": 24000,
+  "flags": [],
+  "id": 631
+ },
+ {
+  "section": "Samsung watches",
+  "cat": 25,
+  "cond": "new",
+  "name": "Samsung Galaxy Watch 8 40mm",
+  "price": 28000,
+  "flags": [],
+  "id": 632
+ },
+ {
+  "section": "Samsung watches",
+  "cat": 25,
+  "cond": "new",
+  "name": "Samsung Galaxy Watch 8 44mm",
+  "price": 30000,
+  "flags": [],
+  "id": 633
+ },
+ {
+  "section": "Samsung watches",
+  "cat": 25,
+  "cond": "new",
+  "name": "Samsung Galaxy Watch 9 40mm",
+  "price": 41000,
+  "flags": [],
+  "id": 634
+ },
+ {
+  "section": "Samsung watches",
+  "cat": 25,
+  "cond": "new",
+  "name": "Samsung Galaxy Watch 9 44mm",
+  "price": 43000,
+  "flags": [],
+  "id": 635
+ },
+ {
+  "section": "Samsung watches",
+  "cat": 25,
+  "cond": "new",
+  "name": "Samsung Galaxy Watch Ultra 2025",
+  "price": 45000,
+  "flags": [],
+  "id": 637
+ },
+ {
+  "section": "Samsung watches",
+  "cat": 25,
+  "cond": "new",
+  "name": "Samsung Galaxy Watch Ultra 2",
+  "price": 73000,
+  "flags": [],
+  "id": 639
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "North Bayou F80 Single Monitor Arm 17\"-30\", 2-9kg",
+  "price": 10000,
+  "flags": [],
+  "id": 767
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "North Bayou F80-XE Single Monitor Arm 17\"-30\", 2-9kg, White",
+  "price": 10000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "North Bayou G45 Heavy Duty Single Monitor Arm 22\"-40\", 2-15kg",
+  "price": 11000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "North Bayou A5 / S7 Gaming Monitor Arm 27\"-50\", 2-18kg",
+  "price": 13500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "North Bayou A6 / S8 Gaming Monitor Arm 27\"-50\", 2-18kg",
+  "price": 15000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "North Bayou F7 / G80 Heavy Duty Monitor Arm 32\"-60\", up to 20kg",
+  "price": 15000,
+  "flags": [],
+  "id": 768
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "North Bayou F160 Dual Monitor Arm 17\"-27\", 2-9kg per arm",
+  "price": 12500,
+  "flags": [],
+  "id": 770
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "North Bayou H180 Heavy Duty Dual Monitor Arm 17\"-27\", 2-9kg",
+  "price": 13000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "North Bayou G35 Dual Monitor Arm 22\"-32\"",
+  "price": 14000,
+  "flags": [],
+  "id": 771
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "North Bayou G55 Heavy Duty Dual Monitor Arm 27\"-34\"",
+  "price": 17500,
+  "flags": [],
+  "id": 772
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "North Bayou G65 Heavy Duty Dual Monitor Arm 27\"-34\"",
+  "price": 17500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "DYL-2 Dual Monitor Arm 27\"-32\"",
+  "price": 12000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "Z033 Triple Monitor Mount 15\"-32\", up to 6kg per arm",
+  "price": 9000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "Z044 Quad Monitor Mount 13\"-27\", up to 8kg per arm",
+  "price": 9500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "Zeno MP1 VESA Adapter for Non-VESA Monitors 17\"-27\", up to 6.5kg",
+  "price": 6500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Monitor arms",
+  "cat": 23,
+  "cond": "new",
+  "name": "North Bayou FP-2 Laptop Tray, fits 10\"-17\" laptops",
+  "price": 5500,
+  "flags": [],
+  "id": 773
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP 14 Core i3 13th Gen, 8GB RAM, 256GB SSD, 14\", Windows 11",
+  "price": 71000,
+  "flags": [],
+  "id": 774
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP 14 Core Ultra 5 15th Gen, 8GB RAM, 512GB SSD, 14\"",
+  "price": 100000,
+  "flags": [],
+  "id": 775
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP 15 Core i3-1315U, 8GB RAM, 256GB SSD, 15.6\" Touch, Windows 11",
+  "price": 70000,
+  "flags": [
+   "confirm"
+  ],
+  "id": 776
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP 15 Core i5-120U, 8GB RAM, 512GB SSD, DOS, 15.6\", Silver",
+  "price": 86000,
+  "flags": [],
+  "id": 777
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP 15 Core Ultra 5-1334U, 8GB RAM, 512GB SSD, DOS, 15.6\" Touch, Silver",
+  "price": 93000,
+  "flags": [],
+  "id": 778
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP 15 Core i7 13th Gen, 8GB RAM, 512GB SSD",
+  "price": 96000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP 15 Core 7 15th Gen, 16GB RAM, 512GB SSD, DOS, 15.6\" Touch",
+  "price": 113000,
+  "flags": [],
+  "id": 781
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP 14 AI Core Ultra 7 15th Gen, 8GB RAM, 512GB SSD, DOS, 14\"",
+  "price": 117000,
+  "flags": [],
+  "id": 782
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP 240 G10 Core i5 11th Gen, 8GB RAM, 512GB SSD",
+  "price": 83000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP OmniBook 3 Core 3 15th Gen, 8GB RAM, 256GB SSD, 14\" 2K",
+  "price": 72500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP OmniBook X Flip 14-fm0013dx 2-in-1, Ultra 5 226V, 16GB RAM, 512GB SSD, 14\" (1-year warranty)",
+  "price": 122000,
+  "flags": [],
+  "id": 783
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP OmniBook 5 Flip 14-FP0023DX x360, Core 7 150U, 16GB RAM, 512GB SSD, Touchscreen, Windows 11 Home",
+  "price": 143000,
+  "flags": [],
+  "id": 784
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP OmniBook X Flip 14-fm0047nr, Core Ultra 7 256V, 16GB RAM, 512GB SSD, Touchscreen, Stylus Pen",
+  "price": 161000,
+  "flags": [],
+  "id": 785
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP OmniBook X Flip 2-in-1 14-KB0023, Ultra 7 355, 16GB RAM, 1TB SSD (1-year warranty)",
+  "price": 163000,
+  "flags": [],
+  "id": 787
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP OmniBook X Flip 16-as0023dx, Core Ultra 7 256V, 16GB RAM, 1TB SSD",
+  "price": 136000,
+  "flags": [],
+  "id": 788
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP OmniBook X Flip 14-kp0023dx, Core Ultra 7 355, 24GB RAM, 512GB SSD, 14\" Touchscreen, Windows 11",
+  "price": 163000,
+  "flags": [
+   "confirm"
+  ],
+  "id": 789
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP OmniBook 7 17\" AI, Ultra 7 15th Gen, 32GB RAM, 1TB SSD, RTX 4050 6GB, Touchscreen",
+  "price": 243000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP ProBook 440 G11 Core Ultra 5 15th Gen, 8GB RAM, 512GB SSD, 14\"",
+  "price": 116000,
+  "flags": [
+   "confirm"
+  ],
+  "id": 793
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP ProBook 440 G11 Core Ultra 5 125U, 16GB RAM, 512GB SSD, 14\", DOS, Black",
+  "price": 126000,
+  "flags": [],
+  "id": 794
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP ProBook 4 G1i Ultra 5, 16GB RAM, 512GB SSD, DOS, 14\"",
+  "price": 138000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP ProBook 4 G1i Ultra 7, 16GB RAM, 512GB SSD, DOS, 14\"",
+  "price": 150000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP ProBook 440 G11 Core Ultra 7 155U, 16GB RAM, 512GB SSD, 14\"",
+  "price": 146000,
+  "flags": [],
+  "id": 796
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP ProBook 460 G11 Core Ultra 7-155U, 16GB DDR5, 512GB SSD (1-year warranty)",
+  "price": 134000,
+  "flags": [],
+  "id": 798
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP EliteBook 640 G11 Ultra 7 165U vPro, 16GB RAM, 512GB SSD, 14\" Touchscreen, Windows 11",
+  "price": 181000,
+  "flags": [],
+  "id": 800
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP EliteBook 6 G1i Ultra 7 265U vPro, 16GB RAM, 512GB SSD, 14\" WUXGA Touchscreen, Windows 11 Pro, Backlit (1-year warranty)",
+  "price": 183000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP EliteBook 840 G11 Ultra 7, 16GB RAM, 512GB SSD, Windows 11 Pro, 14\"",
+  "price": 203000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP EliteBook 8 G1i Ultra 7 255U, 16GB RAM, 512GB SSD, 14\", Windows 11 Pro",
+  "price": 243000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP EliteBook 1040 G11 Core Ultra 7-165H, 16GB RAM, 512GB SSD, Windows 11, Fingerprint, Backlit, 14\"",
+  "price": 223000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP EliteBook 1040 G11 Ultra 7 165H, 32GB DDR5, 1TB SSD, Windows 11 Pro, x360 Touch, 14\", Silver",
+  "price": 278000,
+  "flags": [
+   "confirm"
+  ],
+  "id": 801
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP Victus 15-FX2013DX, Core i5 13th Gen, 8GB RAM, 512GB SSD, RTX 3050 6GB",
+  "price": 120000,
+  "flags": [],
+  "id": 802
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP Victus 15-FA2243NW, Core i5-13420H, 16GB RAM, 512GB SSD, RTX 4050 6GB",
+  "price": 150000,
+  "flags": [],
+  "id": 803
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP Victus 15-FA2787NR, Core i7 13th Gen, 16GB RAM, 512GB SSD, RTX 5060 8GB",
+  "price": 186000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP HyperX Omen Core i7, 24GB RAM, 1TB SSD, RTX 5060 8GB, 16\"",
+  "price": 213000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP HyperX Omen 15 Ultra 7 155H, 16GB RAM, 1TB SSD, Windows 11, RTX 5060 8GB",
+  "price": 218000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "HP laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP Omen Slim 16-AN0119NR Ultra 9, 16GB RAM, 1TB SSD, RTX 5070 8GB",
+  "price": 288000,
+  "flags": [
+   "confirm"
+  ],
+  "id": null
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo IdeaPad Slim 3 Core i5 13th Gen, 16GB RAM, 512GB SSD, 15.6\"",
+  "price": 94000,
+  "flags": [
+   "confirm"
+  ],
+  "id": 766
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo IdeaPad Slim 3 Core i5 13th Gen, 16GB RAM, 512GB SSD, 14\"",
+  "price": 101000,
+  "flags": [],
+  "id": 813
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo IdeaPad Slim 3 Core i7 13th Gen, 16GB RAM, 512GB SSD, 14\"",
+  "price": 126000,
+  "flags": [],
+  "id": 815
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo V14 Gen 4 Core i7-13620H, 16GB RAM, 512GB SSD, 14\" FHD, Windows 11 Home, Black (1-year warranty)",
+  "price": 118000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo IdeaPad 5 Core i5, 16GB RAM, 512GB SSD, x360 Touch, Stylus Pen",
+  "price": 126000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo IdeaPad 14 2-in-1 x360 Core i7, 16GB RAM, 1TB SSD, Stylus Pen",
+  "price": 146000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo ThinkBook 14 Core Ultra 5-225U, 8GB RAM, 512GB SSD, DOS, 14\" (with bag)",
+  "price": 123000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo ThinkBook 14 G8 IAL Core Ultra 9 185H, 16GB RAM, 512GB SSD, 14\", Arctic Grey (1-year warranty)",
+  "price": 163000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo ThinkPad T14 G6 Ultra 5 226V, 16GB DDR5, 512GB SSD, 14\", No OS",
+  "price": 173000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo ThinkPad T14 Gen 5 Core Ultra 7-165U, 16GB RAM, 512GB SSD",
+  "price": 190000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo ThinkPad E14 Gen 7 Ultra 7 15th Gen, 16GB RAM, 512GB SSD, 14\"",
+  "price": 161000,
+  "flags": [],
+  "id": 817
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo ThinkPad X1 Carbon Gen 12 Core Ultra 7, 16GB RAM, 512GB SSD, 14\" 2.8K OLED, Windows 11 Pro",
+  "price": 206000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo ThinkPad X1 Carbon Gen 12 Ultra 7 155U, 16GB RAM, 2TB SSD, 14\" Touchscreen, Backlit, Windows 11 Pro",
+  "price": 238000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo Yoga 7 2-in-1 83JT0047US Ultra 7 256V, 16GB RAM, 512GB SSD, Windows 11, Touchscreen, 16\"",
+  "price": 153000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo Yoga 7 2-in-1 14IPH11 x360 Ultra 7 335, 24GB RAM, 512GB SSD, 14\" Touchscreen, Windows 11 Home",
+  "price": 210000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Lenovo laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo Yoga Pro 9 16IAH10 Ultra 9, 32GB RAM, 1TB SSD, Windows 11 Home, RTX 5060 8GB, Black (3-year warranty)",
+  "price": 320000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Dell and Microsoft laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Dell XPS 13 DX13260 Core 5, 8GB RAM, 512GB SSD, 13\" Touchscreen, Windows 11",
+  "price": 107000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Dell and Microsoft laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Dell Pro 14 PC14250 Core 5 120U, 8GB RAM, 512GB SSD, 14\", Ubuntu, Platinum, Fingerprint (1-year warranty)",
+  "price": 148000,
+  "flags": [],
+  "id": 824
+ },
+ {
+  "section": "Dell and Microsoft laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Dell Pro 14 PC14250 Core 7 150U, 16GB RAM, 512GB SSD, 14\", Ubuntu, Platinum, Fingerprint (1-year warranty)",
+  "price": 188000,
+  "flags": [],
+  "id": 825
+ },
+ {
+  "section": "Dell and Microsoft laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Dell Latitude 7450 2-in-1 x360 Ultra 7 155U, 16GB RAM, 512GB SSD, 14\" FHD+ Touchscreen, Windows 11 Pro, Grey",
+  "price": 183000,
+  "flags": [],
+  "id": 826
+ },
+ {
+  "section": "Dell and Microsoft laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Dell 14 Plus 2-in-1 DB04250 x360 Ultra 7 256V, 16GB RAM, 1TB SSD, 14\" FHD+ Touchscreen, Windows 11 Home, Ice Blue (1-year warranty)",
+  "price": 163000,
+  "flags": [
+   "confirm"
+  ],
+  "id": 827
+ },
+ {
+  "section": "Dell and Microsoft laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Dell 14 Plus 2-in-1 DB04250 x360 Ultra 9 288V, 32GB RAM, 1TB SSD, 14\" FHD+ Touchscreen, Windows 11 Home, Grey (1-year warranty)",
+  "price": 203000,
+  "flags": [],
+  "id": 828
+ },
+ {
+  "section": "Dell and Microsoft laptops",
+  "cat": 21,
+  "cond": "new",
+  "name": "Microsoft Surface Laptop 13 1st Edition (Copilot+), Snapdragon X Plus 8-Core, 16GB RAM, 512GB SSD, 13\", Windows 11 Home, Ocean Blue (1-year warranty)",
+  "price": 155000,
+  "flags": [],
+  "id": 831
+ },
+ {
+  "section": "Apple",
+  "cat": 21,
+  "cond": "new",
+  "name": "MacBook Neo 8GB RAM, 256GB SSD",
+  "price": 112000,
+  "flags": [],
+  "id": 610
+ },
+ {
+  "section": "Apple",
+  "cat": 21,
+  "cond": "new",
+  "name": "MacBook Neo 8GB RAM, 512GB SSD",
+  "price": 126000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Apple",
+  "cat": 21,
+  "cond": "new",
+  "name": "MacBook Air M2 15\", 8GB RAM, 256GB SSD, Space Grey",
+  "price": 168000,
+  "flags": [],
+  "id": 835
+ },
+ {
+  "section": "Apple",
+  "cat": 21,
+  "cond": "new",
+  "name": "MacBook Air M2 15.3\", 8GB RAM, 512GB SSD",
+  "price": 205500,
+  "flags": [],
+  "id": 836
+ },
+ {
+  "section": "Apple",
+  "cat": 21,
+  "cond": "new",
+  "name": "MacBook Air M5 13.6\", 16GB RAM, 512GB SSD",
+  "price": 220000,
+  "flags": [],
+  "id": 839
+ },
+ {
+  "section": "Apple",
+  "cat": 21,
+  "cond": "new",
+  "name": "MacBook Pro M5 14.2\", 10-Core CPU, 10-Core GPU, 16GB RAM, 1TB SSD",
+  "price": 300000,
+  "flags": [],
+  "id": 840
+ },
+ {
+  "section": "Apple",
+  "cat": 21,
+  "cond": "new",
+  "name": "MacBook Pro M5 Pro 14.2\", 24GB RAM, 1TB SSD, Space Black",
+  "price": 340000,
+  "flags": [],
+  "id": 841
+ },
+ {
+  "section": "Apple",
+  "cat": 21,
+  "cond": "new",
+  "name": "MacBook Pro M5 Pro 14.2\", 15-Core CPU, 16-Core GPU, 24GB RAM, 1TB SSD",
+  "price": 365000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Apple",
+  "cat": 21,
+  "cond": "new",
+  "name": "Apple iMac M3 24\" 4.5K Retina, 8-Core CPU, 10-Core GPU, 8GB RAM, 256GB SSD, Blue",
+  "price": 215000,
+  "flags": [],
+  "id": 842
+ },
+ {
+  "section": "Apple",
+  "cat": 21,
+  "cond": "new",
+  "name": "Apple iMac M4 24\", 10-Core CPU, 10-Core GPU, 16GB RAM, 512GB SSD",
+  "price": 295000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-one computers (new)",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP All-in-One Core Ultra 5 15th Gen, 8GB RAM, 512GB SSD, Touchscreen",
+  "price": 126000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-one computers (new)",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP All-in-One Core Ultra 5 15th Gen, 8GB RAM, 512GB SSD, 24\" Non-Touch",
+  "price": 123000,
+  "flags": [],
+  "id": 844
+ },
+ {
+  "section": "All-in-one computers (new)",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP All-in-One Core Ultra 7 15th Gen, 16GB RAM, 512GB SSD, 24\" Non-Touch",
+  "price": 148000,
+  "flags": [],
+  "id": 845
+ },
+ {
+  "section": "All-in-one computers (new)",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP All-in-One Core i7, 16GB RAM, 512GB SSD, 24\" Non-Touch, White",
+  "price": 146000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-one computers (new)",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP All-in-One Core i7 13th Gen, 16GB RAM, 512GB SSD, 24\" Touchscreen",
+  "price": 153000,
+  "flags": [],
+  "id": 846
+ },
+ {
+  "section": "All-in-one computers (new)",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP 27 All-in-One Core i7 13th Gen, 16GB RAM, 512GB SSD, 27\" Non-Touch",
+  "price": 153000,
+  "flags": [],
+  "id": 847
+ },
+ {
+  "section": "All-in-one computers (new)",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP 27 All-in-One Core i7 13th Gen, 16GB RAM, 512GB SSD, 27\" Touchscreen",
+  "price": 158000,
+  "flags": [],
+  "id": 848
+ },
+ {
+  "section": "All-in-one computers (new)",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP 27 All-in-One Core i7 13th Gen, 16GB RAM, 1TB SSD, 27\" Touchscreen",
+  "price": 174000,
+  "flags": [],
+  "id": 849
+ },
+ {
+  "section": "All-in-one computers (new)",
+  "cat": 21,
+  "cond": "new",
+  "name": "HP ProOne 240 G10 All-in-One Core i7-1355U, 16GB RAM, 512GB SSD, 23.8\" FHD, White",
+  "price": 143000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-one computers (new)",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo IdeaCentre AIO Core i5 13th Gen, 8GB RAM, 512GB SSD, 24\"",
+  "price": 113000,
+  "flags": [],
+  "id": 850
+ },
+ {
+  "section": "All-in-one computers (new)",
+  "cat": 21,
+  "cond": "new",
+  "name": "Lenovo IdeaCentre AIO Ultra 7 15th Gen, 16GB RAM, 512GB SSD, 27\"",
+  "price": 140000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "HP 903XL Colour Original Ink Cartridge",
+  "price": 4400,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "HP 903XL Black Original Ink Cartridge",
+  "price": 7000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "HP 652 Colour Original Ink Cartridge",
+  "price": 3000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "HP 652 Black Original Ink Cartridge",
+  "price": 3400,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "HP 651 Colour Original Ink Cartridge",
+  "price": 4000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "HP 651 Black Original Ink Cartridge",
+  "price": 4400,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "HP 650 Colour Original Ink Cartridge",
+  "price": 2900,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "HP 650 Black Original Ink Cartridge",
+  "price": 3000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Epson 108 Black Original Ink Cartridge",
+  "price": 2900,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Epson 108 Colour Original Ink Cartridge",
+  "price": 2800,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Epson 110 Black Original Ink Cartridge",
+  "price": 3800,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Epson T664 Black Original Ink Cartridge",
+  "price": 1550,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Epson T664 Colour Original Ink Cartridge",
+  "price": 1650,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Epson 103 Black Original Ink Cartridge",
+  "price": 2000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Epson 103 Colour Original Ink Cartridge",
+  "price": 1900,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Epson 101 Black Original Ink Cartridge",
+  "price": 3000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Epson 101 Colour Original Ink Cartridge",
+  "price": 2200,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Epson 112 Black Original Ink Cartridge",
+  "price": 3500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Epson 112 Colour Original Ink Cartridge",
+  "price": 3200,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Canon 41 Colour Original Ink Cartridge",
+  "price": 2300,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Canon 41 Black Original Ink Cartridge",
+  "price": 2500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Canon PG-490 Black Original Ink Cartridge",
+  "price": 2200,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Canon PG-490 Colour Original Ink Cartridge",
+  "price": 2100,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Canon PG-445 Black Original Ink Cartridge",
+  "price": 2500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Printer inks",
+  "cat": 26,
+  "cond": "new",
+  "name": "Canon CL-446 Colour Original Ink Cartridge",
+  "price": 2600,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Storage",
+  "cat": 23,
+  "cond": "new",
+  "name": "SanDisk Ultra Flair USB 3.0 Flash Disk 64GB",
+  "price": 3100,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Storage",
+  "cat": 23,
+  "cond": "new",
+  "name": "SanDisk Cruzer Glide USB 3.0 Flash Disk 128GB",
+  "price": 3300,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Storage",
+  "cat": 23,
+  "cond": "new",
+  "name": "SanDisk Ultra microSD Camera Card 64GB",
+  "price": 3300,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Storage",
+  "cat": 23,
+  "cond": "new",
+  "name": "SanDisk Ultra microSD Camera Card 128GB",
+  "price": 3800,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Headsets",
+  "cat": 28,
+  "cond": "new",
+  "name": "Logitech H540 USB Headset",
+  "price": 5800,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Headsets",
+  "cat": 28,
+  "cond": "new",
+  "name": "Logitech H340 USB Headset",
+  "price": 4500,
+  "flags": [],
+  "id": 938
+ },
+ {
+  "section": "Headsets",
+  "cat": 28,
+  "cond": "new",
+  "name": "Logitech H111 Headset",
+  "price": 2700,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Headsets",
+  "cat": 28,
+  "cond": "new",
+  "name": "HP Conference Headset",
+  "price": 2500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Headsets",
+  "cat": 28,
+  "cond": "new",
+  "name": "iSmart Wireless Headset",
+  "price": 3500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Keyboards",
+  "cat": 23,
+  "cond": "new",
+  "name": "Xstrike Me GK-989A Gaming Keyboard",
+  "price": 3900,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Keyboards",
+  "cat": 23,
+  "cond": "new",
+  "name": "5-in-1 Mobile Game Combo Pack",
+  "price": 3900,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Keyboards",
+  "cat": 23,
+  "cond": "new",
+  "name": "HP CS500 Keyboard",
+  "price": 3900,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Keyboards",
+  "cat": 23,
+  "cond": "new",
+  "name": "B033 Folding Bluetooth Keyboard with Touchpad",
+  "price": 4500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Keyboards",
+  "cat": 23,
+  "cond": "new",
+  "name": "ONIKUMA 5-in-1 Mechanical Keyboard",
+  "price": 4900,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Keyboards",
+  "cat": 23,
+  "cond": "new",
+  "name": "Logitech K400 Wireless Touch Keyboard",
+  "price": 5500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Keyboards",
+  "cat": 23,
+  "cond": "new",
+  "name": "MEETION MK12 Mechanical Keyboard",
+  "price": 6500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Apple accessories",
+  "cat": 23,
+  "cond": "new",
+  "name": "Apple Magic Keyboard 2 (Short)",
+  "price": 7000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Apple accessories",
+  "cat": 23,
+  "cond": "new",
+  "name": "Apple Magic Keyboard 2 (Long, with Numeric Keypad)",
+  "price": 8500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Apple accessories",
+  "cat": 23,
+  "cond": "new",
+  "name": "Apple Magic Keyboard 3 (Short) with Touch ID",
+  "price": 9500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Apple accessories",
+  "cat": 23,
+  "cond": "new",
+  "name": "Apple Magic Mouse 3 USB-C",
+  "price": 12000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Apple accessories",
+  "cat": 23,
+  "cond": "new",
+  "name": "Apple Magic Mouse 2 Lightning",
+  "price": 7000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mice",
+  "cat": 23,
+  "cond": "new",
+  "name": "HP Wireless Rechargeable Mouse",
+  "price": 800,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mice",
+  "cat": 23,
+  "cond": "new",
+  "name": "Dell MS116 Wired Mouse",
+  "price": 800,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mice",
+  "cat": 23,
+  "cond": "new",
+  "name": "HP M160 Wired Gaming Mouse",
+  "price": 1200,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mice",
+  "cat": 23,
+  "cond": "new",
+  "name": "Lenovo M120 Pro Wired Mouse",
+  "price": 1500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mice",
+  "cat": 23,
+  "cond": "new",
+  "name": "HP S4000 Wireless Mouse",
+  "price": 1500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mice",
+  "cat": 23,
+  "cond": "new",
+  "name": "Lenovo 300 Wireless Mouse",
+  "price": 2000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mice",
+  "cat": 23,
+  "cond": "new",
+  "name": "Logitech M171 Wireless Mouse",
+  "price": 2500,
+  "flags": [],
+  "id": 935
+ },
+ {
+  "section": "Mice",
+  "cat": 23,
+  "cond": "new",
+  "name": "Logitech M185 Wireless Mouse",
+  "price": 2500,
+  "flags": [],
+  "id": 936
+ },
+ {
+  "section": "Mice",
+  "cat": 23,
+  "cond": "new",
+  "name": "Logitech Pebble M350s Silent Mouse",
+  "price": 4000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mice",
+  "cat": 23,
+  "cond": "new",
+  "name": "Logitech MX Master Mouse, White",
+  "price": 19000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mice",
+  "cat": 23,
+  "cond": "new",
+  "name": "Logitech M196 Bluetooth Mouse",
+  "price": 2500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Lenovo M700q Core i5 6th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 21500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Dell OptiPlex 3050 Core i5 7th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 22000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Dell OptiPlex 7050 Core i5, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 22000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "HP ProDesk 600 G2 Core i5 6th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 22500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "HP EliteDesk 800 G2 Core i5 6th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 22500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "HP EliteDesk 800 G3 Core i5 7th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 23500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Lenovo M910q Core i7 6th Gen, 8GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 24000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "HP EliteDesk 800 G2 Core i7 6th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 24000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "HP ProDesk 600 G4 Core i5 8th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 24500,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Lenovo ThinkCentre M920q Tiny Core i7 8th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 34000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "HP ProDesk 600 G6 Mini Core i5 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 42000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Dell OptiPlex 5090 Micro Core i5 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 42000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "HP Elite Mini 800 G6 Core i5 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 42000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "HP Elite Mini 800 G6 Core i7 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 49000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Mini desktop PCs (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Dell OptiPlex 7090 Micro Core i7 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)",
+  "price": 49000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-ones (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "HP EliteOne 800 G4 Core i5 8th Gen, 8GB RAM, 256GB SSD, 24\" Non-Touch All-in-One (Ex-UK)",
+  "price": 56000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-ones (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Dell OptiPlex 7480 Core i5 10th Gen, 8GB RAM, 256GB SSD, 24\" Non-Touch All-in-One (Ex-UK)",
+  "price": 62000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-ones (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Lenovo ThinkCentre M920z Core i5 8th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)",
+  "price": 62000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-ones (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Dell OptiPlex 7460 Core i5 8th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)",
+  "price": 62000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-ones (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "HP ProOne 600 G5 Core i5 9th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)",
+  "price": 65000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-ones (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Dell OptiPlex 7490 Core i5 10th Gen, 8GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK)",
+  "price": 66999,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-ones (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Dell OptiPlex 7480 Core i5 10th Gen, 8GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK)",
+  "price": 66999,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-ones (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "HP ProOne 600 G6 Core i5 10th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)",
+  "price": 69000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-ones (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "HP EliteOne 800 G6 Core i5 10th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)",
+  "price": 72000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "All-in-ones (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Dell OptiPlex 5490 Core i7 10th Gen, 16GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK)",
+  "price": 75000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Workstations (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Lenovo ThinkPad P52s Core i7 8th Gen, 16GB RAM, 512GB SSD, NVIDIA P500 2GB (Ex-UK)",
+  "price": 51999,
+  "flags": [],
+  "id": 1055
+ },
+ {
+  "section": "Workstations (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Lenovo ThinkPad P50 Xeon E3-1505M 6th Gen, 8GB RAM, 256GB SSD, NVIDIA M2000M 4GB (Ex-UK)",
+  "price": 50000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Workstations (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Lenovo ThinkPad P15v Core i7 10th Gen, 8GB RAM, 256GB SSD, NVIDIA P620 4GB (Ex-UK)",
+  "price": 57000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Workstations (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Lenovo ThinkPad T16 Gen 1 Ryzen 5 Pro 6650U, 16GB RAM, 256GB SSD (Ex-UK)",
+  "price": 60000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Workstations (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Lenovo ThinkPad T16 Gen 2 Ryzen 5 Pro 7540U, 16GB RAM, 512GB SSD, Radeon 740M (Ex-UK)",
+  "price": 61999,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Workstations (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Lenovo ThinkPad P15v Core i7 12th Gen, 16GB RAM, 512GB SSD, NVIDIA T1200 4GB (Ex-UK)",
+  "price": 97000,
+  "flags": [],
+  "id": 1084
+ },
+ {
+  "section": "Workstations (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Lenovo ThinkPad X1 Extreme Core i7-13800H, 16GB RAM, 1TB SSD, Touchscreen, NVIDIA RTX 2000 8GB (Ex-UK)",
+  "price": 121000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Workstations (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Lenovo ThinkPad P16v Gen 1 Core i7-13800H, 16GB RAM, 512GB SSD, NVIDIA RTX A500 4GB (Ex-UK)",
+  "price": 167000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Workstations (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Lenovo ThinkPad P16v Gen 2 Ultra 7 165H, 16GB RAM, 512GB SSD, NVIDIA RTX 500 4GB (Ex-UK)",
+  "price": 181000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Workstations (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Dell Precision 7670 Core i7-12850HX, 64GB RAM, 512GB SSD, NVIDIA RTX A1000 4GB (Ex-UK)",
+  "price": 137000,
+  "flags": [],
+  "id": null
+ },
+ {
+  "section": "Workstations (ex-UK)",
+  "cat": 21,
+  "cond": "used",
+  "name": "Dell Precision 5690 Ultra 7 165H, 32GB RAM, 512GB SSD, NVIDIA RTX A1000 6GB (Ex-UK)",
+  "price": 157000,
+  "flags": [],
+  "id": null
+ }
+]

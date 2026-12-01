@@ -86,7 +86,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "145";
+const VERSION = "148";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -489,7 +489,7 @@ function textFile(request, body, maxAge, type = "text/plain") {
 const MIN_SHARE_OF_LAST_GOOD = 0.8;
 const MIN_PRODUCTS_ABSOLUTE = 300; // the catalogue has had 600+ products since November 2026
 async function productList(ctx) {
-  const key = `${SITE}/__ecb/products/v7`;
+  const key = `${SITE}/__ecb/products/v8`;
   const hit = await caches.default.match(key);
   if (hit) return hit.json();
   let lastGood = null;
@@ -1139,6 +1139,11 @@ function ogImage() {
 // Account, cart, checkout, agent and rider pages: unchanged, but kept out of
 // search results.
 const PRIVATE = /^\/(user|vendor|rider|agent|cart|carts|checkout|wishlist|compare|login|register)(\/|$)/i;
+// Checkout address: no postal code (hidden, never required), and the city is
+// a free-text town box: the shop's city list only had Nairobi and its admin
+// "Create City" form fails, so customers in all 47 counties pick their county
+// (state) and type their town.
+const CHECKOUT_ADDRESS_JS = `(function(){function go(){document.querySelectorAll('input[name="customer_zip"],input[name="shipping_zip"]').forEach(function(i){i.required=false;var c=i.closest('[class*="col-"]')||i.parentNode;c.style.display='none'});var s=document.querySelector('select[name="customer_city"]');if(s&&!document.getElementById('ecb-town')){var i=document.createElement('input');i.type='text';i.name='customer_city';i.id='ecb-town';i.className='ecb-input';i.placeholder='Town (e.g. Thika, Eldoret, Kisumu)';i.required=true;i.autocomplete='address-level2';var n=s.nextElementSibling;if(n&&/nice-select/.test(n.className))n.style.display='none';s.removeAttribute('name');s.removeAttribute('required');s.style.display='none';s.parentNode.insertBefore(i,s);var l=s.closest('[class*="col-"]');var lab=l&&l.querySelector('label');if(lab)lab.textContent='Town'}var st=document.querySelector('label[for="customer_state"],label[for="state"]');if(st)st.textContent='County';var ss=document.querySelector('select[name="customer_state"]');if(ss&&!ss.__dd){ss.__dd=1;new MutationObserver(function(){var seen={};[].slice.call(ss.options).forEach(function(o){var k=o.textContent.trim();if(seen[k])o.remove();seen[k]=1});if(window.jQuery&&jQuery.fn.niceSelect)jQuery(ss).niceSelect('update')}).observe(ss,{childList:true})}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();`;
 const PAYSTACK_FIRST_JS = `(function(){function go(){var opts=[].slice.call(document.querySelectorAll('.ecb-payment-option,[data-form]'));var ps=opts.filter(function(el){return /paystack/i.test((el.getAttribute('data-form')||'')+' '+el.textContent);})[0];if(!ps)return;var parent=ps.parentNode;if(parent&&parent.firstElementChild!==ps)parent.insertBefore(ps,parent.firstElementChild);if(!/selected|active/.test(ps.className)){ps.click();}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();`;
 
 async function privatePage(request, url) {
@@ -1183,7 +1188,7 @@ async function privatePage(request, url) {
         element(e) {
           e.prepend(NOTICE_HTML, { html: true });
           e.append(PREDICTIVE_TAG, { html: true });
-          if (/^\/checkout(\/|$)/.test(url.pathname)) e.append(`<script>${PAYSTACK_FIRST_JS}</script>`, { html: true });
+          if (/^\/checkout(\/|$)/.test(url.pathname)) e.append(`<script>${PAYSTACK_FIRST_JS}${CHECKOUT_ADDRESS_JS}</script>`, { html: true });
         },
       })
       // No cash on delivery.
@@ -1433,9 +1438,23 @@ const PAGE_REDIRECTS = {
   "/learn/windows-11-home-vs-pro-and-reset-guide": "/learn/windows-11-home-vs-pro",
 };
 
+// Category addresses in their canonical spelling (the shop answers any
+// capitalisation, and each copy declared itself canonical: Google's
+// "Duplicate without user-selected canonical").
+const CATEGORY_CASE = (() => {
+  const m = {};
+  for (const [slug] of CATEGORIES) m[`/category/${slug}`.toLowerCase()] = `/category/${slug}`;
+  for (const list of Object.values(SUBCATEGORIES)) for (const [href] of list) m[href.toLowerCase()] = href;
+  return m;
+})();
+
 export function finalUrl(url) {
   let path = url.pathname;
+  // /index.php/<page> is a full copy of <page>.
+  if (/^\/index\.php\//i.test(path)) path = path.slice(10) || "/";
   if (path.length > 1 && path.endsWith("/") && !path.startsWith("/admin")) path = path.replace(/\/+$/, "") || "/";
+  if (/^\/category\//i.test(path) && CATEGORY_CASE[path.toLowerCase()]) path = CATEGORY_CASE[path.toLowerCase()];
+  if (/^\/item\//i.test(path) && !path.startsWith("/item/")) path = "/item/" + path.slice(6);
   if (PAGE_REDIRECTS[path]) path = PAGE_REDIRECTS[path];
   if (path.startsWith("/item/")) {
     const to = liveSlugFor(path.slice(6));

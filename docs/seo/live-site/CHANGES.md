@@ -1509,3 +1509,23 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   "phone under 100k" (dropdown and results page).
 - Search pages for visitors without a session use the edge page cache.
 - Worker VERSION 145.
+
+## 2026-12-01: product batch, checkout counties, duplicate URLs
+- Product list of 1 Dec (docs/geniuscart/product-batch-2026-12-01.json):
+  64 existing products repriced, 132 added (monitor arms, new HP/Lenovo/
+  Dell/Apple laptops and all-in-ones, Samsung watches, inks, storage,
+  headsets, keyboards, mice, Apple accessories, ex-UK mini PCs, all-in-ones
+  and workstations). New products carry a labelled "photo coming soon"
+  card until real photos are uploaded. Verified live: 64/64 prices, 132/132
+  products. 19 addresses changed on save: added to SLUG_RENAMES (301s),
+  all verified. Product list cache v8.
+- Desktops filed under Laptops (all-in-ones, iMacs, mini PCs) are excluded
+  from laptop guides and the laptop price study (DESKTOP_SLUG in pseo.js).
+- Checkout: all 47 counties added as states in the admin; the city field is
+  a free-text Town box (the shop's city list had only Nairobi and its
+  "Create City" form fails server-side); postal code fields hidden; a
+  duplicate Murang'a state (id 79, deactivated) is filtered out.
+- Duplicate URLs (Search Console "Duplicate without user-selected
+  canonical"): /index.php/<page> and any-case category addresses now 301 to
+  the canonical address; /ITEM/... to /item/....
+- Worker VERSION 148.

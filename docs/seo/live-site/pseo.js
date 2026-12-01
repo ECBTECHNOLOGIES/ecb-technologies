@@ -372,9 +372,12 @@ export const PLAYBOOK_SKIPS = [
 
 // ---------- building ----------
 
+// Desktops the shop files under Laptops (all-in-ones, iMacs, mini PCs) are
+// not laptops: kept out of every laptop guide, list and price statistic.
+export const DESKTOP_SLUG = /(^|-)(all-in-one|aio|imac|ideacentre|optiplex|elitedesk|prodesk|eliteone|proone|elite-mini|mini-desktop|desktop|m700q|m910q|m920q|m920z|tiny)(-|$)/;
 function laptopsOf(products) {
   return cleanRows(products)
-    .filter((p) => CATEGORY_OF[p.slug] !== undefined && CATEGORIES[CATEGORY_OF[p.slug]][0] === "laptops")
+    .filter((p) => CATEGORY_OF[p.slug] !== undefined && CATEGORIES[CATEGORY_OF[p.slug]][0] === "laptops" && !DESKTOP_SLUG.test(p.slug))
     .map((p) => {
       const sp = specsOf(p.slug);
       return { ...p, sp, score: score(sp), short: shortName(p.name) };

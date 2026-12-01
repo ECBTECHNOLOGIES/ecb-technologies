@@ -109,7 +109,8 @@ export const LAPTOP_BANDS = [
 ];
 
 export function computeLaptopStudy(products) {
-  const rows = cleanRows(products).filter((p) => CATEGORY_OF[p.slug] !== undefined && CATEGORIES[CATEGORY_OF[p.slug]][0] === "laptops");
+  // Laptops only: all-in-ones, iMacs and mini PCs filed under Laptops are left out.
+  const rows = cleanRows(products).filter((p) => CATEGORY_OF[p.slug] !== undefined && CATEGORIES[CATEGORY_OF[p.slug]][0] === "laptops" && !/(^|-)(all-in-one|aio|imac|ideacentre|optiplex|elitedesk|prodesk|eliteone|proone|elite-mini|mini-desktop|desktop|m700q|m910q|m920q|m920z|tiny)(-|$)/.test(p.slug));
   const n = rows.length;
   const prices = rows.map((r) => r.price);
   const out = { id: "laptop-prices-kenya", n, findings: [], tables: [], faq: [] };
