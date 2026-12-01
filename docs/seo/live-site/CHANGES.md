@@ -1565,3 +1565,16 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   inks and storage, generic brands (North Bayou, DYL, Zeno, iSmart, Xstrike,
   ONIKUMA, MEETION), Lenovo IdeaCentre AIO 27", M120 Pro, 300 mouse,
   X1 Extreme i7-13800H, Logitech H540. Product list cache v10, VERSION 155.
+
+## 2026-12-01: photos batch 2, image SEO, home order and brands
+- Open Icecat (photos licensed to online shops) by part number: HP 650/651/
+  652/903XL, Epson 101/103/107/110/112/T664, Canon PG-445/CL-446/PG-40/
+  CL-41/GI-490 inks, Dell MS116 and Lenovo 300 mice: 27 products, up to 6
+  photos each. 69 products remain on the placeholder card.
+- Image SEO: gallery photos carry "<product name> – photo N" alt text (was
+  "Gallery image"); Product JSON-LD already lists every photo.
+- Home order: hero, categories, Shop by Brand, then the poster carousel and
+  "New in the market" (the new rows had pushed the categories down).
+- Shop by Brand is built from stock: HP, Lenovo, Samsung, Apple, Dell first,
+  then every other brand with products (TCL appears once TCL products are
+  listed). Product list cache v11, VERSION 158.

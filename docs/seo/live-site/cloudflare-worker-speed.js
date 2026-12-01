@@ -88,7 +88,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "155";
+const VERSION = "158";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -491,7 +491,7 @@ function textFile(request, body, maxAge, type = "text/plain") {
 const MIN_SHARE_OF_LAST_GOOD = 0.8;
 const MIN_PRODUCTS_ABSOLUTE = 300; // the catalogue has had 600+ products since November 2026
 async function productList(ctx) {
-  const key = `${SITE}/__ecb/products/v10`;
+  const key = `${SITE}/__ecb/products/v11`;
   const hit = await caches.default.match(key);
   if (hit) return hit.json();
   let lastGood = null;
@@ -1954,6 +1954,7 @@ async function rewriteText(res, url, extra) {
       const homeList = await productList(NOOP_CTX);
       hints.newArrivals = newArrivals(homeList);
       hints.posters = postersHtml(homeList);
+      hints.brandRow = brandRow(homeList);
     } catch {}
   }
   if (hints.seo.type === "product") {
@@ -2004,6 +2005,40 @@ const HERO_OFFERS = [
 ];
 const HERO_SLIDE_MS = 4000;
 
+// "Shop by Brand": the brands the shop actually stocks (owner's order first,
+// then by number of products), each linking to its search results.
+const BRANDS = [
+  ["HP", "#0096d6", /(^|-)hp(-|$)|omen|victus|elitebook|probook|zbook|omnibook|pavilion|envy|spectre/],
+  ["Lenovo", "#e8120f", /lenovo|thinkpad|ideapad|thinkbook|thinkcentre|yoga|legion|ideacentre/],
+  ["Samsung", "#1428a0", /samsung|galaxy/],
+  ["Apple", "#1d1d1f", /apple|iphone|ipad|macbook|imac|airpods|magic-(keyboard|mouse)|watch-ultra-3/],
+  ["Dell", "#007db8", /(^|-)dell(-|$)|latitude|optiplex|precision|xps|inspiron|alienware/],
+  ["TCL", "#e4002b", /(^|-)tcl(-|$)/],
+  ["Microsoft", "#737373", /microsoft|surface/],
+  ["Google", "#4285f4", /google|pixel/],
+  ["Logitech", "#00a0dc", /logitech/],
+  ["Canon", "#cc0000", /canon/],
+  ["Epson", "#003399", /epson/],
+  ["Huawei", "#cf0a2c", /huawei/],
+  ["Xiaomi", "#ff6900", /xiaomi|redmi/],
+  ["LG", "#a50034", /(^|-)lg(-|$)/],
+  ["Hisense", "#00a3a0", /hisense/],
+  ["Sony", "#000000", /(^|-)sony(-|$)|playstation|ps5/],
+  ["JBL", "#ff5a00", /(^|-)jbl(-|$)/],
+  ["Oraimo", "#6aa630", /oraimo/],
+  ["ASUS", "#00539b", /(^|-)asus(-|$)|zenbook|vivobook|(^|-)rog(-|$)|(^|-)tuf(-|$)/],
+  ["Acer", "#83b81a", /(^|-)acer(-|$)|aspire|nitro|predator/],
+  ["MSI", "#d40000", /(^|-)msi(-|$)/],
+  ["SanDisk", "#e1251b", /sandisk/],
+  ["DJI", "#222222", /(^|-)dji(-|$)|osmo/],
+  ["North Bayou", "#333333", /north-bayou/],
+];
+function brandRow(list) {
+  const rows = BRANDS.map(([name, color, re], i) => ({ name, color, i, n: list.filter((p) => re.test(p.slug)).length })).filter((b) => b.n > 0);
+  rows.sort((a, b) => (a.i < 6 || b.i < 6 ? a.i - b.i : b.n - a.n));
+  return rows.map((b) => `<a href="${SITE}/category?search=${encodeURIComponent(b.name.toLowerCase())}" class="ecb-brand-logo" title="${b.name} (${b.n} product${b.n === 1 ? "" : "s"})"><span class="ecb-brand-text" style="display:flex;color:${b.color};">${b.name}</span></a>`).join("");
+}
+
 // "New in the market" row on the home page: current-generation models only
 // (no ex-UK), newest listings first, mixed across phones, laptops, watches
 // and Apple so the row shows variety.
@@ -2040,6 +2075,7 @@ function rewrite(response, url, bundle, hints) {
   let useSearch = false;
   let heroLabels = 0;
   let heroSlide = -1;
+  let galleryN = 0;
   const seen = new Set();
   const seo = hints.seo || { graph: [], type: "page" };
   const product = seo.product && seo.product.name ? seo.product : null;
@@ -2151,13 +2187,24 @@ function rewrite(response, url, bundle, hints) {
     })
     .on("div.ecb-hero-outer", {
       element(e) {
-        if (isHome && hints.newArrivals && hints.newArrivals.length >= 4) e.after(`<section id="new-arrivals" class="container" style="margin:28px auto 8px"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px"><h2 style="font-size:22px;font-weight:800;margin:0">New in the market</h2><a href="${SITE}/category?sort=date_desc" style="font-weight:700;color:#1565d8;white-space:nowrap">All new products &rsaquo;</a></div><div class="ecb-cat-grid ecb-new-grid">${resultCards(hints.newArrivals)}</div></section><style>.ecb-new-grid{grid-template-columns:repeat(6,1fr)}@media(max-width:1199px){.ecb-new-grid{grid-template-columns:repeat(4,1fr)}}@media(max-width:767px){.ecb-new-grid{grid-template-columns:repeat(2,1fr)}}</style>`, { html: true });
-        // e.after() puts each insert right after the hero: posters last = first on the page.
-        if (isHome && hints.posters) e.after(hints.posters, { html: true });
         // With the skin, the home goes straight from the hero to the categories;
         // the H1 moves into the first slide's label instead.
         // The owner wants the original homepage: no extra intro block. The
         // H1 is the first hero slide's own heading (see .ecb-hero-title).
+      },
+    })
+    // Home: categories and brands stay right under the hero; the poster
+    // carousel and the new-arrivals row follow the brands.
+    .on("section.ecb-brands-section", {
+      element(e) {
+        if (isHome && hints.newArrivals && hints.newArrivals.length >= 4) e.after(`<section id="new-arrivals" class="container" style="margin:28px auto 8px"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px"><h2 style="font-size:22px;font-weight:800;margin:0">New in the market</h2><a href="${SITE}/category?sort=date_desc" style="font-weight:700;color:#1565d8;white-space:nowrap">All new products &rsaquo;</a></div><div class="ecb-cat-grid ecb-new-grid">${resultCards(hints.newArrivals)}</div></section><style>.ecb-new-grid{grid-template-columns:repeat(6,1fr)}@media(max-width:1199px){.ecb-new-grid{grid-template-columns:repeat(4,1fr)}}@media(max-width:767px){.ecb-new-grid{grid-template-columns:repeat(2,1fr)}}</style>`, { html: true });
+        // e.after() puts each insert right after the hero: posters last = first after the brands.
+        if (isHome && hints.posters) e.after(hints.posters, { html: true });
+      },
+    })
+    .on("#brandsRow", {
+      element(e) {
+        if (isHome && hints.brandRow) e.setInnerContent(hints.brandRow, { html: true });
       },
     })
     .on("section.gs-breadcrumb-section", {
@@ -2602,6 +2649,16 @@ function rewrite(response, url, bundle, hints) {
     .on(".ecb-cat-pagination", {
       element(e) {
         if (useSearch) e.remove();
+      },
+    })
+    // Image SEO: gallery photos get a descriptive alt (product name and photo
+    // number) instead of the theme's "Gallery image".
+    .on('img[src*="/assets/images/galleries/"]', {
+      element(e) {
+        if (!product) return;
+        galleryN++;
+        const name = String(product.name).replace(/\s+/g, " ").trim();
+        e.setAttribute("alt", `${name} – photo ${galleryN + 1}`);
       },
     })
     .on("img#ecbMainImg", {
