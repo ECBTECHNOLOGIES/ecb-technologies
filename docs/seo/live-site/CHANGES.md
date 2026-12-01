@@ -1540,3 +1540,16 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   newest first, mixed phones/laptops/Apple/watches (newArrivals()).
 - Product names with inch marks no longer show "&quot;" in search, the
   dropdown and the new row. Worker VERSION 150.
+
+## 2026-12-01: product photos (iPhone 18), poster carousel
+- iPhone 18 Pro / Pro Max (ids 1119-1126): Apple's official store photos
+  (apple.com; "Blue" = Apple's Glacier finish), main image plus 3 gallery
+  angles each, via the admin's own routes (/admin/products/upload/update,
+  /admin/gallery/store). One unnecessary re-save renamed 1126's address:
+  added to SLUG_RENAMES (301 verified). Product list cache v9.
+- Home "poster" carousel under the hero (posters.js, style of saruk.co.ke):
+  8 photographed new models with live price and address by product id,
+  peeking next card, arrows, dots, auto-slide every 4 s.
+- placeholders.js: the 132 products added on 1 Dec still show a "photo
+  coming soon" card; they are kept out of the home rows until real photos
+  are uploaded (remove ids as photos go in). Worker VERSION 154.

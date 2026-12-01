@@ -63,6 +63,8 @@ import { TERMS, TERMS_UPDATED } from "./terms.js";
 STATIC_PAGES["/terms"] = TERMS;
 import { CATEGORY_SEO } from "./keyword-map.js";
 import { specsOf, specLine, shortName, brandsComparison } from "./pseo.js";
+import { POSTERS, postersHtml } from "./posters.js";
+import { PLACEHOLDER_IDS } from "./placeholders.js";
 import { searchProducts, resultCards, searchInfo, infoBox, pagerHtml, SEARCH_PER_PAGE } from "./search.js";
 import { FAVICONS } from "./favicons.js";
 import { searchIndex, PREDICTIVE_JS, PREDICTIVE_CSS } from "./predictive.js";
@@ -86,7 +88,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "150";
+const VERSION = "154";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -489,7 +491,7 @@ function textFile(request, body, maxAge, type = "text/plain") {
 const MIN_SHARE_OF_LAST_GOOD = 0.8;
 const MIN_PRODUCTS_ABSOLUTE = 300; // the catalogue has had 600+ products since November 2026
 async function productList(ctx) {
-  const key = `${SITE}/__ecb/products/v8`;
+  const key = `${SITE}/__ecb/products/v9`;
   const hit = await caches.default.match(key);
   if (hit) return hit.json();
   let lastGood = null;
@@ -1949,7 +1951,9 @@ async function rewriteText(res, url, extra) {
   if (hints.seo.type === "category" && hints.seo.category && hints.seo.category.count === 0) hints.noindex = true;
   if (url.pathname === "/") {
     try {
-      hints.newArrivals = newArrivals(await productList(NOOP_CTX));
+      const homeList = await productList(NOOP_CTX);
+      hints.newArrivals = newArrivals(homeList);
+      hints.posters = postersHtml(homeList);
     } catch {}
   }
   if (hints.seo.type === "product") {
@@ -2005,7 +2009,7 @@ const HERO_SLIDE_MS = 4000;
 // and Apple so the row shows variety.
 const NEW_MODEL = /iphone-18|fold-8|watch-9|watch-ultra|macbook-(neo|pro-m5|air-m5|m5)|imac-m4|omnibook|-g1i-|thinkpad-t14-g6|x1-carbon-gen-12|yoga-pro-9|yoga-7|xps-13-dx|dell-14-plus|dell-pro-14|surface-laptop-13|rtx-50[67]0|hyperx|galaxy-s2[56]|pixel-1[01]/;
 function newArrivals(list) {
-  const pool = list.filter((p) => NEW_MODEL.test(p.slug) && !/ex-uk/.test(p.slug) && p.price > 0).sort((a, b) => (b.id || 0) - (a.id || 0));
+  const pool = list.filter((p) => NEW_MODEL.test(p.slug) && !/ex-uk/.test(p.slug) && p.price > 0 && !PLACEHOLDER_IDS.has(p.id)).sort((a, b) => (b.id || 0) - (a.id || 0));
   const group = (p) => (/iphone|fold|galaxy-s|pixel/.test(p.slug) ? "phone" : /watch/.test(p.slug) ? "watch" : /macbook|imac/.test(p.slug) ? "apple" : "laptop");
   const buckets = {};
   const seen = new Set();
@@ -2148,6 +2152,8 @@ function rewrite(response, url, bundle, hints) {
     .on("div.ecb-hero-outer", {
       element(e) {
         if (isHome && hints.newArrivals && hints.newArrivals.length >= 4) e.after(`<section id="new-arrivals" class="container" style="margin:28px auto 8px"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px"><h2 style="font-size:22px;font-weight:800;margin:0">New in the market</h2><a href="${SITE}/category?sort=date_desc" style="font-weight:700;color:#1565d8;white-space:nowrap">All new products &rsaquo;</a></div><div class="ecb-cat-grid ecb-new-grid">${resultCards(hints.newArrivals)}</div></section><style>.ecb-new-grid{grid-template-columns:repeat(6,1fr)}@media(max-width:1199px){.ecb-new-grid{grid-template-columns:repeat(4,1fr)}}@media(max-width:767px){.ecb-new-grid{grid-template-columns:repeat(2,1fr)}}</style>`, { html: true });
+        // e.after() puts each insert right after the hero: posters last = first on the page.
+        if (isHome && hints.posters) e.after(hints.posters, { html: true });
         // With the skin, the home goes straight from the hero to the categories;
         // the H1 moves into the first slide's label instead.
         // The owner wants the original homepage: no extra intro block. The
