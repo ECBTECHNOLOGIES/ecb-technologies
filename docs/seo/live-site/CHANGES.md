@@ -1553,3 +1553,15 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - placeholders.js: the 132 products added on 1 Dec still show a "photo
   coming soon" card; they are kept out of the home rows until real photos
   are uploaded (remove ids as photos go in). Worker VERSION 154.
+
+## 2026-12-01: official product photos (batch 1)
+- Official brand photos, main image plus gallery angles, uploaded through the
+  admin's own routes: Apple (8: MacBook Neo, MacBook Pro M5 Pro, iMac M4,
+  Magic Keyboards and Mice), Logitech (5), Dell XPS 13 DX13260, Lenovo (22,
+  from Lenovo PSREF incl. ex-UK ThinkCentre/ThinkPad models), on top of the
+  8 iPhone 18s. placeholders.js now lists the 96 still on the card.
+- Not reachable or not available: HP (hp.com refuses automated access),
+  older Dell OptiPlex/Precision (no longer on dell.com), Epson/Canon/SanDisk
+  inks and storage, generic brands (North Bayou, DYL, Zeno, iSmart, Xstrike,
+  ONIKUMA, MEETION), Lenovo IdeaCentre AIO 27", M120 Pro, 300 mouse,
+  X1 Extreme i7-13800H, Logitech H540. Product list cache v10, VERSION 155.
