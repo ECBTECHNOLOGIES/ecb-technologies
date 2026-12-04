@@ -1663,3 +1663,8 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   (`and not ip.src.asnum in {15169}`). Google's favicon fetcher is not a
   verified bot, so it was blocked and Google kept the old icon. Note: this
   also lets Google Cloud-hosted traffic past the country block.
+
+## 2026-12-04: site open to all countries
+- The "Kenya only" WAF custom rule is now disabled (not deleted), at the
+  owner's request. To restore it: Cloudflare → Security → WAF → Custom rules
+  → switch "Kenya only …" back on.
