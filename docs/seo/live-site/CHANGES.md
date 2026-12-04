@@ -1668,3 +1668,12 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - The "Kenya only" WAF custom rule is now disabled (not deleted), at the
   owner's request. To restore it: Cloudflare → Security → WAF → Custom rules
   → switch "Kenya only …" back on.
+
+## 2026-12-04: HP OmniBook 3 AI 14" replaces the OmniBook 5 Flip
+- New product 1306 "HP OmniBook 3 AI 14", Core 7, 16GB RAM, 512GB SSD,
+  Touchscreen (with bag)", KSh 148,000, brand new, on the "photo coming soon"
+  card (in `PLACEHOLDER_IDS`) until real photos are uploaded.
+- Both OmniBook 5 Flip listings (750, 784) deactivated; their addresses 301 to
+  the new product (`slug-renames.js`). 750 had been edited to the new laptop
+  first, but GeniusCart kept its old "omnibook-5-flip" address, so a fresh
+  product was created instead. Speed worker VERSION 171.
