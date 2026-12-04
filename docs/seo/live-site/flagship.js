@@ -64,7 +64,7 @@ export function studentFlagship(x) {
       {
         heading: "Before you pay: a 5-minute check",
         body: [
-          "- **Battery:** run `powercfg /batteryreport` and compare full-charge with design capacity (80%+ is good).",
+          "- **Battery:** run `powercfg /batteryreport` and compare full-charge with design capacity (70%+ is good).",
           "- **Windows 11:** Settings → System → About shows the processor; 8th gen or newer.",
           "- **Keyboard, screen and ports:** type every key, look at a white screen for dead pixels, try every USB port.",
           "- **BIOS:** no supervisor password at startup.",

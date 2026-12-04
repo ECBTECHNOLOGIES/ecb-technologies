@@ -84,7 +84,7 @@ const STORE = {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
       opens: "09:00",
-      closes: "19:00",
+      closes: "18:00",
     },
   ],
   areaServed: { "@type": "Country", name: "Kenya" },
@@ -323,10 +323,10 @@ export function waOrderButton(p, canonical) {
 }
 
 // On phones: a tap-to-call button above the WhatsApp button, and outside
-// opening hours (Mon–Sat 9am–7pm, Nairobi time) a small note so nobody waits
+// opening hours (Mon–Sat 9am–6pm, Nairobi time) a small note so nobody waits
 // for a call that won't be answered. Fixed position, so no layout shift.
 const PHONE_ICON = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>';
-const AFTER_HOURS_JS = `(function(){try{var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Nairobi',weekday:'short',hour:'numeric',hour12:false}).formatToParts(new Date());var d='',h=0;p.forEach(function(x){if(x.type==='weekday')d=x.value;if(x.type==='hour')h=+x.value%24});var open=d!=='Sun'&&h>=9&&h<19;if(open)return;var nxt=(d==='Sat'&&h>=19)||d==='Sun'?'Monday 9am':(h<9?'9am today':'9am tomorrow');var el=document.getElementById('ecb-closed');if(!el)return;el.querySelector('b').textContent='Closed now \u00b7 opens '+nxt+'.';el.hidden=false;el.onclick=function(){el.hidden=true}}catch(e){}})();`;
+const AFTER_HOURS_JS = `(function(){try{var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Nairobi',weekday:'short',hour:'numeric',hour12:false}).formatToParts(new Date());var d='',h=0;p.forEach(function(x){if(x.type==='weekday')d=x.value;if(x.type==='hour')h=+x.value%24});var open=d!=='Sun'&&h>=9&&h<18;if(open)return;var nxt=(d==='Sat'&&h>=18)||d==='Sun'?'Monday 9am':(h<9?'9am today':'9am tomorrow');var el=document.getElementById('ecb-closed');if(!el)return;el.querySelector('b').textContent='Closed now \u00b7 opens '+nxt+'.';el.hidden=false;el.onclick=function(){el.hidden=true}}catch(e){}})();`;
 export function contactFloats() {
   return `<a class="ecb-call-float" href="tel:+254717040531" aria-label="Call ECB Technologies on 0717 040 531" onclick="if(window.gtag)gtag('event','call_click',{location:'float'})">${PHONE_ICON}</a>` +
     `<div id="ecb-closed" class="ecb-closed" role="status" hidden><b></b> WhatsApp us and we'll reply when we open.</div><script>${AFTER_HOURS_JS}</script>`;
@@ -361,7 +361,7 @@ export function productQa(p) {
   }
   out.push([
     `Where can I buy the ${name} in Nairobi?`,
-    `At ECB Technologies, ${ADDRESS}, Monday to Saturday, 9am to 7pm. Order online or on WhatsApp (0717 040 531) and pick it up free, or have it delivered.`,
+    `At ECB Technologies, ${ADDRESS}, Monday to Saturday, 9am to 6pm. Order online or on WhatsApp (0717 040 531) and pick it up free, or have it delivered.`,
   ]);
   out.push([`Can the ${name} be delivered outside Nairobi?`, "Yes. Couriers deliver to all 47 counties and riders deliver within Nairobi; pickup at the shop is free."]);
   if (p.outStock) out.push([`Is the ${name} in stock?`, "It is out of stock right now. Ask on WhatsApp (0717 040 531) about the next delivery or a similar model."]);
@@ -398,7 +398,7 @@ export function nothingFooter() {
     ["Visit: Moi Avenue, Nairobi CBD", "/contact", PIN_TILE],
     ["Delivery across Kenya", "/delivery", BOX_TILE],
     ["Buying guides", "/research/laptop-prices-kenya", INFO_TILE],
-    ["Mon – Sat · 9am – 7pm", "/contact", CLOCK_TILE],
+    ["Mon – Sat · 9am – 6pm", "/contact", CLOCK_TILE],
   ];
   const small = [["About", "/about"], ["Contact", "/contact"], ["FAQ", "/faq"], ["All categories", "/categories"], ["Visit the shop", "/laptop-shop-nairobi"], ["Research", "/research"], ["Laptop guides", "/guides"], ["Privacy", "/privacy"], ["Terms", "/terms"], ["Agent login", "/user/vendor-login"], ["Rider login", "/rider/login"]];
   const social = [["Instagram", SOCIALS.instagram], ["TikTok", SOCIALS.tiktok], ["X", SOCIALS.x]];
@@ -471,7 +471,7 @@ export function llmsTxt() {
 
 - Shop: ${ADDRESS}, Kenya
 - Phone and WhatsApp: ${PHONE} (0717 040 531)
-- Opening hours: Monday to Saturday, 9am to 7pm
+- Opening hours: Monday to Saturday, 9am to 6pm
 - Payment: M-Pesa or card
 - Delivery: rider delivery within Nairobi, courier delivery to all 47 counties, free pickup at the shop
 - Instagram: ${SOCIALS.instagram}

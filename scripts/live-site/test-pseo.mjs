@@ -102,7 +102,7 @@ test("local page states the shop facts and links every audience guide", () => {
   const d = G.buildPages(everything, { changedAt: "2026-11-15T00:00:00Z" }).pages.find((x) => x.url.endsWith("/laptop-shop-nairobi"));
   assert.ok(d, "local page published");
   assert.match(d.content.introduction, /Moi Avenue, Nairobi CBD/);
-  assert.match(d.content.introduction, /Monday to Saturday, 9am to 7pm/);
+  assert.match(d.content.introduction, /Monday to Saturday, 9am to 6pm/);
   assert.ok(d.internal_links.some((u) => u.endsWith("/student-laptops-kenya")) || d.content.sections.some((s) => s.body.includes("/student-laptops-kenya")));
   assert.ok(!/best (laptop )?shop/i.test(d.content.introduction), "no unprovable 'best' claim");
   assert.equal(d.schema.structured_data["@graph"][0].mainEntity["@id"], "https://www.ecbtechkenya.com/#store");

@@ -890,7 +890,7 @@ function writePage(p, all, ctxAll) {
       { question: `Which ${p.noun || p.h1.replace(/^Best /, "").replace(/ in Kenya$/, "").replace(/s\b(?=[^s]*$)/, "")} has the best specs?`, answer: `By our spec score, the ${top.name} at ${ksh(top.price)} (${top.specs}), as of ${asOf}.` },
       { question: `What is the cheapest option on this list?`, answer: `The ${cheapest.name} at ${ksh(cheapest.price)}${cheapest.specs ? ` (${cheapest.specs})` : ""}.` },
       { question: `How many laptops match?`, answer: `${s.pool} laptops at ECB Technologies match, priced from ${ksh(s.from)} to ${ksh(s.max)} with a median of ${ksh(s.median)}.` },
-      { question: "Can I see one before paying?", answer: `Yes. Visit the shop at Iconic Business Plaza, 3rd floor, Moi Avenue, Nairobi CBD (Monday to Saturday, 9am to 7pm), or ask for photos on WhatsApp (${PHONE}). Riders deliver in Nairobi and couriers to all 47 counties; pickup at the shop is free.` },
+      { question: "Can I see one before paying?", answer: `Yes. Visit the shop at Iconic Business Plaza, 3rd floor, Moi Avenue, Nairobi CBD (Monday to Saturday, 9am to 6pm), or ask for photos on WhatsApp (${PHONE}). Riders deliver in Nairobi and couriers to all 47 counties; pickup at the shop is free.` },
     );
     schemaItems = items.map((it) => ({ name: it.name, url: it.url, price: it.price }));
   } else if (p.kind === "compare") {
@@ -995,7 +995,7 @@ function writePage(p, all, ctxAll) {
       const f = SERIES_FACTS[seriesKey];
       sections.push({ heading: `About the ${f.name} line`, body: `${f.about} ${f.timeline.map(([y, t]) => `${y}: ${t}`).join("; ")}. See all ${link(`${f.name} laptops in Kenya`, `${SITE}/series/${seriesKey}-kenya`)}.` });
     }
-    sections.push({ heading: "Buying in Nairobi", body: `See it at the shop (Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD; Monday to Saturday, 9am to 7pm) or order online with delivery across Kenya, paying by M-Pesa or card at checkout. Ask on WhatsApp (${PHONE}) about stock, photos or warranty for a configuration.` });
+    sections.push({ heading: "Buying in Nairobi", body: `See it at the shop (Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD; Monday to Saturday, 9am to 6pm) or order online with delivery across Kenya, paying by M-Pesa or card at checkout. Ask on WhatsApp (${PHONE}) about stock, photos or warranty for a configuration.` });
     const has16 = rows.filter((r) => r.sp.ram >= 16);
     faq.push(
       { question: `How much is the ${p.name} in Kenya?`, answer: `At ECB Technologies the ${p.name} costs ${ksh(st.from)} to ${ksh(st.max)} depending on configuration (${rows.length} in stock, ${asOf}).` },
@@ -1047,7 +1047,7 @@ function writePage(p, all, ctxAll) {
     for (const g of PHONE_GUIDE[p.brand] || []) sections.push({ heading: g[0], body: g[1].replace(/\{SITE\}/g, SITE) });
     sections.push({
       heading: "Buying in Nairobi",
-      body: `Visit the shop at Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD (Monday to Saturday, 9am to 7pm) to see a model before you pay, or order online and pay by M-Pesa or card at checkout. Riders deliver within Nairobi and couriers deliver to all 47 counties; pickup at the shop is free. More about ${link("the shop in Nairobi CBD", `${SITE}/laptop-shop-nairobi`)} and ${link("delivery across Kenya", `${SITE}/delivery`)}.`,
+      body: `Visit the shop at Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD (Monday to Saturday, 9am to 6pm) to see a model before you pay, or order online and pay by M-Pesa or card at checkout. Riders deliver within Nairobi and couriers deliver to all 47 counties; pickup at the shop is free. More about ${link("the shop in Nairobi CBD", `${SITE}/laptop-shop-nairobi`)} and ${link("delivery across Kenya", `${SITE}/delivery`)}.`,
     });
     faq.push(
       { question: `What is the cheapest ${p.label} at ECB Technologies?`, answer: `The ${cheapest.short} at ${ksh(cheapest.price)} (${asOf}).` },
@@ -1098,14 +1098,14 @@ function writePage(p, all, ctxAll) {
         }),
     ];
     title = p.title();
-    intro = `ECB Technologies is a laptop and phone shop at Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD, open Monday to Saturday, 9am to 7pm (closed Sunday). It lists ${L.length} laptops from ${ksh(lst.from)} to ${ksh(lst.max)} (median ${ksh(lst.median)}) and ${P.length} products in all, with prices in KSh on every product page. Orders are delivered by rider within Nairobi and by courier to all 47 counties, or picked up free at the shop. Figures as of ${asOf}.`;
-    description = `Laptop and phone shop on Moi Avenue, Nairobi CBD: ${L.length} laptops from ${ksh(lst.from)}, open Mon–Sat 9am–7pm, delivery to all 47 counties. Address, hours and what we stock.`;
+    intro = `ECB Technologies is a laptop and phone shop at Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD, open Monday to Saturday, 9am to 6pm (closed Sunday). It lists ${L.length} laptops from ${ksh(lst.from)} to ${ksh(lst.max)} (median ${ksh(lst.median)}) and ${P.length} products in all, with prices in KSh on every product page. Orders are delivered by rider within Nairobi and by courier to all 47 counties, or picked up free at the shop. Figures as of ${asOf}.`;
+    description = `Laptop and phone shop on Moi Avenue, Nairobi CBD: ${L.length} laptops from ${ksh(lst.from)}, open Mon–Sat 9am–6pm, delivery to all 47 counties. Address, hours and what we stock.`;
     sections.push({
       heading: "Shop facts",
       body: tableMd(["", ""], [
         ["Name", "ECB Technologies"],
         ["Address", "Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD"],
-        ["Opening hours", "Monday to Saturday, 9am to 7pm; closed Sunday"],
+        ["Opening hours", "Monday to Saturday, 9am to 6pm; closed Sunday"],
         ["Phone and WhatsApp", PHONE],
         ["Delivery", "Rider delivery within Nairobi (pay on delivery available); courier to all 47 counties in 1–2 days; free pickup at the shop"],
         ["Online checkout", "Order online and pay by M-Pesa or card, pay on delivery within Nairobi, or order on WhatsApp"],
@@ -1143,7 +1143,7 @@ function writePage(p, all, ctxAll) {
         `1. Find the laptop or phone on the site; every product page shows the current price in KSh.`,
         `2. Order online (checkout takes your address and you pay by M-Pesa or card through Paystack), or send the product link on WhatsApp (${PHONE}) to ask about stock, photos or warranty first.`,
         `3. Choose delivery: a rider within Nairobi, a courier to any of the 47 counties, or free pickup at the shop on Moi Avenue.`,
-        `4. Visiting? The shop is on the 3rd floor of Iconic Business Plaza, room T12, Moi Avenue, Nairobi CBD; come Monday to Saturday between 9am and 7pm.`,
+        `4. Visiting? The shop is on the 3rd floor of Iconic Business Plaza, room T12, Moi Avenue, Nairobi CBD; come Monday to Saturday between 9am and 6pm.`,
       ].join("\n"),
     });
     sections.push({
@@ -1151,11 +1151,11 @@ function writePage(p, all, ctxAll) {
       body: `Our price statistics are built from this catalogue and updated when prices change: ${link("laptop prices in Kenya by budget, brand and processor", `${SITE}/research/laptop-prices-kenya`)} and ${link("tech prices in Kenya by category", `${SITE}/research/tech-prices-kenya`)}. ${L.filter((r) => r.price < 30000).length} laptops cost under KSh 30,000 and ${L.filter((r) => r.price >= 120000).length} cost KSh 120,000 or more.`,
     });
     faq.push(
-      { question: "Where can I buy a laptop in Nairobi CBD?", answer: `ECB Technologies, Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD. It lists ${L.length} laptops from ${ksh(lst.from)}; open Monday to Saturday, 9am to 7pm.` },
+      { question: "Where can I buy a laptop in Nairobi CBD?", answer: `ECB Technologies, Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD. It lists ${L.length} laptops from ${ksh(lst.from)}; open Monday to Saturday, 9am to 6pm.` },
       { question: "Which laptop shop in Nairobi is good for students?", answer: `At ECB Technologies, ${student.length} laptops with an 8th-gen or newer Core i5 or better cost KSh 40,000 or less. The student guide lists them: ${SITE}/student-laptops-kenya` },
       { question: "Does ECB Technologies deliver outside Nairobi?", answer: "Yes. Riders deliver within Nairobi, couriers deliver to all 47 counties, and pickup at the shop is free." },
       { question: "What laptop brands does ECB Technologies sell?", answer: `${topBrands.map(([b, n]) => `${b} (${n} models)`).join(", ")}, as of ${asOf}.` },
-      { question: "Is ECB Technologies open on Sunday?", answer: "No. The shop is open Monday to Saturday, 9am to 7pm, and closed on Sunday. WhatsApp messages are answered during opening hours." },
+      { question: "Is ECB Technologies open on Sunday?", answer: "No. The shop is open Monday to Saturday, 9am to 6pm, and closed on Sunday. WhatsApp messages are answered during opening hours." },
       { question: "How do I contact ECB Technologies?", answer: `Call or WhatsApp ${PHONE}, or visit the shop on Moi Avenue, Nairobi CBD.` },
     );
     schemaItems = [];
@@ -1231,7 +1231,7 @@ function writePage(p, all, ctxAll) {
   if (!isPhone && (/student|budget|under/i.test(p.kw) || (p.budget && p.budget <= 50000))) extra.push({ url: `${SITE}/student-laptops-kenya`, title: "Best laptops for students" });
   if (!isPhone && /HP|Dell|Lenovo|ThinkPad|EliteBook|Latitude/.test(p.kw)) extra.push({ url: `${SITE}/hp-vs-dell-vs-lenovo-laptops-kenya`, title: "HP vs Dell vs Lenovo" });
   sections.push({ heading: "Related guides", body: [...guideLinks, ...extra].map((l) => `- ${link(l.title, l.url)}`).join("\n") });
-  const cta = `Ask about any ${isPhone ? "phone" : "laptop"} here on WhatsApp (${PHONE}) or visit the shop on Moi Avenue, Nairobi CBD, Monday to Saturday, 9am–7pm. Delivery to all 47 counties, or free pickup at the shop.`;
+  const cta = `Ask about any ${isPhone ? "phone" : "laptop"} here on WhatsApp (${PHONE}) or visit the shop on Moi Avenue, Nairobi CBD, Monday to Saturday, 9am–6pm. Delivery to all 47 counties, or free pickup at the shop.`;
   const internal_links = [...new Set([parent, ...guideLinks.map((l) => l.url), ...extra.map((l) => l.url)])];
   const itemList = {
     "@type": "ItemList", name: title, numberOfItems: schemaItems.length,
@@ -1450,7 +1450,7 @@ export function brandsComparison(products, { changedAt } = {}) {
     `<h2>Which series is which?</h2><ul><li><strong>HP EliteBook and ProBook, Dell Latitude, Lenovo ThinkPad</strong> are business laptop lines, built for daily office use.</li><li><strong>HP OMEN and Victus</strong> are HP's gaming laptops; see <a href="${SITE}/category/laptops/Gaming">gaming laptops</a>.</li><li><strong>Dell XPS, HP Spectre and Envy, Lenovo Yoga</strong> are thin and light premium laptops.</li><li><strong>HP ZBook and Dell Precision</strong> are workstations for design, engineering and video work.</li></ul>`,
     `<h2>Questions</h2>`,
     ...faq.map(([q, ans]) => `<h3>${esc(q)}</h3><p>${esc(ans)}</p>`),
-    `<p><strong>Need help choosing?</strong> Chat with us on WhatsApp on <a href="https://wa.me/254717040531">0717 040 531</a>, call us, or visit the shop at Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD (Monday to Saturday, 9am to 7pm). Free pickup at the shop, rider delivery in Nairobi and courier delivery to all 47 counties.</p>`,
+    `<p><strong>Need help choosing?</strong> Chat with us on WhatsApp on <a href="https://wa.me/254717040531">0717 040 531</a>, call us, or visit the shop at Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD (Monday to Saturday, 9am to 6pm). Free pickup at the shop, rider delivery in Nairobi and courier delivery to all 47 counties.</p>`,
     `<p>See also: ${rows.map((r) => `<a href="${brandUrl(r.b)}">${r.b} laptops in Kenya</a>`).join(" · ")} · <a href="${SITE}/research/laptop-prices-kenya">laptop prices in Kenya</a> · <a href="${SITE}/laptop-shop-nairobi">our shop in Nairobi CBD</a>.</p>`,
   ].join("");
   const meta = `HP vs Dell vs Lenovo laptops in Kenya: ${rows.map((r) => `${r.b} ${r.n} from ${ksh(r.from.price)}`).join(", ")}. Live prices, Nairobi CBD.`;

@@ -29,7 +29,7 @@
       },
       {
         "question": "What laptop is best for online classes?",
-        "answer": "Any 8th-gen or newer Core i5 (or Ryzen 5) with 8 GB RAM runs Zoom, Teams and Google Meet smoothly. Check the webcam, microphone and speakers before paying, and choose a battery that still holds at least 80% of its design capacity."
+        "answer": "Any 8th-gen or newer Core i5 (or Ryzen 5) with 8 GB RAM runs Zoom, Teams and Google Meet smoothly. Check the webcam, microphone and speakers before paying, and choose a battery that still holds at least 70% of its design capacity."
       }
     ],
     "sections": []
@@ -268,8 +268,8 @@
         "answer": "A thin business laptop in good health should give about 6–8 hours of light use; manufacturer claims are measured under ideal conditions, so real use is usually lower. Gaming laptops last much less."
       },
       {
-        "question": "Is a laptop with 80% battery health good?",
-        "answer": "Yes: 80% of design capacity is generally considered healthy. Below about 60%, expect short runtimes and plan a replacement."
+        "question": "Is a laptop with 70% battery health good?",
+        "answer": "Yes: 70% of design capacity is generally considered healthy. Below about 60%, expect short runtimes and plan a replacement."
       },
       {
         "question": "How do I know if a laptop battery needs replacing?",
@@ -415,7 +415,7 @@
       },
       {
         "question": "How do I check the battery condition of a refurbished laptop?",
-        "answer": "Run 'powercfg /batteryreport' in Command Prompt and compare full charge capacity with design capacity; above 80% is good."
+        "answer": "Run 'powercfg /batteryreport' in Command Prompt and compare full charge capacity with design capacity; above 70% is good."
       },
       {
         "question": "How do I avoid buying a faulty or misrepresented refurbished laptop?",
@@ -1185,7 +1185,7 @@
       },
       {
         "heading": "How many hours should a professional laptop last?",
-        "body": "As a rough guide for office work at moderate brightness: modern business ultrabooks and Snapdragon or Core Ultra laptops often manage a full working day (7–12+ hours); older or refurbished business laptops 3–6 hours depending on battery health; gaming laptops 2–5 hours. For a full day away from power, look for a recent efficient processor and a battery health above 80%."
+        "body": "As a rough guide for office work at moderate brightness: modern business ultrabooks and Snapdragon or Core Ultra laptops often manage a full working day (7–12+ hours); older or refurbished business laptops 3–6 hours depending on battery health; gaming laptops 2–5 hours. For a full day away from power, look for a recent efficient processor and a battery health above 70%."
       },
       {
         "heading": "Does a more powerful laptop use more electricity?",
@@ -1197,7 +1197,7 @@
       },
       {
         "heading": "Working through frequent power outages",
-        "body": "- A laptop with a healthy battery (80%+) and an efficient processor.\n- A **UPS** for the router and any desk monitor or desktop, so Wi-Fi stays up.\n- A USB-C PD power bank (65–100 W) if the laptop charges over USB-C.\n- Save work to the cloud so a sudden shutdown loses nothing.\n- A surge protector to protect the charger when power returns.\n\nUPS units are in our [accessories](https://www.ecbtechkenya.com/category/Computing-Accessories)."
+        "body": "- A laptop with a healthy battery (70%+) and an efficient processor.\n- A **UPS** for the router and any desk monitor or desktop, so Wi-Fi stays up.\n- A USB-C PD power bank (65–100 W) if the laptop charges over USB-C.\n- Save work to the cloud so a sudden shutdown loses nothing.\n- A surge protector to protect the charger when power returns.\n\nUPS units are in our [accessories](https://www.ecbtechkenya.com/category/Computing-Accessories)."
       }
     ],
     "faq": [

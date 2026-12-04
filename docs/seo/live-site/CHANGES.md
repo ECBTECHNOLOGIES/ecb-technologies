@@ -1645,3 +1645,15 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   /favicon.ico now carries the new logo at 16-256 px and is the only
   rel="icon" link (ICON_V 3), so Google needs no blocked file. Verified from
   outside Kenya: 200, new ICO, all 7 sizes. VERSION 167.
+
+## 2026-12-04: opening hours 9am–6pm, laptop battery guideline 70%
+- Hours changed from 9am–7pm to 9am–6pm in every page, guide and FAQ, in
+  the LocalBusiness data (`closes: "18:00"`) and in the "Closed now" note.
+  The shop theme's menu still prints "Mon–Sat 9AM–7PM"; `fixAddress()` in
+  the speed worker rewrites it to 6PM on output.
+- Share image (`og.png` / `og-image.js`) redrawn: hours 9am–6pm, and
+  "Techmart" removed from the address.
+- Laptop battery-health threshold changed from 80% to 70% in guides,
+  additions (KV `guides-additions` rewritten) and the student-laptops
+  checklist. The 80% charge-limit tips and phone-battery advice are unchanged.
+- Speed worker VERSION 170.

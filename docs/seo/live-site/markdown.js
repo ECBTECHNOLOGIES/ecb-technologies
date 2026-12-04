@@ -24,7 +24,7 @@ const FACTS = [
   "Shop: Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD, Kenya",
   "Phone and WhatsApp: +254717040531 (0717 040 531)",
   "Email: ecbtechnologies001@gmail.com",
-  "Opening hours: Monday to Saturday, 9am to 7pm; closed on Sunday",
+  "Opening hours: Monday to Saturday, 9am to 6pm; closed on Sunday",
   "Payment: M-Pesa or card",
   "Delivery: rider delivery within Nairobi, courier delivery to all 47 counties, free pickup at the shop",
 ];
@@ -296,7 +296,7 @@ export function llmsTxt(products) {
     "## Core pages",
     `- [Home](${SITE}/index.md): shop overview, categories and featured products`,
     `- [About](${SITE}/about.md): who ECB Technologies is`,
-    `- [Contact](${SITE}/contact.md): address, phone, WhatsApp, email, opening hours (Mon-Sat 9am-7pm, closed Sunday)`,
+    `- [Contact](${SITE}/contact.md): address, phone, WhatsApp, email, opening hours (Mon-Sat 9am-6pm, closed Sunday)`,
     `- [Delivery](${SITE}/delivery.md): rider delivery in Nairobi, courier to all 47 counties, free pickup`,
     `- [FAQ](${SITE}/faq.md): ordering, accounts, returns and support`,
     "",

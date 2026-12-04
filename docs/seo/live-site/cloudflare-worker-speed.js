@@ -88,7 +88,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "167";
+const VERSION = "170";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -240,7 +240,9 @@ function fixAddress(text) {
   return String(text)
     .replace(/Techmart\s+(?=Iconic)/gi, "")
     .replace(/Iconic Business Centre\s*,\s*T12/gi, "Iconic Business Plaza, 3rd Floor, Room T12")
-    .replace(/\bTechmart\b,?\s*/g, "");
+    .replace(/\bTechmart\b,?\s*/g, "")
+    // Opening hours are 9am–6pm; the shop theme still prints 7PM.
+    .replace(/(9(?::00)?\s*AM\s*[–-]\s*)7((?::00)?\s*PM)/gi, "$16$2");
 }
 function analyticsTags(url) {
   const cfg = { ga4: GA4_DEFAULT, ...(SITE_CFG.v || {}) };
@@ -1702,7 +1704,7 @@ const PAGE_DESCRIPTIONS = {
   "/about":
     "ECB Technologies sells genuine laptops, phones and accessories from our shop on Moi Avenue, Nairobi CBD, with delivery across Kenya.",
   "/contact":
-    "Visit ECB Technologies at Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD. Call 0717 040 531. Open Mon-Sat 9am-7pm.",
+    "Visit ECB Technologies at Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD. Call 0717 040 531. Open Mon-Sat 9am-6pm.",
 };
 const NOINDEX_PARAMS = /^(search|sort|min|max|min_price|max_price|pageby|view_check|type|minprice|maxprice)$/i;
 

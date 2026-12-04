@@ -13,7 +13,7 @@ Profile, reviews, phone). Everything to paste is below.
 - **Tap to call on phones:** a call button above the WhatsApp button on
   every page (the top bar number was already a tap-to-call link). Clicks are
   counted in Google Analytics as `call_click`.
-- **After hours:** outside Mon–Sat 9am–7pm (Nairobi time) a small note says
+- **After hours:** outside Mon–Sat 9am–6pm (Nairobi time) a small note says
   "Closed now · opens Monday 9am. WhatsApp us and we'll reply when we open."
 - **Review link:** https://www.ecbtechkenya.com/review (see week 2).
 - **Local page:** /laptop-shop-nairobi (address, hours, what we stock, how
@@ -55,7 +55,7 @@ holidays (Jamhuri Day 12 Dec, Christmas, Boxing Day, New Year's Day).
 > accessories. Every product has its price in KSh on our website. Come and see
 > any laptop before you pay, or order on WhatsApp and get it delivered: riders
 > within Nairobi and couriers to all 47 counties. Open Monday to Saturday,
-> 9am to 7pm.
+> 9am to 6pm.
 
 **Services / products** (add each with a description and price range;
 update the numbers from the website when they change):
@@ -120,7 +120,7 @@ drop, a buying tip from /learn).
    should never go unanswered.
 2. **WhatsApp Business** (Settings → Business tools):
    - *Away message*, outside business hours: "Thanks for contacting ECB
-     Technologies! We're closed now (open Mon–Sat 9am–7pm). Tell us what
+     Technologies! We're closed now (open Mon–Sat 9am–6pm). Tell us what
      you're looking for and your budget, and we'll reply first thing."
    - *Greeting message* for new chats: "Hi, welcome to ECB Technologies!
      What are you looking for, and what's your budget? Send a product link
