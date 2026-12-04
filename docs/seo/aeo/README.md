@@ -25,7 +25,7 @@ Prompts based on real AI-search queries, filled in for ECB. Each one names the p
 
 **What are the top {service} {provider}s in {city}, {state}?**
 - What are the top laptop shops in Nairobi, Kenya? → [/laptop-shop-nairobi](https://www.ecbtechkenya.com/laptop-shop-nairobi) (ECB listed with address and range)
-- What are the top electronics shops on Moi Avenue, Nairobi? → [/laptop-shop-nairobi](https://www.ecbtechkenya.com/laptop-shop-nairobi) (Techmart Iconic Business Plaza, 3rd floor, T12)
+- What are the top electronics shops on Moi Avenue, Nairobi? → [/laptop-shop-nairobi](https://www.ecbtechkenya.com/laptop-shop-nairobi) (Iconic Business Plaza, 3rd floor, T12)
 
 **What are the best {service} services for a {audience} in {city}?**
 - What are the best laptops for students in Nairobi? → [/student-laptops-kenya](https://www.ecbtechkenya.com/student-laptops-kenya) (8th-gen+ Core i5 laptops under KSh 40,000)

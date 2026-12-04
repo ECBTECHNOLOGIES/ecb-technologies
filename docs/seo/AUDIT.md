@@ -20,7 +20,7 @@ Labels: **VERIFIED** (confirmed in code or first-party config) · **TESTED**
 | Google reviews | 4.9 from 183 reviews (GBP, 2026-10-30). Shown on the footer and contact page, never in schema | VERIFIED |
 | Products per GBP description | Laptops, desktops, TVs, phones, fridges, sound bars, accessories | VERIFIED as an owner statement. Site copy mentions only laptops, phones and accessories |
 | Canonical domain | https://www.ecbtechkenya.com (`metadataBase`, sitemap, robots) | VERIFIED in code. Apex → www redirect is UNKNOWN |
-| Shop address | Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD | VERIFIED (Google Business Profile, 2026-10-30) |
+| Shop address | Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD | VERIFIED (Google Business Profile, 2026-10-30) |
 | Phone / WhatsApp | 0717 040 531 / +254717040531 | VERIFIED (matches GBP). Whether WhatsApp is monitored is UNKNOWN |
 | Email | ecbtechnologies001@gmail.com | VERIFIED |
 | Hours | Open daily, 9am–7pm (owner-confirmed 2026-10-30). Used site-wide and in JSON-LD | VERIFIED. **Update the Google Business Profile to match** (it showed an 8:30am opening) |

@@ -18,7 +18,7 @@ publishing. Upload each colour's photo as the feature image.
 
 ## Description (same for all; change model, SIM and colour)
 
-> **iPhone 18 Pro Max 256GB, Physical SIM, Burgundy: price in Kenya KSh 206,000** at ECB Technologies, Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD.
+> **iPhone 18 Pro Max 256GB, Physical SIM, Burgundy: price in Kenya KSh 206,000** at ECB Technologies, Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD.
 >
 > Fresh stock of Apple's latest iPhone 18 Pro Max, with 256GB storage. This is the **physical SIM** version (takes a nano-SIM card). *(eSIM version: "This is the **eSIM-only** version: it has no SIM tray, so your line must support eSIM. Safaricom, Airtel and Telkom offer eSIM; ask us if you're unsure.")*
 >

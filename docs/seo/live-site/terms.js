@@ -11,7 +11,7 @@ export const TERMS = {
   meta: "Terms and conditions of sale at ECB Technologies, Nairobi: prices and payment, delivery, warranty (1 year new, 3 months ex-UK/refurbished), returns and liability.",
   crumbs: [],
   body: [
-    `<p>These terms apply to every purchase from ECB Technologies, Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD (<a href="https://www.ecbtechkenya.com">www.ecbtechkenya.com</a>). Last updated 30 November 2026.</p>`,
+    `<p>These terms apply to every purchase from ECB Technologies, Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD (<a href="https://www.ecbtechkenya.com">www.ecbtechkenya.com</a>). Last updated 30 November 2026.</p>`,
     S("1. Definitions"),
     `<ul>
 <li><strong>"Buyer"</strong> means the company or individual purchasing the Goods from the Seller.</li>

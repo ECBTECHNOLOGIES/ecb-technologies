@@ -6,7 +6,7 @@ Profile, reviews, phone). Everything to paste is below.
 ## Done on the website (21 Nov 2026)
 
 - **One address everywhere.** The footer and contact page said "Iconic
-  Business Centre, T12"; the site now says *Techmart Iconic Business Plaza,
+  Business Centre, T12"; the site now says *Iconic Business Plaza,
   3rd Floor, Room T12, Moi Avenue, Nairobi CBD* everywhere, matching the
   structured data. Use exactly this on Google, Bing, Apple and every
   directory.
@@ -37,7 +37,7 @@ must match the dropdown):
 
 **Name:** ECB Technologies (no extra keywords; Google suspends for that).
 
-**Address:** Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi
+**Address:** Iconic Business Plaza, 3rd Floor, Room T12, Moi
 Avenue, Nairobi. Check the map pin is on the building.
 
 **Hours:** Mon–Sat 9:00–19:00, Sunday closed. Add special hours for public
@@ -49,7 +49,7 @@ holidays (Jamhuri Day 12 Dec, Christmas, Boxing Day, New Year's Day).
 **Description** (paste; under 750 characters):
 
 > ECB Technologies is a laptop and phone shop in Nairobi CBD, on the 3rd
-> floor of Techmart Iconic Business Plaza, Moi Avenue. We stock hundreds of
+> floor of Iconic Business Plaza, Moi Avenue. We stock hundreds of
 > laptops (HP EliteBook, Lenovo ThinkPad, Dell Latitude and XPS, MacBook and
 > gaming laptops), plus iPhones, Samsung phones, iPads, printers, monitors and
 > accessories. Every product has its price in KSh on our website. Come and see

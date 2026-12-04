@@ -27,7 +27,7 @@ What we can offer in return (our "linkable assets"):
 |---|---|---|---|
 | 1 | Google Business Profile | Already exists (linked in the site schema); the strongest local signal | Check that the website link points to https://www.ecbtechkenya.com/, the hours say Mon–Sat 9–7 and Sunday closed, and photos are current. Ask every buyer for a review (send the review link on WhatsApp after delivery). |
 | 2 | Bing Places for Business | Bing and Copilot answers use it; free | Import from Google Business Profile in one step. |
-| 3 | Apple Business Connect | Apple Maps and Siri; free | Claim the shop's location (Techmart Iconic Business Plaza, Moi Avenue). |
+| 3 | Apple Business Connect | Apple Maps and Siri; free | Claim the shop's location (Iconic Business Plaza, Moi Avenue). |
 | 4 | [BusinessList.co.ke](https://www.businesslist.co.ke/category/computers-hardware) | Kenyan directory with Computers Hardware and Gadgets categories that list competing shops | Add a full listing: same name, address and phone as on the site (consistency matters), with a link to the site. |
 | 5 | [AngloInfo Nairobi](https://www.angloinfo.com/nairobi/directory/home) | Expat directory with an "add your business" option; expats buy laptops too | List under electronics; mention delivery and English-speaking staff. |
 | 6 | [The Kenya Times](https://thekenyatimes.com/sci-tech/best-budget-laptops-for-university-students-in-kenya-2026-under-ksh50000-80000-options/) (sci-tech) | Publishes student-laptop buying guides every semester | Email the writer: offer current median prices by budget and the 8th-gen/Windows 11 data from /research and /learn for their next guide, with ECB as the source. |

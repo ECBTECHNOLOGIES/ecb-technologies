@@ -21,7 +21,7 @@ const SITE_NAME = "ECB Technologies";
 const SITE_DESCRIPTION =
   "Electronics shop in Nairobi CBD, Kenya, selling genuine laptops, smartphones, printers, gaming gear and accessories, with prices in Kenyan shillings (KSh).";
 const FACTS = [
-  "Shop: Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD, Kenya",
+  "Shop: Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD, Kenya",
   "Phone and WhatsApp: +254717040531 (0717 040 531)",
   "Email: ecbtechnologies001@gmail.com",
   "Opening hours: Monday to Saturday, 9am to 7pm; closed on Sunday",
@@ -184,7 +184,7 @@ function renderHome(html) {
   ].join("\n");
   return {
     title: "ECB Technologies - Laptops & Phones Shop in Nairobi CBD",
-    summary: "Genuine laptops, smartphones, printers and accessories with prices in KSh, at Techmart Iconic Business Plaza, Moi Avenue, Nairobi CBD.",
+    summary: "Genuine laptops, smartphones, printers and accessories with prices in KSh, at Iconic Business Plaza, Moi Avenue, Nairobi CBD.",
     body,
     related: [["Contact and directions", "/contact"], ["Delivery across Kenya", "/delivery"], ["All products", "/category"]],
   };

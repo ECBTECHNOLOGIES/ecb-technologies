@@ -225,7 +225,7 @@ def describe_priced(name, model, price, note):
     short = name[:room].rsplit(" ", 1)[0]
     return (f"{short}: {ksh(price)}" if price else short) + tails[-1]
 
-STORE_LINE = ("Buy it at our shop at Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, "
+STORE_LINE = ("Buy it at our shop at Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, "
               "Nairobi CBD, or order online with delivery to all 47 counties.")
 
 def esc(t):

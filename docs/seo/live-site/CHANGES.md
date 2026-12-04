@@ -1057,7 +1057,7 @@ original stylesheets, as long as the `ecb-theme.css?v=` version changed.
 
 ## 2026-11-21: local SEO, 30-day plan (see docs/seo/local-30-days.md)
 - Address spelled one way everywhere: "Iconic Business Centre, T12" in the
-  footer and contact page → "Techmart Iconic Business Plaza, 3rd Floor, Room
+  footer and contact page → "Iconic Business Plaza, 3rd Floor, Room
   T12, Moi Avenue, Nairobi CBD" (matches the structured data).
 - Phones: tap-to-call button above the WhatsApp button (GA event
   `call_click`).
@@ -1578,3 +1578,11 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - Shop by Brand is built from stock: HP, Lenovo, Samsung, Apple, Dell first,
   then every other brand with products (TCL appears once TCL products are
   listed). Product list cache v11, VERSION 158.
+
+## 2026-12-04: address without "Techmart"
+- The shop is at Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue,
+  Nairobi CBD. "Techmart" removed from every source file (pages, schema,
+  guides, terms, agent docs, llms.txt, product SEO data), and fixAddress()
+  corrects text still stored in the shop's database on the way out (older
+  product descriptions; footer "Iconic Business Centre,T12"), including
+  markdown copies and the cart/checkout footer. Worker VERSION 160.

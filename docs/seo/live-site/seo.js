@@ -48,7 +48,7 @@ const PAGE_MODIFIED = {
   "/hp-vs-dell-vs-lenovo-laptops-kenya": "2026-11-15T10:00:00+03:00",
   "/contact": "2026-11-15T10:00:00+03:00",
 };
-const ADDRESS = "Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD";
+const ADDRESS = "Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD";
 
 const BRANDS = [
   "HP", "Dell", "Lenovo", "Apple", "Samsung", "Acer", "Asus", "MSI", "Microsoft", "Xiaomi", "Redmi", "Kyocera",
@@ -74,7 +74,7 @@ const STORE = {
   paymentAccepted: "M-Pesa, Credit Card, Debit Card, Cash",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue",
+    streetAddress: "Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue",
     addressLocality: "Nairobi",
     addressRegion: "Nairobi County",
     addressCountry: "KE",
@@ -410,7 +410,7 @@ export function nothingFooter() {
     "</div>" +
     '<div class="nf-bottom"><div class="nf-links">' + small.map(([t, h]) => `<a href="${h}">${t}</a>`).join("") + "</div>" +
     '<div class="nf-links nf-social">' + social.map(([t, h]) => `<a href="${h}" target="_blank" rel="noopener me">${t}</a>`).join("") + "</div></div>" +
-    '<p class="nf-copy">© ' + new Date().getFullYear() + " ECB Technologies · Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi</p>" +
+    '<p class="nf-copy">© ' + new Date().getFullYear() + " ECB Technologies · Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi</p>" +
     "</div>"
   );
 }

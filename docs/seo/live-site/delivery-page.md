@@ -43,7 +43,7 @@ We deliver laptops, phones, printers and accessories to all 47 counties in Kenya
 
 **2. Courier delivery to the rest of Kenya:** we send your order by courier to your town, in all 47 counties.
 
-**3. Free pickup in Nairobi CBD:** collect from our shop at Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD.
+**3. Free pickup in Nairobi CBD:** collect from our shop at Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD.
 
 The delivery cost for your location is shown at checkout before you pay. For delivery times to your area, chat with us on WhatsApp: 0717 040 531.
 
@@ -86,7 +86,7 @@ The cost for your location is shown at checkout before you pay.
 It depends on your location. Chat with us on WhatsApp on 0717 040 531 for the delivery time to your area.
 
 **Can I collect my order from your shop?**
-Yes, for free. We're at Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD.
+Yes, for free. We're at Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD.
 
 **Can I see the product before I buy?**
 Yes. Visit the shop and our team will show you.

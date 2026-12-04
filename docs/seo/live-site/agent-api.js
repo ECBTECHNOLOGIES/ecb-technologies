@@ -103,7 +103,7 @@ export const OPENAPI = {
 
 export const API_DOCS_HTML = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Public catalogue API | ECB Technologies</title><meta name="description" content="Read-only JSON and Markdown endpoints for ECB Technologies' product catalogue, prices and buying guides. No authentication required."><meta name="robots" content="noindex, follow"><link rel="canonical" href="${SITE}/api/docs"><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 16px;line-height:1.55;color:#1a2840}code{background:#f2f4f8;padding:1px 5px;border-radius:4px}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #e3e8f0;padding:6px 8px;text-align:left;vertical-align:top}</style></head><body>
 <h1>ECB Technologies public catalogue API</h1>
-<p>Read-only access to the product catalogue, live prices (KSh) and buying guides of ECB Technologies, Techmart Iconic Business Plaza, Moi Avenue, Nairobi CBD. No sign-up, keys or authentication. To buy, a person uses the website checkout.</p>
+<p>Read-only access to the product catalogue, live prices (KSh) and buying guides of ECB Technologies, Iconic Business Plaza, Moi Avenue, Nairobi CBD. No sign-up, keys or authentication. To buy, a person uses the website checkout.</p>
 <table><tr><th>Endpoint</th><th>Returns</th></tr>
 <tr><td><code>GET /api/md/_catalog</code></td><td>JSON index of every page and product, with Markdown and HTML addresses</td></tr>
 <tr><td><code>GET /item/{slug}.md</code></td><td>One product as Markdown: name, price, availability, specs (301 if the product moved)</td></tr>
@@ -151,5 +151,5 @@ Identify your client in the User-Agent header, follow ${SITE}/robots.txt, and ke
 
 ## Contact
 
-ECB Technologies, Techmart Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD. WhatsApp 0717 040 531. ${SITE}/contact
+ECB Technologies, Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD. WhatsApp 0717 040 531. ${SITE}/contact
 `;

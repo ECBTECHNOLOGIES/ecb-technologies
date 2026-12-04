@@ -27,7 +27,7 @@ export const KEYWORD_MAP = [
   L("Brand & shop", "Home", "/", "ECB Technologies", ["ecb technologies", "ecb tech kenya", "ecbtechkenya"], "navigational", "Mapped", [], "Brand searches only; money keywords live on category and guide pages (the homepage should not be the page that ranks for them)."),
   L("Brand & shop", "Shop in Nairobi CBD", "/laptop-shop-nairobi", "laptop shop in Nairobi", ["laptop shop nairobi cbd", "laptop shops in nairobi", "where to buy a laptop in nairobi", "computer shops in nairobi cbd", "electronics shop moi avenue", "phone shop nairobi cbd"], "local", "Mapped", ["Who is the best laptop shop in Nairobi?", "Best place to buy a laptop in Nairobi", "I need a laptop shop in Nairobi to buy a laptop under 40k"]),
   L("Brand & shop", "Delivery", "/delivery", "laptop delivery across Kenya", ["laptop delivery nairobi", "electronics delivery kenya", "deliver laptop to mombasa", "deliver laptop to kisumu", "same day delivery nairobi laptop"], "informational", "Mapped", ["Which electronics shop in Nairobi delivers countrywide?"]),
-  L("Brand & shop", "Contact", "/contact", "ECB Technologies contact", ["ecb technologies phone number", "ecb technologies location", "techmart iconic business plaza"], "navigational", "Mapped"),
+  L("Brand & shop", "Contact", "/contact", "ECB Technologies contact", ["ecb technologies phone number", "ecb technologies location", "iconic business plaza"], "navigational", "Mapped"),
   L("Brand & shop", "All categories (hub)", "/categories", "ECB Technologies categories", ["laptops phones accessories nairobi", "electronics shop categories"], "navigational", "Mapped", [], "Hub page: just links."),
 
   // ---------- Laptops (pillar) ----------

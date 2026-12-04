@@ -32,7 +32,7 @@ Every page needs a **different** title.
 Keep it to 160 characters or fewer, unique per page.
 
 ```html
-<meta name="description" content="Laptops, phones and accessories at Techmart Iconic Business Plaza, Moi Avenue, Nairobi CBD. Pay by M-Pesa or card. Store pickup or delivery across Kenya.">
+<meta name="description" content="Laptops, phones and accessories at Iconic Business Plaza, Moi Avenue, Nairobi CBD. Pay by M-Pesa or card. Store pickup or delivery across Kenya.">
 ```
 
 - **Products:** the first ~155 characters of the product's short
@@ -127,7 +127,7 @@ On every page:
       "email": "ecbtechnologies001@gmail.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue",
+        "streetAddress": "Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue",
         "addressLocality": "Nairobi",
         "addressCountry": "KE"
       },

@@ -88,7 +88,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "158";
+const VERSION = "160";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -110,7 +110,7 @@ const GOOGLE_FONTS =
   "https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=Saira:ital,wght@0,100..900;1,100..900&amp;display=swap";
 
 const HOME_DESCRIPTION =
-  "Laptops, phones and accessories at Techmart Iconic Business Plaza, Moi Avenue, Nairobi CBD. Pay by M-Pesa or card. Store pickup or delivery across Kenya.";
+  "Laptops, phones and accessories at Iconic Business Plaza, Moi Avenue, Nairobi CBD. Pay by M-Pesa or card. Store pickup or delivery across Kenya.";
 
 const RESERVE_CSS =
   ".ecb-cats-grid:not(.slick-initialized),.ecb-promos-grid:not(.slick-initialized)," +
@@ -232,6 +232,15 @@ function stripBrokenTracking(html) {
   return html
     .replace(/<script>\s*"use strict";\s*window\.dataLayer[\s\S]*?<\/script>/g, (m) => (m.includes(BROKEN_UA) ? "" : m))
     .replace(/<script>\s*"use strict";\s*!\s*function\s*\(f,\s*b,\s*e[\s\S]*?<\/script>\s*(<noscript>[\s\S]*?<\/noscript>)?/g, (m) => (m.includes(BROKEN_UA) ? "" : m));
+}
+// The shop is at Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue
+// (not "Techmart"): older product descriptions and the theme footer in the
+// shop's database still say otherwise, so pages are corrected on the way out.
+function fixAddress(text) {
+  return String(text)
+    .replace(/Techmart\s+(?=Iconic)/gi, "")
+    .replace(/Iconic Business Centre\s*,\s*T12/gi, "Iconic Business Plaza, 3rd Floor, Room T12")
+    .replace(/\bTechmart\b,?\s*/g, "");
 }
 function analyticsTags(url) {
   const cfg = { ga4: GA4_DEFAULT, ...(SITE_CFG.v || {}) };
@@ -570,6 +579,7 @@ async function serveMarkdown(request, url, path, negotiated, ctx) {
   if (hit) r = { status: hit.status, md: await hit.text(), canonical: hit.headers.get("Content-Location") };
   else {
     r = await renderMarkdown(path, url);
+    r.md = fixAddress(r.md);
     if (r.status === 200) {
       ctx.waitUntil(caches.default.put(key, new Response(r.md, { headers: { "Cache-Control": "public, max-age=3600", "Content-Location": r.canonical } })));
     }
@@ -1181,6 +1191,11 @@ async function privatePage(request, url) {
       })
       .on("script:not([src])", scriptFilter())
       .on("noscript", scriptFilter())
+      .on("footer, footer *", {
+        text(t) {
+          if (/Techmart|Iconic Business Centre/i.test(t.text)) t.replace(fixAddress(t.text));
+        },
+      })
       .on('script[src*="jquery.min.js"]', {
         element(e) {
           e.after(COUNTER_STUB, { html: true });
@@ -1675,7 +1690,7 @@ const PAGE_DESCRIPTIONS = {
   "/about":
     "ECB Technologies sells genuine laptops, phones and accessories from our shop on Moi Avenue, Nairobi CBD, with delivery across Kenya.",
   "/contact":
-    "Visit ECB Technologies at Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD. Call 0717 040 531. Open Mon-Sat 9am-7pm.",
+    "Visit ECB Technologies at Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD. Call 0717 040 531. Open Mon-Sat 9am-7pm.",
 };
 const NOINDEX_PARAMS = /^(search|sort|min|max|min_price|max_price|pageby|view_check|type|minprice|maxprice)$/i;
 
@@ -1895,7 +1910,7 @@ function fixHtml(html, url) {
   }
   // One spelling of the address everywhere (name, address and phone must
   // match across the site, Google Business Profile and directories).
-  html = html.replace(/Iconic Business Centre,\s*T12/g, "Techmart Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD");
+  html = html.replace(/Iconic Business Centre,\s*T12/g, "Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD");
   // Tracking pixels inside <noscript> (not parsed as elements): empty alt.
   html = html.replace(/<img height="1" width="1" style="display:none"(?![^>]*\balt=)/g, '<img alt="" height="1" width="1" style="display:none"');
   // The shop is closed on Sundays.
@@ -1905,7 +1920,7 @@ function fixHtml(html, url) {
   // shared by every store on it): kept for visitors, not indexed, until the
   // owner replaces them with ECB's own.
   if (/^\/(terms|privacy)$/.test(path)) noindex = true;
-  html = stripBrokenTracking(html);
+  html = fixAddress(stripBrokenTracking(html));
   return { html, title, description, noindex, crumb: crumb ? crumb.replace(/&amp;/g, "&") : "" };
 }
 
