@@ -88,7 +88,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "164";
+const VERSION = "165";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -2029,6 +2029,14 @@ const HERO_OFFERS = [
   { eyebrow: "Just arrived", title: "New in the Market", sub: "iPhone 18 Pro and Pro Max, MacBook Pro M5, Galaxy Watch 9 and the latest HP, Lenovo and Dell laptops.", btn: "See new arrivals", href: "/#new-arrivals" },
 ];
 const HERO_SLIDE_MS = 4000;
+const WHY_LINKS = [
+  ["/learn/check-if-laptop-is-genuine", "How to check a laptop is genuine"],
+  ["/terms", "Warranty terms"],
+  ["/delivery", "Delivery across Kenya"],
+  ["/delivery", "Delivery times and payment: M-Pesa, card, pay on delivery in Nairobi"],
+  ["/contact", "Contact us: call, WhatsApp or visit"],
+  ["/laptop-shop-nairobi", "Our shop at Iconic Business Plaza, Moi Avenue, Nairobi CBD"],
+];
 
 // "Shop by Brand": the brands the shop actually stocks (owner's order first,
 // then by number of products), each linking to its search results.
@@ -2101,6 +2109,7 @@ function rewrite(response, url, bundle, hints) {
   let heroLabels = 0;
   let heroSlide = -1;
   let galleryN = 0;
+  let whyN = 0;
   const seen = new Set();
   const seo = hints.seo || { graph: [], type: "page" };
   const product = seo.product && seo.product.name ? seo.product : null;
@@ -2392,6 +2401,22 @@ function rewrite(response, url, bundle, hints) {
         if (!line) return;
         if (i === 0) e.tagName = "h1";
         e.setInnerContent(line, { html: true });
+      },
+    })
+    // "Why Shop With ECB Technologies?": each promise links to the page that backs it.
+    .on("div.ecb-why-item", {
+      element(e) {
+        const to = WHY_LINKS[whyN++];
+        if (!to) return;
+        e.tagName = "a";
+        e.setAttribute("href", SITE + to[0]);
+        e.setAttribute("title", to[1]);
+        e.setAttribute("class", (e.getAttribute("class") || "") + " ecb-why-link");
+      },
+    })
+    .on("section.ecb-why-section", {
+      element(e) {
+        e.before('<style>a.ecb-why-link{display:block;color:inherit;text-decoration:none;border-radius:14px;transition:transform .18s,box-shadow .18s,background .18s}a.ecb-why-link:hover,a.ecb-why-link:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(12,26,46,.12);background:rgba(21,101,216,.05)}a.ecb-why-link .ecb-why-label{color:inherit}</style>', { html: true });
       },
     })
     .on("div.ecb-cats-grid", {

@@ -1620,3 +1620,13 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   "QUALITY AT ALL COSTS" on the large sizes; ICON_V 2 so caches refetch.
   The Cloudflare rule change that lets Google's network fetch it was
   refused by a permission check: owner to apply (see chat). VERSION 163.
+
+## 2026-12-04: metadata check, clickable "Why shop with us"
+- "Techmart" check: no live page, meta tag, structured data, markdown copy,
+  JSON feed, sitemap or llms file contains it; no product field (name,
+  description, meta description, meta tags) in the shop database contains
+  it; 92 admin settings pages checked clean. Any "Techmart" still seen is
+  Google's or a link preview's cached copy.
+- Home "Why Shop With ECB Technologies?": the six promises are links
+  (genuine-laptop guide, warranty terms, delivery, payment, contact, shop
+  page) with a hover effect. Worker VERSION 165.
