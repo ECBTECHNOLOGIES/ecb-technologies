@@ -1597,3 +1597,14 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   Script: scripts/live-site/specfix.js. 819/819 products now have specs.
 - The saves renamed 147 product addresses: all added to SLUG_RENAMES and
   verified (147/147 301 to the live page). Product list cache v12, VERSION 161.
+
+## 2026-12-04: pay on delivery in Nairobi, 1-2 days outside Nairobi
+- Checkout: "Pay on delivery (Nairobi only)" is back (the shop's cash on
+  delivery gateway, relabelled: M-Pesa or cash on arrival). It is shown at
+  the payment step only when the county chosen at step 1 is Nairobi or the
+  order is a shop pickup (COD_GATE_JS); Paystack stays first and selected.
+  Tested: Nairobi order shows both options, Mombasa order shows Paystack only.
+- Delivery page: new "Delivery times and payment" section and FAQ answers
+  (Nairobi riders with pay on delivery; courier to all 47 counties in 1-2
+  days, paid online; free pickup). Same wording in guides, FAQs, how-to-buy
+  markdown and agent docs. Worker VERSION 162.

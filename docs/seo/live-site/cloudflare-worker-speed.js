@@ -88,7 +88,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "161";
+const VERSION = "162";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -316,9 +316,8 @@ const NOTICES = [
 ];
 const NOTICE_HTML = `<div id="ecb-notice" role="region" aria-label="Announcements" style="background:#1565d8;color:#fff;font:500 14px/1.45 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;position:relative;z-index:1000"><div style="max-width:1200px;margin:0 auto;padding:10px 48px 10px 16px;display:flex;align-items:center;gap:12px;min-height:42px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="10"/><line x1="12" y1="11" x2="12" y2="16"/><circle cx="12" cy="7.5" r=".6" fill="currentColor"/></svg><div aria-live="polite">${NOTICES.map(([label, text, href, cta], i) => `<span class="ecb-notice-msg"${i ? ' hidden' : ""}><strong>${label}</strong> ${text}${href ? ` <a href="${href}" style="color:#fff;font-weight:700;text-decoration:underline;white-space:nowrap">${cta} &rsaquo;</a>` : ""}</span>`).join("")}</div><button type="button" aria-label="Close announcements" onclick="try{sessionStorage.setItem('ecb-notice','x')}catch(e){}document.getElementById('ecb-notice').remove()" style="position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:26px;line-height:1;padding:6px 10px;cursor:pointer">&times;</button></div></div><script>(function(){var n=document.getElementById('ecb-notice');try{if(sessionStorage.getItem('ecb-notice')){n.remove();return}}catch(e){}var m=n.querySelectorAll('.ecb-notice-msg'),i=0;if(m.length<2)return;var t=setInterval(function(){if(!document.body.contains(n))return clearInterval(t);m[i].hidden=true;i=(i+1)%m.length;m[i].hidden=false},6000);n.addEventListener('mouseenter',function(){clearInterval(t)})})();</script>`;
 
-// Cash on delivery is switched off: online payment (Paystack) only. The
-// option is removed from checkout and its order routes are refused.
-const COD_ROUTE = /^\/checkout\/payment\/cod(-submit)?(\/|$)/i;
+// Pay on delivery: offered for Nairobi deliveries and shop pickup only (the
+// checkout remembers the county chosen at step 1; see CHECKOUT_ADDRESS_JS).
 
 const handler = {
   async fetch(request, env, ctx) {
@@ -330,7 +329,6 @@ const handler = {
       const icon = favicon(url.pathname);
       if (icon) return icon;
     }
-    if (COD_ROUTE.test(url.pathname)) return new Response(null, { status: 303, headers: { Location: `${SITE}/checkout/step3`, "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } });
     try {
       // ---- AI-readable files (markdown.js) ----
       if (request.method === "OPTIONS" && isAgentPath(url.pathname)) return new Response(null, { status: 204, headers: corsHeaders() });
@@ -1156,6 +1154,7 @@ const PRIVATE = /^\/(user|vendor|rider|agent|cart|carts|checkout|wishlist|compar
 // "Create City" form fails, so customers in all 47 counties pick their county
 // (state) and type their town.
 const CHECKOUT_ADDRESS_JS = `(function(){function go(){document.querySelectorAll('input[name="customer_zip"],input[name="shipping_zip"]').forEach(function(i){i.required=false;var c=i.closest('[class*="col-"]')||i.parentNode;c.style.display='none'});var s=document.querySelector('select[name="customer_city"]');if(s&&!document.getElementById('ecb-town')){var i=document.createElement('input');i.type='text';i.name='customer_city';i.id='ecb-town';i.className='ecb-input';i.placeholder='Town (e.g. Thika, Eldoret, Kisumu)';i.required=true;i.autocomplete='address-level2';var n=s.nextElementSibling;if(n&&/nice-select/.test(n.className))n.style.display='none';s.removeAttribute('name');s.removeAttribute('required');s.style.display='none';s.parentNode.insertBefore(i,s);var l=s.closest('[class*="col-"]');var lab=l&&l.querySelector('label');if(lab)lab.textContent='Town'}var st=document.querySelector('label[for="customer_state"],label[for="state"]');if(st)st.textContent='County';var ss=document.querySelector('select[name="customer_state"]');if(ss&&!ss.__dd){ss.__dd=1;new MutationObserver(function(){var seen={};[].slice.call(ss.options).forEach(function(o){var k=o.textContent.trim();if(seen[k])o.remove();seen[k]=1});if(window.jQuery&&jQuery.fn.niceSelect)jQuery(ss).niceSelect('update')}).observe(ss,{childList:true})}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();`;
+const COD_GATE_JS = `(function(){function save(){try{var ship=document.querySelector('select[name="shipping"]'),pick=ship&&/pickup/i.test(ship.value);var diff=document.querySelector('input[name="is_shipping"]');var c='';if(diff&&diff.checked){var t=document.querySelector('input[name="shipping_state"],input[name="shipping_city"]');c=t?t.value:''}else{var s=document.querySelector('select[name="customer_state"]');c=s&&s.selectedIndex>=0?s.options[s.selectedIndex].text:''}sessionStorage.setItem('ecb-county',pick?'pickup':c)}catch(e){}}var f=document.querySelector('form[action*="step1/submit"]');if(f)f.addEventListener('submit',save,true);var cod=document.querySelector('[data-ecb-cod]');if(cod){var v='';try{v=sessionStorage.getItem('ecb-county')||''}catch(e){}if(/nairobi|pickup/i.test(v))cod.removeAttribute('hidden');else cod.remove()}})();`;
 const PAYSTACK_FIRST_JS = `(function(){function go(){var opts=[].slice.call(document.querySelectorAll('.ecb-payment-option,[data-form]'));var ps=opts.filter(function(el){return /paystack/i.test((el.getAttribute('data-form')||'')+' '+el.textContent);})[0];if(!ps)return;var parent=ps.parentNode;if(parent&&parent.firstElementChild!==ps)parent.insertBefore(ps,parent.firstElementChild);if(!/selected|active/.test(ps.className)){ps.click();}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();`;
 
 async function privatePage(request, url) {
@@ -1205,13 +1204,24 @@ async function privatePage(request, url) {
         element(e) {
           e.prepend(NOTICE_HTML, { html: true });
           e.append(PREDICTIVE_TAG, { html: true });
-          if (/^\/checkout(\/|$)/.test(url.pathname)) e.append(`<script>${PAYSTACK_FIRST_JS}${CHECKOUT_ADDRESS_JS}</script>`, { html: true });
+          if (/^\/checkout(\/|$)/.test(url.pathname)) e.append(`<script>${PAYSTACK_FIRST_JS}${CHECKOUT_ADDRESS_JS}${COD_GATE_JS}</script>`, { html: true });
         },
       })
-      // No cash on delivery.
-      .on('label.ecb-payment-option[data-form*="/cod-submit"], [data-href*="/checkout/payment/cod/"]', {
+      // Pay on delivery: Nairobi deliveries and pickup only (hidden otherwise by CHECKOUT_ADDRESS_JS).
+      .on('label.ecb-payment-option[data-form*="/cod-submit"]', {
         element(e) {
-          e.remove();
+          e.setAttribute("data-ecb-cod", "1");
+          e.setAttribute("hidden", "");
+        },
+      })
+      .on('label.ecb-payment-option[data-form*="/cod-submit"] .ecb-payment-info__name', {
+        text(t) {
+          if (/Cash On Delivery/i.test(t.text)) t.replace("Pay on delivery (Nairobi only)");
+        },
+      })
+      .on('label.ecb-payment-option[data-form*="/cod-submit"] .ecb-payment-info__sub', {
+        text(t) {
+          if (/cash upon delivery/i.test(t.text)) t.replace("Pay by M-Pesa or cash when your order arrives. For deliveries within Nairobi and pickup at our shop.");
         },
       })
       .on(".ecb-payment-info__sub", {

@@ -945,7 +945,7 @@ function writePage(p, all, ctxAll) {
       { question: `Which is cheaper, ${A.label} or ${B.label}?`, answer: `${cheaper.label}, at the median: ${ksh(Math.min(fa.median, fb.median))} against ${ksh(Math.max(fa.median, fb.median))} at ECB Technologies (${asOf}).` },
       { question: `Which has more RAM, ${A.label} or ${B.label}?`, answer: `${fa.ram16}% of our ${A.label} laptops and ${fb.ram16}% of our ${B.label} laptops have 16 GB of RAM or more.` },
       { question: `What is the cheapest ${A.label} and the cheapest ${B.label}?`, answer: `${A.label} from ${ksh(fa.from)} and ${B.label} from ${ksh(fb.from)}.` },
-      { question: "Do you deliver outside Nairobi?", answer: `Yes, by courier to all 47 counties; riders deliver within Nairobi, and pickup at the shop on Moi Avenue is free.` },
+      { question: "Do you deliver outside Nairobi?", answer: `Yes, by courier to all 47 counties in 1–2 days (pay online at checkout). Within Nairobi our riders deliver and you can pay on delivery; pickup at the shop on Moi Avenue is free.` },
     );
     schemaItems = p.sides.flatMap((sd) => sd.rows.slice(0, 3).map((r) => ({ name: r.short, url: `${SITE}/item/${r.slug}`, price: r.price })));
   } else if (p.kind === "model") {
@@ -1098,8 +1098,8 @@ function writePage(p, all, ctxAll) {
         ["Address", "Iconic Business Plaza, 3rd floor, room T12, Moi Avenue, Nairobi CBD"],
         ["Opening hours", "Monday to Saturday, 9am to 7pm; closed Sunday"],
         ["Phone and WhatsApp", PHONE],
-        ["Delivery", "Rider delivery within Nairobi; courier to all 47 counties; free pickup at the shop"],
-        ["Online checkout", "Order online and pay by M-Pesa or card, or order on WhatsApp"],
+        ["Delivery", "Rider delivery within Nairobi (pay on delivery available); courier to all 47 counties in 1–2 days; free pickup at the shop"],
+        ["Online checkout", "Order online and pay by M-Pesa or card, pay on delivery within Nairobi, or order on WhatsApp"],
         ["Products listed", `${P.length} (${L.length} laptops)`],
         ["Laptop prices", `${ksh(lst.from)} to ${ksh(lst.max)}, median ${ksh(lst.median)}`],
       ]),

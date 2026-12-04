@@ -34,7 +34,7 @@ export const INFO_PAGES = {
   "/about": ["About ECB Technologies", "Who ECB Technologies is and how the shop in Nairobi CBD works."],
   "/contact": ["Contact ECB Technologies", "Address, phone, WhatsApp, email and opening hours of the shop on Moi Avenue, Nairobi CBD."],
   "/faq": ["Frequently asked questions", "Answers about ordering, accounts, returns and support at ECB Technologies."],
-  "/delivery": ["Delivery across Kenya", "How ECB Technologies delivers: riders in Nairobi, courier to all 47 counties, free pickup in Nairobi CBD."],
+  "/delivery": ["Delivery across Kenya", "How ECB Technologies delivers: riders in Nairobi with pay on delivery, courier to all 47 counties in 1-2 days, free pickup in Nairobi CBD."],
   "/hp-vs-dell-vs-lenovo-laptops-kenya": ["HP vs Dell vs Lenovo laptops in Kenya", "Models, starting prices and series of HP, Dell and Lenovo laptops at ECB Technologies."],
   "/privacy": ["Privacy policy", "How ECB Technologies collects and uses personal information."],
   "/terms": ["Terms and conditions", "The terms for buying from ECB Technologies."],
@@ -218,7 +218,7 @@ function renderProduct(html, seo) {
   if (specs.length) lines.push("## Specifications", "", "| Spec | Value |", "| --- | --- |", ...specs.map(([k, v]) => `| ${k.replace(/\|/g, "\\|")} | ${v.replace(/\|/g, "\\|")} |`));
   else if (rest.trim()) lines.push("## Description", "", htmlToMd(rest));
   if (p.image) lines.push("", "## Photo", "", `![${esc(p.name)}](${p.image})`);
-  lines.push("", "## How to buy", "", "- Order online on the product page, or on WhatsApp: +254717040531", "- Pay online at checkout by M-Pesa or card (Paystack)", "- Free pickup in Nairobi CBD, rider delivery in Nairobi, courier to all 47 counties");
+  lines.push("", "## How to buy", "", "- Order online on the product page, or on WhatsApp: +254717040531", "- Pay online at checkout by M-Pesa or card (Paystack), or pay on delivery within Nairobi", "- Free pickup in Nairobi CBD, rider delivery in Nairobi, courier to all 47 counties in 1-2 days");
   return {
     title: p.name || seo.title,
     summary: seo.description || `${p.name} at ECB Technologies, Nairobi CBD.`,

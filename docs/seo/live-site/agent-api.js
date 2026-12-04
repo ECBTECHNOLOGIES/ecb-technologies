@@ -143,7 +143,7 @@ Descriptions: [OpenAPI](${SITE}/api/openapi.json), [API catalog (RFC 9727)](${SI
 
 ## Credential use
 
-None. Do not send passwords, tokens or cookies. Agents must not create customer accounts, sign in, or place orders on a person's behalf without that person: purchases are made by a person at checkout (customer account at ${SITE}/user/register; payment by M-Pesa or card through Paystack).
+None. Do not send passwords, tokens or cookies. Agents must not create customer accounts, sign in, or place orders on a person's behalf without that person: purchases are made by a person at checkout (customer account at ${SITE}/user/register; payment by M-Pesa or card through Paystack, or pay on delivery within Nairobi; courier delivery outside Nairobi takes 1-2 days).
 
 ## Etiquette
 
