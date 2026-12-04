@@ -45,6 +45,10 @@ const PHONE = "0717 040 531";
 
 // ---------- specs from the product address ----------
 
+// Address stem (slug without the shop's code) -> corrected specs.
+export const SPEC_FIXES = {
+  "lenovo-thinkpad-t14s-i7-10th-gen-16-512-ssd-gb-non-touch": { ram: 32 }, // owner, 4 Dec 2026: 32/512
+};
 export function specsOf(slug) {
   const s = `-${slug.toLowerCase()}-`;
   let ram = null;
@@ -71,6 +75,11 @@ export function specsOf(slug) {
     tier = m ? { 3: 2, 5: 3, 7: 4, 9: 5 }[m[1]] : 3;
   }
   const gen = genOf(slug);
+  // Products whose address states an old spec (the shop keeps the address
+  // when the name is corrected): the corrected values.
+  const fix = SPEC_FIXES[slug.replace(/-[a-z0-9]{9,10}$/, "")];
+  if (fix && fix.ram) ram = fix.ram;
+  if (fix && fix.ssd) ssd = fix.ssd;
   return {
     cpu,
     tier,
