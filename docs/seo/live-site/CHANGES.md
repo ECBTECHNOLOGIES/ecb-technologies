@@ -1630,3 +1630,10 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - Home "Why Shop With ECB Technologies?": the six promises are links
   (genuine-laptop guide, warranty terms, delivery, payment, contact, shop
   page) with a hover effect. Worker VERSION 165.
+
+## 2026-12-04: HP ProBook 4 G1i named as ProBook 440
+- Ids 1139 (Ultra 5) and 1140 (Ultra 7): names now "HP ProBook 4 G1i
+  (ProBook 440) …" and specs carry "Series: HP ProBook 4 G1i, the successor
+  to the ProBook 440", so ProBook 440 searches find them. Addresses
+  unchanged. Official photos not added: hp.com refuses automated access and
+  Icecat needs HP's part number (from the box/invoice). VERSION 166.
