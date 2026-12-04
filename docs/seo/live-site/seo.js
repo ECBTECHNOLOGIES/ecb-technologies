@@ -253,7 +253,14 @@ export function extractSeo(html, url, base) {
         price: String(price),
         availability: outStock ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
         seller: { "@id": `${SITE}/#store` },
+        // Terms: free returns within 7 days of purchase.
+        hasMerchantReturnPolicy: { "@type": "MerchantReturnPolicy", applicableCountry: "KE", returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow", merchantReturnDays: 7, returnFees: "https://schema.org/FreeReturn" },
       };
+      // Condition only where the listing states it (the shop's own condition
+      // field is empty): Ex-UK/refurbished, or "Brand new" in the description.
+      const condText = `${name} ${slug} ${description || ""}`;
+      if (/\bex[- ]?uk\b|refurbished/i.test(condText)) product.offers.itemCondition = "https://schema.org/RefurbishedCondition";
+      else if (/\bbrand[- ]new\b/i.test(condText)) product.offers.itemCondition = "https://schema.org/NewCondition";
     }
     const crumbs = [["Home", `${SITE}/`]];
     if (category) crumbs.push([category[1], `${SITE}/category/${category[0]}`]);

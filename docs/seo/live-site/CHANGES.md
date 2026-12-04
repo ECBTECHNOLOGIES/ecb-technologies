@@ -1677,3 +1677,20 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   the new product (`slug-renames.js`). 750 had been edited to the new laptop
   first, but GeniusCart kept its old "omnibook-5-flip" address, so a fresh
   product was created instead. Speed worker VERSION 171.
+
+## 2026-12-04: AI search checklist pass
+- Checked: AI and search bots get 200; no nosnippet; robots meta allows full
+  snippets; llms.txt, llms-full.txt and .md pages live; real 404s; prices
+  in the HTML and Product JSON-LD; menus are plain links.
+- /about rewritten (`about.js`, served like the other static pages): one-line
+  description of the shop and a facts table (address, hours, contact, what we
+  sell, condition, warranty, returns, payment, delivery, VAT). The theme's
+  text claimed 24/7 support, "no grey-market imports" and unsourced
+  customer/order counts; those are gone.
+- Product JSON-LD: `hasMerchantReturnPolicy` (7 days, free, per terms) and
+  `itemCondition` where the listing says Ex-UK/refurbished or brand new.
+- GA4 event `ai_referral` (ai_source, landing_page) once per session for
+  visits from ChatGPT, Perplexity, Claude, Gemini, Copilot, Meta AI, Grok,
+  DeepSeek, or utm_source=chatgpt.com.
+- Header search button gets `aria-label="Search"`.
+- Speed worker VERSION 174.

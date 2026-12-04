@@ -61,6 +61,8 @@ import {
 import { STATIC_PAGES } from "./static-pages.js";
 import { TERMS, TERMS_UPDATED } from "./terms.js";
 STATIC_PAGES["/terms"] = TERMS;
+import { ABOUT } from "./about.js";
+STATIC_PAGES["/about"] = ABOUT;
 import { CATEGORY_SEO } from "./keyword-map.js";
 import { specsOf, specLine, shortName, brandsComparison } from "./pseo.js";
 import { POSTERS, postersHtml } from "./posters.js";
@@ -88,7 +90,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "171";
+const VERSION = "174";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -252,7 +254,7 @@ function analyticsTags(url) {
     const path = url.pathname;
     // Shop events: product views, add to cart, checkout steps, paid orders
     // (Paystack returns to /checkout/payment/return), WhatsApp and call taps.
-    const ev = `(function(){function g(){if(window.gtag)gtag.apply(null,arguments)}var p=${JSON.stringify(path)};if(/^\\/item\\//.test(p)){var n=document.querySelector('h1'),pr=document.querySelector('meta[property="product:price:amount"]');g('event','view_item',{currency:'KES',value:pr?+pr.content:undefined,items:[{item_id:p.slice(6),item_name:n?n.textContent.trim():p}]})}if(/^\\/checkout\\/?$/.test(p))g('event','begin_checkout',{currency:'KES'});if(/^\\/checkout\\/step3/.test(p))g('event','add_payment_info',{currency:'KES',payment_type:'Paystack'});if(/^\\/checkout\\/payment\\/return/.test(p))g('event','purchase',{currency:'KES',transaction_id:'web-'+Date.now()});document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.add_cart_click,[data-href*="/addcart/"]');if(a){var m=(a.getAttribute('data-href')||'').match(/addcart\\/(\\d+)/);g('event','add_to_cart',{currency:'KES',items:[{item_id:m?m[1]:''}]})}},true)})();`;
+    const ev = `(function(){function g(){if(window.gtag)gtag.apply(null,arguments)}var p=${JSON.stringify(path)};if(/^\\/item\\//.test(p)){var n=document.querySelector('h1'),pr=document.querySelector('meta[property="product:price:amount"]');g('event','view_item',{currency:'KES',value:pr?+pr.content:undefined,items:[{item_id:p.slice(6),item_name:n?n.textContent.trim():p}]})}if(/^\\/checkout\\/?$/.test(p))g('event','begin_checkout',{currency:'KES'});if(/^\\/checkout\\/step3/.test(p))g('event','add_payment_info',{currency:'KES',payment_type:'Paystack'});if(/^\\/checkout\\/payment\\/return/.test(p))g('event','purchase',{currency:'KES',transaction_id:'web-'+Date.now()});try{var r=document.referrer,q=new URLSearchParams(location.search).get('utm_source')||'',s=(r.match(/^https?:\\/\\/([^\\/]+)/)||[])[1]||'',ai=/(^|\\.)(chatgpt\\.com|chat\\.openai\\.com|perplexity\\.ai|claude\\.ai|gemini\\.google\\.com|copilot\\.microsoft\\.com|meta\\.ai|grok\\.com|chat\\.deepseek\\.com)$/.exec(s)||/^(chatgpt\\.com|openai|perplexity|claude|gemini|copilot)/i.exec(q);if(ai&&!sessionStorage.getItem('ecb-ai')){sessionStorage.setItem('ecb-ai','1');g('event','ai_referral',{ai_source:(s||q).replace(/^www\\./,''),landing_page:p})}}catch(x){}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.add_cart_click,[data-href*="/addcart/"]');if(a){var m=(a.getAttribute('data-href')||'').match(/addcart\\/(\\d+)/);g('event','add_to_cart',{currency:'KES',items:[{item_id:m?m[1]:''}]})}},true)})();`;
     out += `<script async src="https://www.googletagmanager.com/gtag/js?id=${id}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${id}');${ev}</script>`;
   }
   if (/^\d{10,20}$/.test(cfg.fbPixel || "")) {
@@ -803,7 +805,7 @@ async function staticPage(request, url, env, ctx) {
   if (url.pathname === "/terms") modified = TERMS_UPDATED;
   return shellPage(request, url, {
     h1: p.title,
-    title: `${p.title} | ECB Technologies`.length <= 60 ? `${p.title} | ECB Technologies` : p.title,
+    title: p.docTitle || (`${p.title} | ECB Technologies`.length <= 60 ? `${p.title} | ECB Technologies` : p.title),
     description: p.meta,
     content: `<style>${RESEARCH_CSS}${PSEO_CSS}</style><div class="ecb-rs ecb-pg ecb-guide-page">${p.body}</div>`,
     crumbs: p.crumbs || [["Guides", `${SITE}/guides`]],
@@ -1925,6 +1927,8 @@ function fixHtml(html, url) {
   // One spelling of the address everywhere (name, address and phone must
   // match across the site, Google Business Profile and directories).
   html = html.replace(/Iconic Business Centre,\s*T12/g, "Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD");
+  // The header search button is an icon only: give it a name (agents and screen readers).
+  html = html.replace(/<button class="btn btn-primary search-icn" type="submit"(?![^>]*aria-label)/g, '<button class="btn btn-primary search-icn" type="submit" aria-label="Search"');
   // Tracking pixels inside <noscript> (not parsed as elements): empty alt.
   html = html.replace(/<img height="1" width="1" style="display:none"(?![^>]*\balt=)/g, '<img alt="" height="1" width="1" style="display:none"');
   // The shop is closed on Sundays.
