@@ -88,7 +88,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "160";
+const VERSION = "161";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -500,7 +500,7 @@ function textFile(request, body, maxAge, type = "text/plain") {
 const MIN_SHARE_OF_LAST_GOOD = 0.8;
 const MIN_PRODUCTS_ABSOLUTE = 300; // the catalogue has had 600+ products since November 2026
 async function productList(ctx) {
-  const key = `${SITE}/__ecb/products/v11`;
+  const key = `${SITE}/__ecb/products/v12`;
   const hit = await caches.default.match(key);
   if (hit) return hit.json();
   let lastGood = null;

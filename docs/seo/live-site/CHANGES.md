@@ -1586,3 +1586,14 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   corrects text still stored in the shop's database on the way out (older
   product descriptions; footer "Iconic Business Centre,T12"), including
   markdown copies and the cart/checkout footer. Worker VERSION 160.
+
+## 2026-12-04: specifications for every product
+- 153 products had no spec list (140 added in December, 13 older: LW UPS,
+  Kaspersky, Epson L14150, monitors, Pixels, some laptops). Each now has
+  the shop's "Key: value" spec block built only from facts in its name
+  (processor/generation, RAM, storage, display, graphics, OS, features,
+  colour, SIM, screen-size range, load, ink colour, capacity, connection)
+  plus condition and warranty per the terms, then a description.
+  Script: scripts/live-site/specfix.js. 819/819 products now have specs.
+- The saves renamed 147 product addresses: all added to SLUG_RENAMES and
+  verified (147/147 301 to the live page). Product list cache v12, VERSION 161.
