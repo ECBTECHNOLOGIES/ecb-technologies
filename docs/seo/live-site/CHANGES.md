@@ -1657,3 +1657,9 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   additions (KV `guides-additions` rewritten) and the student-laptops
   checklist. The 80% charge-limit tips and phone-battery advice are unchanged.
 - Speed worker VERSION 170.
+
+## 2026-12-04: Kenya-only WAF rule lets Google's favicon fetcher through
+- Custom rule "Kenya only …" now also skips requests from Google's network
+  (`and not ip.src.asnum in {15169}`). Google's favicon fetcher is not a
+  verified bot, so it was blocked and Google kept the old icon. Note: this
+  also lets Google Cloud-hosted traffic past the country block.
