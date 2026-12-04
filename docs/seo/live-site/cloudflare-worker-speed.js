@@ -88,7 +88,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "166";
+const VERSION = "167";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -260,8 +260,10 @@ function analyticsTags(url) {
 }
 
 // Favicon (ECB logo): every size is served by this worker; pages link them.
-const ICON_V = "2";
-const ICON_LINKS = `<link rel="icon" href="/favicon.ico?v=${ICON_V}" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=${ICON_V}"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=${ICON_V}"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=${ICON_V}"><link rel="manifest" href="/site.webmanifest?v=${ICON_V}"><meta name="theme-color" content="#ffffff">`;
+const ICON_V = "3";
+// Google fetches only /favicon.ico (the one icon path the Kenya-only rule
+// lets every visitor reach), so the ICO carries every size up to 256 px.
+const ICON_LINKS = `<link rel="icon" href="/favicon.ico?v=${ICON_V}" sizes="16x16 24x24 32x32 48x48 64x64 128x128 256x256"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=${ICON_V}"><link rel="manifest" href="/site.webmanifest?v=${ICON_V}"><meta name="theme-color" content="#ffffff">`;
 const WEBMANIFEST = JSON.stringify({ name: "ECB Technologies", short_name: "ECB", start_url: "/", display: "browser", background_color: "#ffffff", theme_color: "#ffffff", icons: [{ src: "/favicon-192.png", sizes: "192x192", type: "image/png" }, { src: "/favicon-512.png", sizes: "512x512", type: "image/png" }] });
 function favicon(path) {
   if (path === "/site.webmanifest") return new Response(WEBMANIFEST, { headers: { "Content-Type": "application/manifest+json", "Cache-Control": "public, max-age=86400" } });

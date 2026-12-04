@@ -1637,3 +1637,11 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   to the ProBook 440", so ProBook 440 searches find them. Addresses
   unchanged. Official photos not added: hp.com refuses automated access and
   Icecat needs HP's part number (from the box/invoice). VERSION 166.
+
+## 2026-12-04: favicon Google can fetch
+- Google still showed the old icon: the HD PNG icons were blocked for
+  non-Kenyan requests by the Kenya-only rule (only /favicon.ico is exempt),
+  and the rule change to fix that was refused by a permission check.
+  /favicon.ico now carries the new logo at 16-256 px and is the only
+  rel="icon" link (ICON_V 3), so Google needs no blocked file. Verified from
+  outside Kenya: 200, new ICO, all 7 sizes. VERSION 167.
