@@ -1608,3 +1608,15 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   (Nairobi riders with pay on delivery; courier to all 47 counties in 1-2
   days, paid online; free pickup). Same wording in guides, FAQs, how-to-buy
   markdown and agent docs. Worker VERSION 162.
+
+## 2026-12-04: Oraimo products, X270 price, new favicon
+- 47 Oraimo products added (power banks, neckbands, earbuds, earphones,
+  headphones, clippers, trimmers, blenders, OCM car mounts) with spec lists
+  in the same save. Duplicates in the list were added once; OTW-371 and
+  OTW-672 took the first listed price (3,200 / 4,300). 17 have official
+  photos from ke.oraimo.com (6 each); 30 are on the placeholder card.
+- ThinkPad X270 i5 7th Gen (id 997): KSh 34,000 -> 23,000 (owner).
+- Favicon redrawn from the owner's logo: red ECB, blue TECHNOLOGIES,
+  "QUALITY AT ALL COSTS" on the large sizes; ICON_V 2 so caches refetch.
+  The Cloudflare rule change that lets Google's network fetch it was
+  refused by a permission check: owner to apply (see chat). VERSION 163.
