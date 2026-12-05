@@ -1745,3 +1745,13 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - Organization/LocalBusiness `logo` changed from that 200×50 header logo to
   /favicon-512.png (square; Google wants logos ≥112×112). The homepage no
   longer references the old wide logo at all. Speed worker VERSION 180.
+
+## 2026-12-05: Lenovo ThinkPad price list
+- Applied the owner's Lenovo list (61 Ex-UK + 7 brand new) in the admin: 50
+  prices changed, 17 already matched. List item 7 (Yoga 11E 4/128) and item 6
+  (Yoga N23S 4/128) are both on the site as separate listings; both now 15,000.
+- List item 52 (T14s i7 11th 16GB/512 Touch, 55,000) has no matching listing:
+  the site's T14s 11th Touch (id 1013) is 32GB at 52,000, left unchanged.
+- Product 1064's slug changed from "...-16-512-..." to "...-32-512-...";
+  301 added in slug-renames.js and the new slug in catalog-map.js.
+  Speed worker VERSION 181.
