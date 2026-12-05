@@ -1713,3 +1713,18 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   (Cloudflare API); `/assets/*` otherwise bypasses the worker. Requests from
   Google's favicon fetcher (UA "Google Favicon") to those files get the square
   favicon.ico; everyone else gets the logo as before. Speed worker VERSION 176.
+
+## 2026-12-05: product SEO audit (all 865 active products)
+- Checked every live product page: title, meta description, H1, main photo
+  with alt text, Product schema, price. Specs: all products have a spec list
+  (327 sit inside pasted Gemini markup but render as the spec table).
+- Generated meta descriptions no longer cut the product name mid-word
+  ("…512 GB SSD NON for KSh"): the name is shortened at a comma or word,
+  dangling words are dropped, and the closing phrase is dropped before
+  anything is cut. Result: 864/864 pages have a 70–160 character description.
+- Fallback: if a product page has no description tag, use the shop's own
+  description text. Speed worker VERSION 178.
+- Still open: 95 products on the "photo coming soon" card (no exact-model
+  photos found on brand sites, Saruk, Avechi, Laptop Clinic); MSI MAG
+  275UPD E14 (id 701) priced KSh 5,700,027 in the admin, left out of the
+  schema offer until corrected.

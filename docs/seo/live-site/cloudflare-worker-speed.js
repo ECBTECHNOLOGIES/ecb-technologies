@@ -90,7 +90,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "176";
+const VERSION = "178";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -1881,7 +1881,19 @@ function fixHtml(html, url) {
       const price = live > 0 && live < 2000000 ? ` for KSh ${live.toLocaleString("en-US")}` : "";
       const clean = decode(name).replace(/\s+/g, " ").trim();
       let d = `${clean}${price} at ECB Technologies, Moi Avenue, Nairobi CBD.${sp ? ` ${sp}.` : ""} Delivery to all 47 counties; free pickup.`;
-      if (d.length > 158) d = `${clean.slice(0, 70).replace(/\s+\S*$/, "")}${price} at ECB Technologies, Nairobi CBD.${sp ? ` ${sp}.` : ""} Delivery across Kenya.`;
+      if (d.length > 158) {
+        // Shorten the name at a comma or "|" if possible, else at a word, and
+        // never end on a dangling word ("NON", "WITH", "AND").
+        let short = clean.slice(0, 72);
+        const sep = Math.max(short.lastIndexOf(","), short.lastIndexOf(" | "));
+        short = sep > 30 ? short.slice(0, sep) : clean.length > 72 ? short.replace(/\s+\S*$/, "") : short;
+        while (/\s(non|no|with|and|for|of|&|-|\/)$/i.test(short)) short = short.replace(/\s+\S*$/, "");
+        short = short.replace(/[\s,|–-]+$/, "");
+        const parts = [`${short}${price} at ECB Technologies, Nairobi CBD.`, sp ? ` ${sp}.` : "", " Delivery across Kenya."];
+        d = parts.join("");
+        if (d.length > 160) d = parts[0] + parts[1];
+        if (d.length > 160) d = parts[0] + parts[2];
+      }
       description = d.slice(0, 160);
     } else if (name && live > 0 && live < 2000000) {
       // A description written in the admin may quote an older price: keep it
@@ -2563,7 +2575,9 @@ function rewrite(response, url, bundle, hints) {
           { html: true }
         );
         e.onEndTag((end) => {
-          const desc = isHome ? HOME_DESCRIPTION : hints.description;
+          // No description tag in the page: use ours, else the shop's own text
+          // (the theme prints it only as og:/twitter: tags on newer products).
+          const desc = isHome ? HOME_DESCRIPTION : hints.description || escapeHtml(seo.description || "");
           if (!hasDescription && desc) end.before(`<meta name="description" content="${desc}">`, { html: true });
           end.before(
             hints.noindex
