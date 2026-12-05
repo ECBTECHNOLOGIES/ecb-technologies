@@ -1703,3 +1703,13 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - Google's favicon service still held the old 200×50 wide logo on 4 Dec;
   it updates when Google recrawls the homepage (request indexing in Search
   Console to speed it up).
+
+## 2026-12-05: Google favicon, old icon address
+- The shop's favicon setting was its wide header logo
+  (`/assets/images/1789718740logopng.png`, 200×50), which is the icon
+  Google's favicon service still holds for www. Uploaded the square ECB icon as
+  the shop favicon in the admin (General settings → Favicon).
+- Worker routes added for the three header-logo files on www and apex
+  (Cloudflare API); `/assets/*` otherwise bypasses the worker. Requests from
+  Google's favicon fetcher (UA "Google Favicon") to those files get the square
+  favicon.ico; everyone else gets the logo as before. Speed worker VERSION 176.

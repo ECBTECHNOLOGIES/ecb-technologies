@@ -90,7 +90,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "175";
+const VERSION = "176";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -269,6 +269,7 @@ const ICON_V = "4";
 // lets every visitor reach), so the ICO carries every size up to 256 px.
 const ICON_LINKS = `<link rel="icon" href="/favicon.ico?v=${ICON_V}" sizes="16x16 24x24 32x32 48x48 64x64 128x128 256x256"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=${ICON_V}"><link rel="manifest" href="/site.webmanifest?v=${ICON_V}"><meta name="theme-color" content="#ffffff">`;
 const WEBMANIFEST = JSON.stringify({ name: "ECB Technologies", short_name: "ECB", start_url: "/", display: "browser", background_color: "#ffffff", theme_color: "#ffffff", icons: [{ src: "/favicon-192.png", sizes: "192x192", type: "image/png" }, { src: "/favicon-512.png", sizes: "512x512", type: "image/png" }] });
+const OLD_ICON_PATHS = new Set(["/assets/images/1789718740logopng.png", "/assets/images/1790340182logopng.png", "/assets/images/1789635341logopng.png"]);
 function favicon(path) {
   if (path === "/site.webmanifest") return new Response(WEBMANIFEST, { headers: { "Content-Type": "application/manifest+json", "Cache-Control": "public, max-age=86400" } });
   const f = FAVICONS[path];
@@ -334,6 +335,14 @@ const handler = {
     if (request.method === "GET" || request.method === "HEAD") {
       const icon = favicon(url.pathname);
       if (icon) return icon;
+      // The shop used its wide header logo as the favicon, so Google's favicon
+      // service stored that 200x50 image for www. When Google's favicon fetcher
+      // re-checks it, give it the square icon; people still get the logo.
+      if (OLD_ICON_PATHS.has(url.pathname) && /Google Favicon/i.test(request.headers.get("User-Agent") || "")) {
+        const r = favicon("/favicon.ico");
+        r.headers.set("Cache-Control", "no-store");
+        return r;
+      }
     }
     try {
       // ---- AI-readable files (markdown.js) ----
