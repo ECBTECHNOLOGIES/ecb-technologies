@@ -48,6 +48,7 @@ const PHONE = "0717 040 531";
 // Address stem (slug without the shop's code) -> corrected specs.
 export const SPEC_FIXES = {
   "lenovo-thinkpad-t14s-i7-10th-gen-16-512-ssd-gb-non-touch": { ram: 32 }, // owner, 4 Dec 2026: 32/512
+  "lenovo-thinkpad-t14s-i7-11th-gen-32-512-gb-sds-touchscreen": { ram: 16 }, // owner list, 5 Dec 2026: 11th gen 16/512 Touch
 };
 export function specsOf(slug) {
   const s = `-${slug.toLowerCase()}-`;

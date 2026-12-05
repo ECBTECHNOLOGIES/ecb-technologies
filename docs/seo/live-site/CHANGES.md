@@ -1777,3 +1777,12 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   HP S27Q 615 → 725, MSI MAG 275UPD 676 and 726 → 701. 301s added.
 - Saving 701, 910 and 899 changed their slugs; 301s and catalog-map entries
   added. Speed worker VERSION 183.
+
+## 2026-12-05: applied the owner's lists to the open questions
+- ThinkPad T14s i7 11th Gen Touch (1013): owner's list has it as 16GB/512GB
+  at 55,000. Admin name and description changed from 32GB to 16GB ("SDS"
+  typo fixed to SSD), price 52,000 → 55,000. The shop kept its old address
+  (with "32"), so SPEC_FIXES in pseo.js now gives 16 GB for it.
+- MSI MAG 275UPD E14 (618, 62,000, filed under Laptops): the owner's
+  confirmation line puts the monitor at 57,000, so 618 is hidden as a
+  duplicate of 701 (57,000, Gaming) and 301s to it. Speed worker VERSION 185.
