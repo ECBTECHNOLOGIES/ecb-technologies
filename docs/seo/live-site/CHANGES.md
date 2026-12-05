@@ -1735,3 +1735,13 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   returns are checked for technical issues before exchange, i.e. at the shop).
   Speed worker VERSION 179. In Search Console, open the issue and click
   "Validate fix".
+
+## 2026-12-05: favicon – Cloudflare logs
+- Cloudflare request logs: Google's favicon fetcher ("Google Favicon") asked
+  for the old wide logo `/assets/images/1789718740logopng.png` 30 times at
+  07:00–07:28 UTC on 5 Dec, minutes before the worker route that hands it the
+  square icon went live (07:28), so it got the old logo again. It has not come
+  back since; it fetched the new /favicon.ico 3 times.
+- Organization/LocalBusiness `logo` changed from that 200×50 header logo to
+  /favicon-512.png (square; Google wants logos ≥112×112). The homepage no
+  longer references the old wide logo at all. Speed worker VERSION 180.

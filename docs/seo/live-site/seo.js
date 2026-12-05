@@ -22,7 +22,9 @@ import { DUPE_CANONICAL } from "./dupes.js";
 export const SITE = "https://www.ecbtechkenya.com";
 const PHONE = "+254717040531";
 const WHATSAPP = "254717040531";
-const LOGO = `${SITE}/assets/images/1789718740logopng.png`;
+// Square logo (Google: logos at least 112x112; the wide 200x50 header logo was
+// also what Google kept as the favicon).
+const LOGO = `${SITE}/favicon-512.png`;
 export const SHARE_IMAGE = `${SITE}/ecb-assets/og.png`;
 // The shop's social profiles (owner-confirmed).
 export const SOCIALS = {
