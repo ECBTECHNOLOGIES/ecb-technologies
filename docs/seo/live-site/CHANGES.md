@@ -1755,3 +1755,12 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - Product 1064's slug changed from "...-16-512-..." to "...-32-512-...";
   301 added in slug-renames.js and the new slug in catalog-map.js.
   Speed worker VERSION 181.
+
+## 2026-12-05: duplicate listings
+- 38 duplicate product listings deactivated in the admin (identical name and
+  price within the same category): 36 monitor copies, EliteBook Folio 1040 G3
+  (967 → 529), EliteBook 840 G7 (483 at 36,000 → 484 at 38,000) and DJI Osmo
+  Pocket 4P Creator Combo (666 → 665). The kept listing in each group is the
+  one with the fullest description. Monitors still have one listing in PC
+  Accessories and one in Gaming. Each hidden page 301s to the kept one
+  (slug-renames.js). Speed worker VERSION 182.
