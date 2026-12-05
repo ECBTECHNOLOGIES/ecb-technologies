@@ -1764,3 +1764,16 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   one with the fullest description. Monitors still have one listing in PC
   Accessories and one in Gaming. Each hidden page 301s to the kept one
   (slug-renames.js). Speed worker VERSION 182.
+
+## 2026-12-05: accessories/desktops/monitors/printers price list
+- Checked the owner's full list (25 Ex-UK desktops, accessories, software,
+  monitor arms, UPS, scanners/projectors, monitors, Oraimo, watches, ink,
+  printers, audio/camera) against the site: every price already matched
+  except the three flagged typos, now fixed:
+  HP 524SA (910) 25,000.1 → 25,000; HP ScanJet 2600F1 (899) 42,500.4 →
+  42,500; MSI MAG 275UPD E14 (701) 5,700,027 → 57,000. (The two decimals were
+  stored as e.g. 25000.1, which the shop shows as 2,500,010.)
+- 4 more duplicates hidden (names differed slightly): HP S27 FHD 724 → 612,
+  HP S27Q 615 → 725, MSI MAG 275UPD 676 and 726 → 701. 301s added.
+- Saving 701, 910 and 899 changed their slugs; 301s and catalog-map entries
+  added. Speed worker VERSION 183.
