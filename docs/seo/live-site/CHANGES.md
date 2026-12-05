@@ -1694,3 +1694,12 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   DeepSeek, or utm_source=chatgpt.com.
 - Header search button gets `aria-label="Search"`.
 - Speed worker VERSION 174.
+
+## 2026-12-05: sharper favicon in browser tabs and Google
+- favicon.ico (16–256 px) and favicon-16/32/48.png now show only the red
+  "ECB" mark from the logo; the full logo was unreadable at 16–32 px. App
+  icons (apple-touch-icon, 192, 512) keep the full logo. ICON_V 4 (new icon
+  URL so browsers and Google refetch). Speed worker VERSION 175.
+- Google's favicon service still held the old 200×50 wide logo on 4 Dec;
+  it updates when Google recrawls the homepage (request indexing in Search
+  Console to speed it up).

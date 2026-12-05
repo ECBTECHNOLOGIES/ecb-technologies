@@ -90,7 +90,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "174";
+const VERSION = "175";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -264,7 +264,7 @@ function analyticsTags(url) {
 }
 
 // Favicon (ECB logo): every size is served by this worker; pages link them.
-const ICON_V = "3";
+const ICON_V = "4";
 // Google fetches only /favicon.ico (the one icon path the Kenya-only rule
 // lets every visitor reach), so the ICO carries every size up to 256 px.
 const ICON_LINKS = `<link rel="icon" href="/favicon.ico?v=${ICON_V}" sizes="16x16 24x24 32x32 48x48 64x64 128x128 256x256"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=${ICON_V}"><link rel="manifest" href="/site.webmanifest?v=${ICON_V}"><meta name="theme-color" content="#ffffff">`;
