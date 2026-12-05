@@ -1728,3 +1728,10 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   photos found on brand sites, Saruk, Avechi, Laptop Clinic); MSI MAG
   275UPD E14 (id 701) priced KSh 5,700,027 in the admin, left out of the
   schema offer until corrected.
+
+## 2026-12-05: return policy `returnMethod` (Search Console merchant listings)
+- Search Console flagged "Missing field returnMethod" in
+  offers.hasMerchantReturnPolicy. Added `returnMethod: ReturnInStore` (terms:
+  returns are checked for technical issues before exchange, i.e. at the shop).
+  Speed worker VERSION 179. In Search Console, open the issue and click
+  "Validate fix".
