@@ -1,0 +1,94 @@
+id	name	reason
+1127	North Bayou F80-XE Single Monitor Arm 17"-30", 2-9kg, White	not yet searched
+1128	North Bayou A5 / S7 Gaming Monitor Arm 27"-50", 2-18kg	not yet searched
+1129	North Bayou A6 / S8 Gaming Monitor Arm 27"-50", 2-18kg	not yet searched
+1130	North Bayou G65 Heavy Duty Dual Monitor Arm 27"-34"	not yet searched
+1131	DYL-2 Dual Monitor Arm 27"-32"	not yet searched
+1132	Z033 Triple Monitor Mount 15"-32", up to 6kg per arm	not yet searched
+1133	Z044 Quad Monitor Mount 13"-27", up to 8kg per arm	not yet searched
+1134	Zeno MP1 VESA Adapter for Non-VESA Monitors 17"-27", up to 6.5kg	not yet searched
+1135	HP 15 Core i7 13th Gen, 8GB RAM, 512GB SSD	not yet searched
+1136	HP 240 G10 Core i5 11th Gen, 8GB RAM, 512GB SSD	not yet searched
+1137	HP OmniBook 3 Core 3 15th Gen, 8GB RAM, 256GB SSD, 14" 2K	not yet searched
+1138	HP OmniBook 7 17" AI, Ultra 7 15th Gen, 32GB RAM, 1TB SSD, RTX 4050 6GB, Touchscreen	not yet searched
+1139	HP ProBook 4 G1i (ProBook 440) Ultra 5, 16GB RAM, 512GB SSD, DOS, 14"	not yet searched
+1140	HP ProBook 4 G1i (ProBook 440) Ultra 7, 16GB RAM, 512GB SSD, DOS, 14"	not yet searched
+1141	HP EliteBook 6 G1i Ultra 7 265U vPro, 16GB RAM, 512GB SSD, 14" WUXGA Touchscreen, Windows 11 Pro, Backlit (1-year warranty)	not yet searched
+1142	HP EliteBook 840 G11 Ultra 7, 16GB RAM, 512GB SSD, Windows 11 Pro, 14"	not yet searched
+1143	HP EliteBook 8 G1i Ultra 7 255U, 16GB RAM, 512GB SSD, 14", Windows 11 Pro	not yet searched
+1144	HP EliteBook 1040 G11 Core Ultra 7-165H, 16GB RAM, 512GB SSD, Windows 11, Fingerprint, Backlit, 14"	not yet searched
+1145	HP Victus 15-FA2787NR, Core i7 13th Gen, 16GB RAM, 512GB SSD, RTX 5060 8GB	not yet searched
+1146	HP HyperX Omen Core i7, 24GB RAM, 1TB SSD, RTX 5060 8GB, 16"	not yet searched
+1147	HP HyperX Omen 15 Ultra 7 155H, 16GB RAM, 1TB SSD, Windows 11, RTX 5060 8GB	not yet searched
+1148	HP Omen Slim 16-AN0119NR Ultra 9, 16GB RAM, 1TB SSD, RTX 5070 8GB	not yet searched
+1165	HP All-in-One Core Ultra 5 15th Gen, 8GB RAM, 512GB SSD, Touchscreen	not yet searched
+1166	HP All-in-One Core i7, 16GB RAM, 512GB SSD, 24" Non-Touch, White	not yet searched
+1167	HP ProOne 240 G10 All-in-One Core i7-1355U, 16GB RAM, 512GB SSD, 23.8" FHD, White	not yet searched
+1168	Lenovo IdeaCentre AIO Ultra 7 15th Gen, 16GB RAM, 512GB SSD, 27"	not yet searched
+1194	SanDisk Ultra Flair USB 3.0 Flash Disk 64GB	not yet searched
+1195	SanDisk Cruzer Glide USB 3.0 Flash Disk 128GB	not yet searched
+1196	SanDisk Ultra microSD Camera Card 64GB	not yet searched
+1197	SanDisk Ultra microSD Camera Card 128GB	not yet searched
+1198	Logitech H540 USB Headset	not yet searched
+1200	HP Conference Headset	not yet searched
+1201	iSmart Wireless Headset	not yet searched
+1202	Xstrike Me GK-989A Gaming Keyboard	not yet searched
+1203	5-in-1 Mobile Game Combo Pack	not yet searched
+1204	HP CS500 Keyboard	not yet searched
+1205	B033 Folding Bluetooth Keyboard with Touchpad	Only source found is a Jumia 'Generic' seller listing, not a brand official store
+1206	ONIKUMA 5-in-1 Mechanical Keyboard	not yet searched
+1208	MEETION MK12 Mechanical Keyboard	not yet searched
+1214	HP Wireless Rechargeable Mouse	not yet searched
+1216	HP M160 Wired Gaming Mouse	not yet searched
+1217	Lenovo M120 Pro Wired Mouse	not yet searched
+1218	HP S4000 Wireless Mouse	not yet searched
+1224	Dell OptiPlex 3050 Core i5 7th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	Only a 3050 Micro render without a source page stating the model; Icecat page found is the 3050 SFF
+1225	Dell OptiPlex 7050 Core i5, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
+1226	HP ProDesk 600 G2 Core i5 6th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	not yet searched
+1227	HP EliteDesk 800 G2 Core i5 6th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	not yet searched
+1228	HP EliteDesk 800 G3 Core i5 7th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	not yet searched
+1230	HP EliteDesk 800 G2 Core i7 6th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	not yet searched
+1231	HP ProDesk 600 G4 Core i5 8th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	not yet searched
+1233	HP ProDesk 600 G6 Mini Core i5 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)	not yet searched
+1234	Dell OptiPlex 5090 Micro Core i5 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)	Dell image found shows OptiPlex 5090 SFF, not the Micro chassis; no page confirming 5090 Micro photos
+1235	HP Elite Mini 800 G6 Core i5 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)	not yet searched
+1236	HP Elite Mini 800 G6 Core i7 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)	not yet searched
+1237	Dell OptiPlex 7090 Micro Core i7 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
+1238	HP EliteOne 800 G4 Core i5 8th Gen, 8GB RAM, 256GB SSD, 24" Non-Touch All-in-One (Ex-UK)	not yet searched
+1239	Dell OptiPlex 7480 Core i5 10th Gen, 8GB RAM, 256GB SSD, 24" Non-Touch All-in-One (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
+1241	Dell OptiPlex 7460 Core i5 8th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
+1242	HP ProOne 600 G5 Core i5 9th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)	not yet searched
+1243	Dell OptiPlex 7490 Core i5 10th Gen, 8GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
+1244	Dell OptiPlex 7480 Core i5 10th Gen, 8GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
+1245	HP ProOne 600 G6 Core i5 10th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)	not yet searched
+1246	HP EliteOne 800 G6 Core i5 10th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)	not yet searched
+1247	Dell OptiPlex 5490 Core i7 10th Gen, 16GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
+1252	Lenovo ThinkPad X1 Extreme Core i7-13800H, 16GB RAM, 1TB SSD, Touchscreen, NVIDIA RTX 2000 8GB (Ex-UK)	not yet searched
+1255	Dell Precision 7670 Core i7-12850HX, 64GB RAM, 512GB SSD, NVIDIA RTX A1000 4GB (Ex-UK)	not yet searched
+1256	Dell Precision 5690 Ultra 7 165H, 32GB RAM, 512GB SSD, NVIDIA RTX A1000 6GB (Ex-UK)	not yet searched
+1257	North Bayou G45 Heavy Duty Single Monitor Arm 22"-40", 2-15kg	not yet searched
+1258	North Bayou H180 Heavy Duty Dual Monitor Arm 17"-27", 2-9kg	not yet searched
+1259	Oraimo P5101 10,000mAh Power Bank	not yet searched
+1263	Oraimo OPB-727SQ Power Jet Power Bank	not yet searched
+1264	Oraimo OPB-1201 Power Bank	not yet searched
+1265	Oraimo OPB-P750Q Power Bank	not yet searched
+1266	Oraimo OPB-P300Q Power Bank	not yet searched
+1267	Oraimo OPB-7400Q Power Bank	not yet searched
+1268	Oraimo OPB-7100 Power Bank	not yet searched
+1270	Oraimo OPB-7102 Power Bank	not yet searched
+1278	Oraimo OTW-627 Wireless Earbuds	Official oraimo page found is for OTW-627S (SpaceBuds Fit); listing says OTW-627, suffix differs - not confirmed same model
+1282	Oraimo OTW-371 Wireless Earbuds	not yet searched
+1283	Oraimo OTW-672 Wireless Earbuds	not yet searched
+1285	Oraimo OTW-675 Wireless Earbuds	not yet searched
+1286	Oraimo OTW-323P Wireless Earbuds	not yet searched
+1287	Oraimo OTW-671 Wireless Earbuds	not yet searched
+1288	Oraimo 320S Earphones	not yet searched
+1290	Oraimo 610S Headphones	not yet searched
+1291	Oraimo 317 Headphones	not yet searched
+1293	Oraimo OPC-CL30C Hair Clipper	not yet searched
+1294	Oraimo Clipper 2 CL30 Hair Clipper	not yet searched
+1295	Oraimo CL30G Hair Clipper	not yet searched
+1297	Oraimo Trimmer 2 TR12	not yet searched
+1299	Oraimo TR280 Trimmer	not yet searched
+1303	Oraimo OCM-14	not yet searched
+1306	HP OmniBook 3 AI 14", Core 7, 16GB RAM, 512GB SSD, Touchscreen (with bag)	not yet searched
