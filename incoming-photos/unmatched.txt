@@ -68,27 +68,15 @@ id	name	reason
 1256	Dell Precision 5690 Ultra 7 165H, 32GB RAM, 512GB SSD, NVIDIA RTX A1000 6GB (Ex-UK)	not yet searched
 1257	North Bayou G45 Heavy Duty Single Monitor Arm 22"-40", 2-15kg	not yet searched
 1258	North Bayou H180 Heavy Duty Dual Monitor Arm 17"-27", 2-9kg	not yet searched
-1259	Oraimo P5101 10,000mAh Power Bank	not yet searched
-1263	Oraimo OPB-727SQ Power Jet Power Bank	not yet searched
-1264	Oraimo OPB-1201 Power Bank	not yet searched
+1264	Oraimo OPB-1201 Power Bank	Official oraimo page found is Traveler 15 'Model: OPB-1201P'; listing says OPB-1201 - suffix differs
 1265	Oraimo OPB-P750Q Power Bank	not yet searched
 1266	Oraimo OPB-P300Q Power Bank	not yet searched
 1267	Oraimo OPB-7400Q Power Bank	not yet searched
-1268	Oraimo OPB-7100 Power Bank	not yet searched
-1270	Oraimo OPB-7102 Power Bank	not yet searched
+1268	Oraimo OPB-7100 Power Bank	Official oraimo page found is Toast 22.5 Byte 'Model: OPB-7100Q'; listing says OPB-7100 - suffix differs
+1270	Oraimo OPB-7102 Power Bank	Official oraimo page found is MagPower 15 'OPB-7102W'; listing says OPB-7102 - suffix differs
 1278	Oraimo OTW-627 Wireless Earbuds	Official oraimo page found is for OTW-627S (SpaceBuds Fit); listing says OTW-627, suffix differs - not confirmed same model
-1282	Oraimo OTW-371 Wireless Earbuds	not yet searched
-1283	Oraimo OTW-672 Wireless Earbuds	not yet searched
-1285	Oraimo OTW-675 Wireless Earbuds	not yet searched
-1286	Oraimo OTW-323P Wireless Earbuds	not yet searched
+1282	Oraimo OTW-371 Wireless Earbuds	Official oraimo page found is OpenSnap Air 'OPN-371'; listing says OTW-371 - code differs, not confirmed same model
+1283	Oraimo OTW-672 Wireless Earbuds	Official oraimo page found is OpenCirclet 2 'OPN-672'; listing says OTW-672 - code differs, not confirmed same model
+1285	Oraimo OTW-675 Wireless Earbuds	Official oraimo page found is OpenArc 'OPN-675'; listing says OTW-675 - code differs, not confirmed same model
 1287	Oraimo OTW-671 Wireless Earbuds	not yet searched
-1288	Oraimo 320S Earphones	not yet searched
-1290	Oraimo 610S Headphones	not yet searched
-1291	Oraimo 317 Headphones	not yet searched
-1293	Oraimo OPC-CL30C Hair Clipper	not yet searched
-1294	Oraimo Clipper 2 CL30 Hair Clipper	not yet searched
-1295	Oraimo CL30G Hair Clipper	not yet searched
-1297	Oraimo Trimmer 2 TR12	not yet searched
-1299	Oraimo TR280 Trimmer	not yet searched
-1303	Oraimo OCM-14	not yet searched
 1306	HP OmniBook 3 AI 14", Core 7, 16GB RAM, 512GB SSD, Touchscreen (with bag)	not yet searched
