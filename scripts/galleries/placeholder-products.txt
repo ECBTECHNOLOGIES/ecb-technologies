@@ -1,0 +1,94 @@
+1306 | HP OmniBook 3 AI 14", Core 7, 16GB RAM, 512GB SSD, Touchscreen (with bag) | hp-omnibook-3-ai-14-core-7-16gb-ram-512gb-ssd-touchscreen-with-bag-s8e1306app
+1127 | North Bayou F80-XE Single Monitor Arm 17"-30", 2-9kg, White | north-bayou-f80-xe-single-monitor-arm-17-30-2-9kg-white-0yg4519xly
+1128 | North Bayou A5 / S7 Gaming Monitor Arm 27"-50", 2-18kg | north-bayou-a5-s7-gaming-monitor-arm-27-50-2-18kg-ipa47360oa
+1129 | North Bayou A6 / S8 Gaming Monitor Arm 27"-50", 2-18kg | north-bayou-a6-s8-gaming-monitor-arm-27-50-2-18kg-hil4738xi8
+1130 | North Bayou G65 Heavy Duty Dual Monitor Arm 27"-34" | north-bayou-g65-heavy-duty-dual-monitor-arm-27-34-anj4742sia
+1131 | DYL-2 Dual Monitor Arm 27"-32" | dyl-2-dual-monitor-arm-27-32-yra474493m
+1132 | Z033 Triple Monitor Mount 15"-32", up to 6kg per arm | z033-triple-monitor-mount-15-32-up-to-6kg-per-arm-vwd47465jo
+1133 | Z044 Quad Monitor Mount 13"-27", up to 8kg per arm | z044-quad-monitor-mount-13-27-up-to-8kg-per-arm-wxs4748qku
+1134 | Zeno MP1 VESA Adapter for Non-VESA Monitors 17"-27", up to 6.5kg | zeno-mp1-vesa-adapter-for-non-vesa-monitors-17-27-up-to-65kg-n6047500sr
+1135 | HP 15 Core i7 13th Gen, 8GB RAM, 512GB SSD | hp-15-core-i7-13th-gen-8gb-ram-512gb-ssd-io147528kh
+1136 | HP 240 G10 Core i5 11th Gen, 8GB RAM, 512GB SSD | hp-240-g10-core-i5-11th-gen-8gb-ram-512gb-ssd-4gp4754hf1
+1137 | HP OmniBook 3 Core 3 15th Gen, 8GB RAM, 256GB SSD, 14" 2K | hp-omnibook-3-core-3-15th-gen-8gb-ram-256gb-ssd-14-2k-j224756zwx
+1138 | HP OmniBook 7 17" AI, Ultra 7 15th Gen, 32GB RAM, 1TB SSD, RTX 4050 6GB, Touchscreen | hp-omnibook-7-17-ai-ultra-7-15th-gen-32gb-ram-1tb-ssd-rtx-4050-6gb-touchscreen-6gr47580sl
+1139 | HP ProBook 4 G1i (ProBook 440) Ultra 5, 16GB RAM, 512GB SSD, DOS, 14" | hp-probook-4-g1i-ultra-5-16gb-ram-512gb-ssd-dos-14-awp4760x2c
+1140 | HP ProBook 4 G1i (ProBook 440) Ultra 7, 16GB RAM, 512GB SSD, DOS, 14" | hp-probook-4-g1i-ultra-7-16gb-ram-512gb-ssd-dos-14-jkk4762jzw
+1141 | HP EliteBook 6 G1i Ultra 7 265U vPro, 16GB RAM, 512GB SSD, 14" WUXGA Touchscreen, Windows 11 Pro, Backlit (1-year warranty) | hp-elitebook-6-g1i-ultra-7-265u-vpro-16gb-ram-512gb-ssd-14-wuxga-touchscreen-windows-11-pro-backlit-1-year-warranty-wov4764zp7
+1142 | HP EliteBook 840 G11 Ultra 7, 16GB RAM, 512GB SSD, Windows 11 Pro, 14" | hp-elitebook-840-g11-ultra-7-16gb-ram-512gb-ssd-windows-11-pro-14-zzr4766rwk
+1143 | HP EliteBook 8 G1i Ultra 7 255U, 16GB RAM, 512GB SSD, 14", Windows 11 Pro | hp-elitebook-8-g1i-ultra-7-255u-16gb-ram-512gb-ssd-14-windows-11-pro-aqo4768byv
+1144 | HP EliteBook 1040 G11 Core Ultra 7-165H, 16GB RAM, 512GB SSD, Windows 11, Fingerprint, Backlit, 14" | hp-elitebook-1040-g11-core-ultra-7-165h-16gb-ram-512gb-ssd-windows-11-fingerprint-backlit-14-zll4770m0k
+1145 | HP Victus 15-FA2787NR, Core i7 13th Gen, 16GB RAM, 512GB SSD, RTX 5060 8GB | hp-victus-15-fa2787nr-core-i7-13th-gen-16gb-ram-512gb-ssd-rtx-5060-8gb-6hv4773nyc
+1146 | HP HyperX Omen Core i7, 24GB RAM, 1TB SSD, RTX 5060 8GB, 16" | hp-hyperx-omen-core-i7-24gb-ram-1tb-ssd-rtx-5060-8gb-16-ufj4775aqe
+1147 | HP HyperX Omen 15 Ultra 7 155H, 16GB RAM, 1TB SSD, Windows 11, RTX 5060 8GB | hp-hyperx-omen-15-ultra-7-155h-16gb-ram-1tb-ssd-windows-11-rtx-5060-8gb-gfm47778ty
+1148 | HP Omen Slim 16-AN0119NR Ultra 9, 16GB RAM, 1TB SSD, RTX 5070 8GB | hp-omen-slim-16-an0119nr-ultra-9-16gb-ram-1tb-ssd-rtx-5070-8gb-1i34779cna
+1165 | HP All-in-One Core Ultra 5 15th Gen, 8GB RAM, 512GB SSD, Touchscreen | hp-all-in-one-core-ultra-5-15th-gen-8gb-ram-512gb-ssd-touchscreen-boh48160th
+1166 | HP All-in-One Core i7, 16GB RAM, 512GB SSD, 24" Non-Touch, White | hp-all-in-one-core-i7-16gb-ram-512gb-ssd-24-non-touch-white-6174818u5j
+1167 | HP ProOne 240 G10 All-in-One Core i7-1355U, 16GB RAM, 512GB SSD, 23.8" FHD, White | hp-proone-240-g10-all-in-one-core-i7-1355u-16gb-ram-512gb-ssd-238-fhd-white-2jt4820mji
+1168 | Lenovo IdeaCentre AIO Ultra 7 15th Gen, 16GB RAM, 512GB SSD, 27" | lenovo-ideacentre-aio-ultra-7-15th-gen-16gb-ram-512gb-ssd-27-err4822sco
+1194 | SanDisk Ultra Flair USB 3.0 Flash Disk 64GB | sandisk-ultra-flair-usb-30-flash-disk-64gb-fg04877pwd
+1195 | SanDisk Cruzer Glide USB 3.0 Flash Disk 128GB | sandisk-cruzer-glide-usb-30-flash-disk-128gb-chk487991i
+1196 | SanDisk Ultra microSD Camera Card 64GB | sandisk-ultra-microsd-camera-card-64gb-g6p48823t4
+1197 | SanDisk Ultra microSD Camera Card 128GB | sandisk-ultra-microsd-camera-card-128gb-phm4884qlb
+1198 | Logitech H540 USB Headset | logitech-h540-usb-headset-knq4885hlr
+1200 | HP Conference Headset | hp-conference-headset-ilz4889e4f
+1201 | iSmart Wireless Headset | ismart-wireless-headset-5zd4891vey
+1202 | Xstrike Me GK-989A Gaming Keyboard | xstrike-me-gk-989a-gaming-keyboard-bvd4893yea
+1203 | 5-in-1 Mobile Game Combo Pack | 5-in-1-mobile-game-combo-pack-70c48950uk
+1204 | HP CS500 Keyboard | hp-cs500-keyboard-jwk4897gte
+1205 | B033 Folding Bluetooth Keyboard with Touchpad | b033-folding-bluetooth-keyboard-with-touchpad-ymz4901y5h
+1206 | ONIKUMA 5-in-1 Mechanical Keyboard | onikuma-5-in-1-mechanical-keyboard-uaw4903oqd
+1208 | MEETION MK12 Mechanical Keyboard | meetion-mk12-mechanical-keyboard-mjh490724z
+1214 | HP Wireless Rechargeable Mouse | hp-wireless-rechargeable-mouse-ode49229bg
+1216 | HP M160 Wired Gaming Mouse | hp-m160-wired-gaming-mouse-amw4926m8k
+1217 | Lenovo M120 Pro Wired Mouse | lenovo-m120-pro-wired-mouse-lyv4928x6x
+1218 | HP S4000 Wireless Mouse | hp-s4000-wireless-mouse-xa74930it2
+1224 | Dell OptiPlex 3050 Core i5 7th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK) | dell-optiplex-3050-core-i5-7th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-jks4942osm
+1225 | Dell OptiPlex 7050 Core i5, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK) | dell-optiplex-7050-core-i5-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-l8e49448b7
+1226 | HP ProDesk 600 G2 Core i5 6th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK) | hp-prodesk-600-g2-core-i5-6th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-mzd49471rh
+1227 | HP EliteDesk 800 G2 Core i5 6th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK) | hp-elitedesk-800-g2-core-i5-6th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-3rd4949ew9
+1228 | HP EliteDesk 800 G3 Core i5 7th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK) | hp-elitedesk-800-g3-core-i5-7th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-bch4951ocr
+1230 | HP EliteDesk 800 G2 Core i7 6th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK) | hp-elitedesk-800-g2-core-i7-6th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-4dk4955ect
+1231 | HP ProDesk 600 G4 Core i5 8th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK) | hp-prodesk-600-g4-core-i5-8th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-sq14957ntw
+1233 | HP ProDesk 600 G6 Mini Core i5 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK) | hp-prodesk-600-g6-mini-core-i5-10th-gen-8gb-ram-256gb-ssd-mini-desktop-pc-ex-uk-5s94961dml
+1234 | Dell OptiPlex 5090 Micro Core i5 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK) | dell-optiplex-5090-micro-core-i5-10th-gen-8gb-ram-256gb-ssd-mini-desktop-pc-ex-uk-vpr4964k8m
+1235 | HP Elite Mini 800 G6 Core i5 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK) | hp-elite-mini-800-g6-core-i5-10th-gen-8gb-ram-256gb-ssd-mini-desktop-pc-ex-uk-8mb49665yv
+1236 | HP Elite Mini 800 G6 Core i7 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK) | hp-elite-mini-800-g6-core-i7-10th-gen-8gb-ram-256gb-ssd-mini-desktop-pc-ex-uk-4cb4969gc3
+1237 | Dell OptiPlex 7090 Micro Core i7 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK) | dell-optiplex-7090-micro-core-i7-10th-gen-8gb-ram-256gb-ssd-mini-desktop-pc-ex-uk-vja4971xn0
+1238 | HP EliteOne 800 G4 Core i5 8th Gen, 8GB RAM, 256GB SSD, 24" Non-Touch All-in-One (Ex-UK) | hp-eliteone-800-g4-core-i5-8th-gen-8gb-ram-256gb-ssd-24-non-touch-all-in-one-ex-uk-gqo4973ikt
+1239 | Dell OptiPlex 7480 Core i5 10th Gen, 8GB RAM, 256GB SSD, 24" Non-Touch All-in-One (Ex-UK) | dell-optiplex-7480-core-i5-10th-gen-8gb-ram-256gb-ssd-24-non-touch-all-in-one-ex-uk-ov54975ja7
+1241 | Dell OptiPlex 7460 Core i5 8th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK) | dell-optiplex-7460-core-i5-8th-gen-8gb-ram-256gb-ssd-non-touch-all-in-one-ex-uk-5dz4980591
+1242 | HP ProOne 600 G5 Core i5 9th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK) | hp-proone-600-g5-core-i5-9th-gen-8gb-ram-256gb-ssd-non-touch-all-in-one-ex-uk-vwu4982twe
+1243 | Dell OptiPlex 7490 Core i5 10th Gen, 8GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK) | dell-optiplex-7490-core-i5-10th-gen-8gb-ram-256gb-ssd-touchscreen-all-in-one-ex-uk-yag4983agc
+1244 | Dell OptiPlex 7480 Core i5 10th Gen, 8GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK) | dell-optiplex-7480-core-i5-10th-gen-8gb-ram-256gb-ssd-touchscreen-all-in-one-ex-uk-o6n4986tkf
+1245 | HP ProOne 600 G6 Core i5 10th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK) | hp-proone-600-g6-core-i5-10th-gen-8gb-ram-256gb-ssd-non-touch-all-in-one-ex-uk-qjt4988oei
+1246 | HP EliteOne 800 G6 Core i5 10th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK) | hp-eliteone-800-g6-core-i5-10th-gen-8gb-ram-256gb-ssd-non-touch-all-in-one-ex-uk-i0f4990b4p
+1247 | Dell OptiPlex 5490 Core i7 10th Gen, 16GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK) | dell-optiplex-5490-core-i7-10th-gen-16gb-ram-256gb-ssd-touchscreen-all-in-one-ex-uk-dko4992lc5
+1252 | Lenovo ThinkPad X1 Extreme Core i7-13800H, 16GB RAM, 1TB SSD, Touchscreen, NVIDIA RTX 2000 8GB (Ex-UK) | lenovo-thinkpad-x1-extreme-core-i7-13800h-16gb-ram-1tb-ssd-touchscreen-nvidia-rtx-2000-8gb-ex-uk-xpr5004cvi
+1255 | Dell Precision 7670 Core i7-12850HX, 64GB RAM, 512GB SSD, NVIDIA RTX A1000 4GB (Ex-UK) | dell-precision-7670-core-i7-12850hx-64gb-ram-512gb-ssd-nvidia-rtx-a1000-4gb-ex-uk-igh50124ol
+1256 | Dell Precision 5690 Ultra 7 165H, 32GB RAM, 512GB SSD, NVIDIA RTX A1000 6GB (Ex-UK) | dell-precision-5690-ultra-7-165h-32gb-ram-512gb-ssd-nvidia-rtx-a1000-6gb-ex-uk-cr350146bq
+1257 | North Bayou G45 Heavy Duty Single Monitor Arm 22"-40", 2-15kg | north-bayou-g45-heavy-duty-single-monitor-arm-22-40-2-15kg-m3c50426tj
+1258 | North Bayou H180 Heavy Duty Dual Monitor Arm 17"-27", 2-9kg | north-bayou-h180-heavy-duty-dual-monitor-arm-17-27-2-9kg-jyg5044zzh
+1259 | Oraimo P5101 10,000mAh Power Bank | oraimo-p5101-10000mah-power-bank-mwj1259ykm
+1263 | Oraimo OPB-727SQ Power Jet Power Bank | oraimo-opb-727sq-power-jet-power-bank-gtp1263v1a
+1264 | Oraimo OPB-1201 Power Bank | oraimo-opb-1201-power-bank-w701264w23
+1265 | Oraimo OPB-P750Q Power Bank | oraimo-opb-p750q-power-bank-6sa1265jig
+1266 | Oraimo OPB-P300Q Power Bank | oraimo-opb-p300q-power-bank-7yc1266fez
+1267 | Oraimo OPB-7400Q Power Bank | oraimo-opb-7400q-power-bank-twg1267dmr
+1268 | Oraimo OPB-7100 Power Bank | oraimo-opb-7100-power-bank-h2e12681tp
+1270 | Oraimo OPB-7102 Power Bank | oraimo-opb-7102-power-bank-qkv1270irk
+1278 | Oraimo OTW-627 Wireless Earbuds | oraimo-otw-627-wireless-earbuds-tyo1278vqx
+1282 | Oraimo OTW-371 Wireless Earbuds | oraimo-otw-371-wireless-earbuds-xku1282cpx
+1283 | Oraimo OTW-672 Wireless Earbuds | oraimo-otw-672-wireless-earbuds-ass1283j9v
+1285 | Oraimo OTW-675 Wireless Earbuds | oraimo-otw-675-wireless-earbuds-ecj1285hdx
+1286 | Oraimo OTW-323P Wireless Earbuds | oraimo-otw-323p-wireless-earbuds-lse1286sah
+1287 | Oraimo OTW-671 Wireless Earbuds | oraimo-otw-671-wireless-earbuds-rjb1287afg
+1288 | Oraimo 320S Earphones | oraimo-320s-earphones-a6r1288s91
+1290 | Oraimo 610S Headphones | oraimo-610s-headphones-ps31290xof
+1291 | Oraimo 317 Headphones | oraimo-317-headphones-tpt1291s7i
+1292 | Oraimo 316 Headphones | oraimo-316-headphones-bz31292o86
+1293 | Oraimo OPC-CL30C Hair Clipper | oraimo-opc-cl30c-hair-clipper-hnb1293tvp
+1294 | Oraimo Clipper 2 CL30 Hair Clipper | oraimo-clipper-2-cl30-hair-clipper-zxw1294nt4
+1295 | Oraimo CL30G Hair Clipper | oraimo-cl30g-hair-clipper-32712952um
+1297 | Oraimo Trimmer 2 TR12 | oraimo-trimmer-2-tr12-gcv1297ugr
+1299 | Oraimo TR280 Trimmer | oraimo-tr280-trimmer-dpl1299ng4
+1303 | Oraimo OCM-14 | oraimo-ocm-14-eba1303m7y
