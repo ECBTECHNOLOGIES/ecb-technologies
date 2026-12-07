@@ -69,6 +69,8 @@ import { POSTERS, postersHtml } from "./posters.js";
 import { PLACEHOLDER_IDS } from "./placeholders.js";
 import { searchProducts, resultCards, searchInfo, infoBox, pagerHtml, SEARCH_PER_PAGE } from "./search.js";
 import { FAVICONS } from "./favicons.js";
+import { GALLERY_CSS, GALLERY_JS } from "./gallery.js";
+import { HP_IMAGE_ALTS } from "./hp-image-alts.js";
 import { searchIndex, PREDICTIVE_JS, PREDICTIVE_CSS } from "./predictive.js";
 import { groupOf as guideGroupOf, modelKey as pModelKey, modelName as pModelName, SERIES_FACTS as P_SERIES } from "./pseo.js";
 import { brandOf as rBrandOf } from "./research.js";
@@ -90,7 +92,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "187";
+const VERSION = "189";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -1658,6 +1660,7 @@ function imagePath(src) {
 }
 
 const resized = (path, w) => `${IMG}width=${w},quality=80,format=auto${path}`;
+const srcset = (path) => [400, 600, 900, 1200].map((w) => `${resized(path, w)} ${w}w`).join(", ");
 
 async function exists(u) {
   const key = "https://www.ecbtechkenya.com/__ecb/exists?u=" + encodeURIComponent(u);
@@ -2548,7 +2551,8 @@ function rewrite(response, url, bundle, hints) {
           );
         }
         if (hints.mainImg) {
-          e.prepend(`<link rel="preload" as="image" href="${resized(hints.mainImg, 600)}" fetchpriority="high">`, { html: true });
+          e.prepend(`<link rel="preload" as="image" href="${resized(hints.mainImg, 600)}" imagesrcset="${srcset(hints.mainImg)}" imagesizes="(max-width: 991px) 92vw, 480px" fetchpriority="high">`, { html: true });
+          if (product) e.append(`<style>${GALLERY_CSS}</style>`, { html: true });
         }
         if (hints.heroBgs && hints.heroBgs.length) {
           const rules = hints.heroBgs
@@ -2626,6 +2630,7 @@ function rewrite(response, url, bundle, hints) {
         e.append(TOKEN_SCRIPT, { html: true });
         e.append(PREDICTIVE_TAG, { html: true });
         e.append(waFloat(product, seo.canonical), { html: true });
+        if (product && hints.mainImg) e.append(`<script>${GALLERY_JS}</script>`, { html: true });
         if (useSubset) e.append(fullCssLoader(bundle), { html: true });
       },
     })
@@ -2739,7 +2744,35 @@ function rewrite(response, url, bundle, hints) {
         if (!product) return;
         galleryN++;
         const name = String(product.name).replace(/\s+/g, " ").trim();
-        e.setAttribute("alt", `${name} – photo ${galleryN + 1}`);
+        const p = imagePath(e.getAttribute("src") || "");
+        e.setAttribute("alt", (p && HP_IMAGE_ALTS[p]) || `${name} – photo ${galleryN + 1}`);
+      },
+    })
+    // Gallery: thumbnails load a small resized copy, lazily; each thumbnail
+    // carries the main-image size set and a large copy for the zoom viewer
+    // (gallery.js). The originals stay as the fallback (data-o).
+    .on("button.ecb-pd-thumb", {
+      element(e) {
+        const src = e.getAttribute("data-src") || "";
+        const path = imagePath(src);
+        if (!path || !product) return;
+        e.setAttribute("data-o", src);
+        e.setAttribute("data-src", resized(path, 600));
+        e.setAttribute("data-srcset", srcset(path));
+        e.setAttribute("data-zoom", resized(path, 1600));
+      },
+    })
+    .on("button.ecb-pd-thumb img", {
+      element(e) {
+        const src = e.getAttribute("src") || "";
+        const path = imagePath(src);
+        if (!path || !product) return;
+        e.setAttribute("src", resized(path, 144));
+        e.setAttribute("loading", "lazy");
+        e.setAttribute("decoding", "async");
+        e.setAttribute("width", "64");
+        e.setAttribute("height", "64");
+        e.setAttribute("onerror", `this.onerror=null;this.src='${src.replace(/['"<>\\]/g, encodeURIComponent)}'`);
       },
     })
     .on("img#ecbMainImg", {
@@ -2749,8 +2782,12 @@ function rewrite(response, url, bundle, hints) {
         if (!path || path !== hints.mainImg) return;
         e.setAttribute("data-o", src);
         e.setAttribute("src", resized(path, 600));
+        e.setAttribute("srcset", srcset(path));
+        e.setAttribute("sizes", "(max-width: 991px) 92vw, 480px");
+        e.setAttribute("data-zoom", resized(path, 1600));
         e.setAttribute("fetchpriority", "high");
-        e.setAttribute("onerror", "this.onerror=null;this.src=this.dataset.o");
+        e.setAttribute("onerror", "this.onerror=null;this.removeAttribute('srcset');this.src=this.dataset.o");
+        if (HP_IMAGE_ALTS[path]) e.setAttribute("alt", HP_IMAGE_ALTS[path]);
       },
     });
 

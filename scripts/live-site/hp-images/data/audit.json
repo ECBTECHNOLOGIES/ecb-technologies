@@ -1,0 +1,3156 @@
+{
+ "generated": "2026-12-07T05:15:08Z",
+ "products": [
+  {
+   "id": 1306,
+   "name": "HP OmniBook 3 AI 14\", Core 7, 16GB RAM, 512GB SSD,...",
+   "slug": "hp-omnibook-3-ai-14-core-7-16gb-ram-512gb-ssd-touchscreen-with-bag-s8e1306app",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1246,
+   "name": "HP EliteOne 800 G6 Core i5 10th Gen, 8GB RAM, 256G...",
+   "slug": "hp-eliteone-800-g6-core-i5-10th-gen-8gb-ram-256gb-ssd-non-touch-all-in-one-ex-uk-i0f4990b4p",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1245,
+   "name": "HP ProOne 600 G6 Core i5 10th Gen, 8GB RAM, 256GB ...",
+   "slug": "hp-proone-600-g6-core-i5-10th-gen-8gb-ram-256gb-ssd-non-touch-all-in-one-ex-uk-qjt4988oei",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1242,
+   "name": "HP ProOne 600 G5 Core i5 9th Gen, 8GB RAM, 256GB S...",
+   "slug": "hp-proone-600-g5-core-i5-9th-gen-8gb-ram-256gb-ssd-non-touch-all-in-one-ex-uk-vwu4982twe",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1238,
+   "name": "HP EliteOne 800 G4 Core i5 8th Gen, 8GB RAM, 256GB...",
+   "slug": "hp-eliteone-800-g4-core-i5-8th-gen-8gb-ram-256gb-ssd-24-non-touch-all-in-one-ex-uk-gqo4973ikt",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1236,
+   "name": "HP Elite Mini 800 G6 Core i7 10th Gen, 8GB RAM, 25...",
+   "slug": "hp-elite-mini-800-g6-core-i7-10th-gen-8gb-ram-256gb-ssd-mini-desktop-pc-ex-uk-4cb4969gc3",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1235,
+   "name": "HP Elite Mini 800 G6 Core i5 10th Gen, 8GB RAM, 25...",
+   "slug": "hp-elite-mini-800-g6-core-i5-10th-gen-8gb-ram-256gb-ssd-mini-desktop-pc-ex-uk-8mb49665yv",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1233,
+   "name": "HP ProDesk 600 G6 Mini Core i5 10th Gen, 8GB RAM, ...",
+   "slug": "hp-prodesk-600-g6-mini-core-i5-10th-gen-8gb-ram-256gb-ssd-mini-desktop-pc-ex-uk-5s94961dml",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1231,
+   "name": "HP ProDesk 600 G4 Core i5 8th Gen, 4GB RAM, 128GB ...",
+   "slug": "hp-prodesk-600-g4-core-i5-8th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-sq14957ntw",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1230,
+   "name": "HP EliteDesk 800 G2 Core i7 6th Gen, 4GB RAM, 128G...",
+   "slug": "hp-elitedesk-800-g2-core-i7-6th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-4dk4955ect",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1228,
+   "name": "HP EliteDesk 800 G3 Core i5 7th Gen, 4GB RAM, 128G...",
+   "slug": "hp-elitedesk-800-g3-core-i5-7th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-bch4951ocr",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1227,
+   "name": "HP EliteDesk 800 G2 Core i5 6th Gen, 4GB RAM, 128G...",
+   "slug": "hp-elitedesk-800-g2-core-i5-6th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-3rd4949ew9",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1226,
+   "name": "HP ProDesk 600 G2 Core i5 6th Gen, 4GB RAM, 128GB ...",
+   "slug": "hp-prodesk-600-g2-core-i5-6th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-mzd49471rh",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1218,
+   "name": "HP S4000 Wireless Mouse",
+   "slug": "hp-s4000-wireless-mouse-xa74930it2",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1216,
+   "name": "HP M160 Wired Gaming Mouse",
+   "slug": "hp-m160-wired-gaming-mouse-amw4926m8k",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1214,
+   "name": "HP Wireless Rechargeable Mouse",
+   "slug": "hp-wireless-rechargeable-mouse-ode49229bg",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1204,
+   "name": "HP CS500 Keyboard",
+   "slug": "hp-cs500-keyboard-jwk4897gte",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1200,
+   "name": "HP Conference Headset",
+   "slug": "hp-conference-headset-ilz4889e4f",
+   "category_id": 28,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1167,
+   "name": "HP ProOne 240 G10 All-in-One Core i7-1355U, 16GB R...",
+   "slug": "hp-proone-240-g10-all-in-one-core-i7-1355u-16gb-ram-512gb-ssd-238-fhd-white-2jt4820mji",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1166,
+   "name": "HP All-in-One Core i7, 16GB RAM, 512GB SSD, 24\" No...",
+   "slug": "hp-all-in-one-core-i7-16gb-ram-512gb-ssd-24-non-touch-white-6174818u5j",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1165,
+   "name": "HP All-in-One Core Ultra 5 15th Gen, 8GB RAM, 512G...",
+   "slug": "hp-all-in-one-core-ultra-5-15th-gen-8gb-ram-512gb-ssd-touchscreen-boh48160th",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1148,
+   "name": "HP Omen Slim 16-AN0119NR Ultra 9, 16GB RAM, 1TB SS...",
+   "slug": "hp-omen-slim-16-an0119nr-ultra-9-16gb-ram-1tb-ssd-rtx-5070-8gb-1i34779cna",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1147,
+   "name": "HP HyperX Omen 15 Ultra 7 155H, 16GB RAM, 1TB SSD,...",
+   "slug": "hp-hyperx-omen-15-ultra-7-155h-16gb-ram-1tb-ssd-windows-11-rtx-5060-8gb-gfm47778ty",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1146,
+   "name": "HP HyperX Omen Core i7, 24GB RAM, 1TB SSD, RTX 506...",
+   "slug": "hp-hyperx-omen-core-i7-24gb-ram-1tb-ssd-rtx-5060-8gb-16-ufj4775aqe",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1145,
+   "name": "HP Victus 15-FA2787NR, Core i7 13th Gen, 16GB RAM,...",
+   "slug": "hp-victus-15-fa2787nr-core-i7-13th-gen-16gb-ram-512gb-ssd-rtx-5060-8gb-6hv4773nyc",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1144,
+   "name": "HP EliteBook 1040 G11 Core Ultra 7-165H, 16GB RAM,...",
+   "slug": "hp-elitebook-1040-g11-core-ultra-7-165h-16gb-ram-512gb-ssd-windows-11-fingerprint-backlit-14-zll4770m0k",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1143,
+   "name": "HP EliteBook 8 G1i Ultra 7 255U, 16GB RAM, 512GB S...",
+   "slug": "hp-elitebook-8-g1i-ultra-7-255u-16gb-ram-512gb-ssd-14-windows-11-pro-aqo4768byv",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1142,
+   "name": "HP EliteBook 840 G11 Ultra 7, 16GB RAM, 512GB SSD,...",
+   "slug": "hp-elitebook-840-g11-ultra-7-16gb-ram-512gb-ssd-windows-11-pro-14-zzr4766rwk",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1141,
+   "name": "HP EliteBook 6 G1i Ultra 7 265U vPro, 16GB RAM, 51...",
+   "slug": "hp-elitebook-6-g1i-ultra-7-265u-vpro-16gb-ram-512gb-ssd-14-wuxga-touchscreen-windows-11-pro-backlit-1-year-warranty-wov4764zp7",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1140,
+   "name": "HP ProBook 4 G1i (ProBook 440) Ultra 7, 16GB RAM, ...",
+   "slug": "hp-probook-4-g1i-ultra-7-16gb-ram-512gb-ssd-dos-14-jkk4762jzw",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1139,
+   "name": "HP ProBook 4 G1i (ProBook 440) Ultra 5, 16GB RAM, ...",
+   "slug": "hp-probook-4-g1i-ultra-5-16gb-ram-512gb-ssd-dos-14-awp4760x2c",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1138,
+   "name": "HP OmniBook 7 17\" AI, Ultra 7 15th Gen, 32GB RAM, ...",
+   "slug": "hp-omnibook-7-17-ai-ultra-7-15th-gen-32gb-ram-1tb-ssd-rtx-4050-6gb-touchscreen-6gr47580sl",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1137,
+   "name": "HP OmniBook 3 Core 3 15th Gen, 8GB RAM, 256GB SSD,...",
+   "slug": "hp-omnibook-3-core-3-15th-gen-8gb-ram-256gb-ssd-14-2k-j224756zwx",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1136,
+   "name": "HP 240 G10 Core i5 11th Gen, 8GB RAM, 512GB SSD",
+   "slug": "hp-240-g10-core-i5-11th-gen-8gb-ram-512gb-ssd-4gp4754hf1",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1135,
+   "name": "HP 15 Core i7 13th Gen, 8GB RAM, 512GB SSD",
+   "slug": "hp-15-core-i7-13th-gen-8gb-ram-512gb-ssd-io147528kh",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 0,
+   "status": "placeholder"
+  },
+  {
+   "id": 1035,
+   "name": "HP ZBook 14 G2 i7 4th Gen 8 GB RAM / 500 GB Nontou...",
+   "slug": "hp-zbook-14-g2-i7-4th-gen-8-gb-ram-500-gb-nontouch-ast0460exi",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1033,
+   "name": "HP ZBooK STUDIO G5 I7 9TH GEN 16GB 512 SSD X360 TO...",
+   "slug": "hp-zbook-studio-g5-i7-9th-gen-16gb-512-ssd-x360-touchscreen-4gpu-nvidia-quadro-qfc0345ptt",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1031,
+   "name": "HP ZBOOK FIREFLY 14 G7 MOBILE WORK STATION i7 10TH...",
+   "slug": "hp-zbook-firefly-14-g7-mobile-work-station-i7-10th-32512-4gpu-invidia-graphics-touch-screen-jg40199t1u",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1029,
+   "name": "HP ZBOOK FIREFLY 14 G8 i7 11TH GEN 32 GB 512 SSD 4...",
+   "slug": "hp-zbook-firefly-14-g8-i7-11th-gen-32-gb-512-ssd-4pu-invidia-t500-graphics-touchscreen-kp20068gr1",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1028,
+   "name": "HP ZBOOK FIREFLY 14 G8 i7 11TH GEN 32 GB 512 SSD 4...",
+   "slug": "hp-zbook-firefly-14-g8-i7-11th-gen-32-gb-512-ssd-4pu-invidia-t500-graphics-nontouch-7fx993810d",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1027,
+   "name": "HP ZBOOK FIREFLY 14inch G10 i7 13TH GEN 16/512 GB ...",
+   "slug": "hp-zbook-firefly-14inch-g10-i7-13th-gen-16512-gb-ssd-non-touch-jgq9670tgf",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1026,
+   "name": "HP ZBook studio 15 G5 — i7 9th Gen, 16 GB / 512 GB...",
+   "slug": "hp-zbook-studio-15-g5-i7-9th-gen-16-gb-512-gb-4gb-gpu-nvidia-quadro-p100-nontouch-g4e9561hnb",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1025,
+   "name": "HP ZBook 15 G6 — i7 9th Gen, 16 GB / 512 GB — 4GB ...",
+   "slug": "hp-zbook-15-g6-i7-9th-gen-16-gb-512-gb-4gb-gpu-nontouch-ree9411auv",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1024,
+   "name": "HP ZBook studio 15 G7 mobile workstation — i7 10th...",
+   "slug": "hp-zbook-studio-15-g7-mobile-workstation-i7-10th-gen-32-gb-512-gb-4gb-gpu-nvidia-quadro-t1000-nontouch-z0v9287iyd",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1023,
+   "name": "HP ZBOOK STUDIO 15 G7 MOBILE WORKSTATION I7 10TH G...",
+   "slug": "hp-zbook-studio-15-g7-mobile-workstation-i7-10th-gen-32-gb-512-ssd-4gpu-nvidia-quadro-t2000-bu19045bg3",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1022,
+   "name": "HP ZBOOK STUDIO 15.6 G8 MOBILE WORKSTATION I7 11TH...",
+   "slug": "hp-zbook-studio-156-g8-mobile-workstation-i7-11th-32-512-non-touch-4gpu-nvidia-t1200-graphics-xj38897dvn",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1021,
+   "name": "HP ZBOOK POWER 15.6 g8 mobilework station — i7 11t...",
+   "slug": "hp-zbook-power-156-g8-mobilework-station-i7-11th-gen-16-gb-512-gb-4gb-gpu-nvidia-rtx-a2000-non-touch-ouy8781pqp",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1020,
+   "name": "HP ZBook fury 15.6 g8 mobilework station — i7 11th...",
+   "slug": "hp-zbook-fury-156-g8-mobilework-station-i7-11th-gen-16-gb-512-gb-4gb-gpu-nvidia-rtx-a2000-non-touch-4j78650afu",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1019,
+   "name": "HP ZBOOK 14U G6 I7 8TH 16/512 NON TOUCH 2GPU AMD R...",
+   "slug": "hp-zbook-14u-g6-i7-8th-16512-non-touch-2gpu-amd-redon-graphics-upm8485bjg",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1018,
+   "name": "HP ZBOOK 14U G6 i7 8TH GEN 16 GB 512 SSD 4GBU AMD ...",
+   "slug": "hp-zbook-14u-g6-i7-8th-gen-16-gb-512-ssd-4gbu-amd-radeon-nontouch-qer8328uy4",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1017,
+   "name": "HP SPECTRE CONVERTABLE X360 I7 8TH 16GB/512SSD 15_...",
+   "slug": "hp-spectre-convertable-x360-i7-8th-16gb512ssd-15-ch0xx-2gb-invidia-0oo8166fnc",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1016,
+   "name": "HP SPECTRE CONVERTABLE X360 I7 7TH 16GB/512SSD 15_...",
+   "slug": "hp-spectre-convertable-x360-i7-7th-16gb512ssd-15-bl0xx-2gb-invidia-qqm8006pgy",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1015,
+   "name": "HP ELITE DRAGONFLY 13.5 NCH G3 12TH GEN 32/512 GB ...",
+   "slug": "hp-elite-dragonfly-135-nch-g3-12th-gen-32512-gb-sssd-touchscreen-hkr77052ld",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 1014,
+   "name": "HP ELITE DRAGONFLY 13.5 NCH G4 13TH GEN 32/512 GB ...",
+   "slug": "hp-elite-dragonfly-135-nch-g4-13th-gen-32512-gb-sssd-touchscreen-tps73608fp",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 933,
+   "name": "HP 150 Wireless Mouse",
+   "slug": "hp-150-wireless-mouse-de0933bax",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 932,
+   "name": "HP S500 Wireless Mouse",
+   "slug": "hp-s500-wireless-mouse-3qa9323qd",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 931,
+   "name": "HP Wired Mouse",
+   "slug": "hp-wired-mouse-s2x931j7u",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 915,
+   "name": "HP S532SF 32” FHD",
+   "slug": "hp-s532sf-32-fhd-asg9153bh",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 914,
+   "name": "HP 527SA Series 5 27” Speaker",
+   "slug": "hp-527sa-series-5-27-speaker-ajf914rd8",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 913,
+   "name": "HP 527SW Series 5 27” FHD",
+   "slug": "hp-527sw-series-5-27-fhd-xli5796ygv",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 912,
+   "name": "HP S527SF FHD",
+   "slug": "hp-s527sf-fhd-kms912k2u",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 911,
+   "name": "HP 524SW Series 5 23.8”",
+   "slug": "hp-524sw-series-5-238-1ey911fck",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 910,
+   "name": "HP 524SA Series 5 23.8” Speaker",
+   "slug": "hp-524sa-series-5-238-speaker-ltl5250gns",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 909,
+   "name": "HP 524SF Series 5 23.8” FHD",
+   "slug": "hp-524sf-series-5-238-fhd-hdt909jok",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 908,
+   "name": "HP Series 3 Pro 322PV",
+   "slug": "hp-series-3-pro-322pv-5fc908z6r",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 900,
+   "name": "HP ScanJet 3600F1",
+   "slug": "hp-scanjet-3600f1-udz9008vw",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 899,
+   "name": "HP ScanJet 2600F1",
+   "slug": "hp-scanjet-2600f1-wit3446eru",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 898,
+   "name": "Epson Scanjet V39",
+   "slug": "epson-scanjet-v39-rhd898svf",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 866,
+   "name": "HP OfficeJet Pro 9730 Wide Format",
+   "slug": "hp-officejet-pro-9730-wide-format-c0n866gmx",
+   "category_id": 26,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 865,
+   "name": "HP 4303FDW",
+   "slug": "hp-4303fdw-zbg865t0n",
+   "category_id": 26,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 864,
+   "name": "HP LaserJet Pro MFP 4103FDW",
+   "slug": "hp-laserjet-pro-mfp-4103fdw-pll864hfx",
+   "category_id": 26,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 863,
+   "name": "HP Color LaserJet 4203DW",
+   "slug": "hp-color-laserjet-4203dw-pa8863v8d",
+   "category_id": 26,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 862,
+   "name": "HP 4003DW",
+   "slug": "hp-4003dw-zgt8628ce",
+   "category_id": 26,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 861,
+   "name": "HP 4203DN",
+   "slug": "hp-4203dn-nsf861ayp",
+   "category_id": 26,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 860,
+   "name": "HP LaserJet 182N Color",
+   "slug": "hp-laserjet-182n-color-ti18606ln",
+   "category_id": 26,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 859,
+   "name": "HP Color LaserJet Pro 3203DW",
+   "slug": "hp-color-laserjet-pro-3203dw-i3d859gj5",
+   "category_id": 26,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 858,
+   "name": "HP M137FNW",
+   "slug": "hp-m137fnw-2lz858d4f",
+   "category_id": 26,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 857,
+   "name": "HP LaserJet M141A",
+   "slug": "hp-laserjet-m141a-tld8577mf",
+   "category_id": 26,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 856,
+   "name": "HP M111W",
+   "slug": "hp-m111w-cps856yrb",
+   "category_id": 26,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 855,
+   "name": "HP DeskJet 2320",
+   "slug": "hp-deskjet-2320-wr78555wl",
+   "category_id": 26,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 849,
+   "name": "HP 27 All-in-One | Core i7 13th Gen | 16GB | 1TB S...",
+   "slug": "hp-27-all-in-one-core-i7-13th-gen-16gb-1tb-ssd-27-touch-qpi0460jky",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 848,
+   "name": "HP 27 All-in-One | Core i7 13th Gen | 16GB | 512GB...",
+   "slug": "hp-27-all-in-one-core-i7-13th-gen-16gb-512gb-ssd-27-touch-h770362mau",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 847,
+   "name": "HP 27 All-in-One | Core i7 13th Gen | 16GB | 512GB...",
+   "slug": "hp-27-all-in-one-core-i7-13th-gen-16gb-512gb-ssd-27-non-touch-e6c0230hp0",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 846,
+   "name": "HP All-in-One | Core i7 | 16GB | 512GB SSD | 24” |...",
+   "slug": "hp-all-in-one-core-i7-16gb-512gb-ssd-24-13th-gen-touch-pfi0107xkv",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 845,
+   "name": "HP All-in-One 24” | Ultra 7 | 16GB | 512GB SSD | 1...",
+   "slug": "hp-all-in-one-24-ultra-7-16gb-512gb-ssd-15th-gen-non-touch-ipf9989sq8",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 844,
+   "name": "HP All-in-One | Core Ultra 5 | 8GB | 512GB SSD | 2...",
+   "slug": "hp-all-in-one-core-ultra-5-8gb-512gb-ssd-24-non-touch-white-13th-gen-ipd983916x",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 843,
+   "name": "HP AIO CR0121NH | Core i5 13th Gen | 8GB | 512GB S...",
+   "slug": "hp-aio-cr0121nh-core-i5-13th-gen-8gb-512gb-ssd-touchscreen-ntq843c71",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 810,
+   "name": "HP OMEN Ultra 9 | 32GB | 1TB SSD | RTX 5070 8GB | ...",
+   "slug": "hp-omen-ultra-9-32gb-1tb-ssd-rtx-5070-8gb-15th-gen-16-fan3753ymc",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 809,
+   "name": "HP OMEN Transcend 14 Gaming | Ultra 7-255H | 32GB ...",
+   "slug": "hp-omen-transcend-14-gaming-ultra-7-255h-32gb-1tb-ssd-rtx-5070-8gb-kot3572kvt",
+   "category_id": 22,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 808,
+   "name": "HP OMEN 16-AM0015NIA | Ultra 9 | 16GB | 1TB SSD | ...",
+   "slug": "hp-omen-16-am0015nia-ultra-9-16gb-1tb-ssd-rtx-5060-8gb-gdj3411xy1",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 807,
+   "name": "HP OMEN Slim 16 | Core Ultra 7-255H | 16GB | 1TB S...",
+   "slug": "hp-omen-slim-16-core-ultra-7-255h-16gb-1tb-ssd-rtx-5060-h483271dif",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 806,
+   "name": "HP Victus 15 | Core i7 13th Gen | 16GB | 1TB SSD |...",
+   "slug": "hp-victus-15-core-i7-13th-gen-16gb-1tb-ssd-rtx-5060-8gb-16-ium3152qbq",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 805,
+   "name": "HP Victus 15 | Core i7 13th Gen | 16GB | 512GB SSD...",
+   "slug": "hp-victus-15-core-i7-13th-gen-16gb-512gb-ssd-rtx-4060-6gb-zhi2998zcf",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 804,
+   "name": "HP Victus 15 | Core i7 13th Gen | 16GB | 512GB SSD...",
+   "slug": "hp-victus-15-core-i7-13th-gen-16gb-512gb-ssd-rtx-3050-6gb-16-cog2776d4o",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 803,
+   "name": "HP Victus 15 | Core i5-13420H | 16GB | 512GB SSD |...",
+   "slug": "hp-victus-15-core-i5-13420h-16gb-512gb-ssd-rtx-4050-6gb-mku2620klq",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 802,
+   "name": "HP Victus | Core i5 13th Gen | 8GB | 512GB SSD | R...",
+   "slug": "hp-victus-core-i5-13th-gen-8gb-512gb-ssd-rtx-3050-6gb-rvx2382bwq",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 801,
+   "name": "HP EliteBook 1040 G11 | Ultra 7-165H | 32GB DDR5 5...",
+   "slug": "hp-elitebook-1040-g11-ultra-7-165h-32gb-ddr5-5600-1tb-ssd-windows-11-pro-x360-touch-14-silver-aqe1990ywj",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 800,
+   "name": "HP EliteBook 640 G11 | Ultra 7-165U vPro | 16GB | ...",
+   "slug": "hp-elitebook-640-g11-ultra-7-165u-vpro-16gb-512gb-ssd-14-touchscreen-windows-11-aoa170240i",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 799,
+   "name": "HP EliteBook 830 G11 | Ultra 7-155U | 16GB | 512GB...",
+   "slug": "hp-elitebook-830-g11-ultra-7-155u-16gb-512gb-ssd-133-windows-11-pro-4ts14851he",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 798,
+   "name": "HP ProBook 460 G11 | Core Ultra 7-155U | 16GB DDR5...",
+   "slug": "hp-probook-460-g11-core-ultra-7-155u-16gb-ddr5-5600-512gb-nvme-freedos-16-backlit-1-year-warranty-ctz1281mqq",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 797,
+   "name": "HP ProBook 460 G11 | Core Ultra 5-125U | 16GB | 51...",
+   "slug": "hp-probook-460-g11-core-ultra-5-125u-16gb-512gb-ssd-16-silver-eyx1114e0k",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 796,
+   "name": "HP ProBook 440 G11 | Core Ultra 7-155U | 16GB | 51...",
+   "slug": "hp-probook-440-g11-core-ultra-7-155u-16gb-512gb-pcie-freedos-14-cbf0893bry",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 795,
+   "name": "HP ProBook 450 G10 | Core i7 13th Gen | 16GB | 512...",
+   "slug": "hp-probook-450-g10-core-i7-13th-gen-16gb-512gb-ssd-dos-156-silver-eun0771eoj",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 794,
+   "name": "HP ProBook 440 G11 | Core Ultra 5-125U | 16GB | 51...",
+   "slug": "hp-probook-440-g11-core-ultra-5-125u-16gb-512gb-14-dos-black-yoo0523eku",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 793,
+   "name": "HP ProBook 440 G11 | Core Ultra 5 15th Gen | 8GB |...",
+   "slug": "hp-probook-440-g11-core-ultra-5-15th-gen-8gb-512gb-14-re403869y2",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 792,
+   "name": "HP Omnibook X Flip 16-AS0043DX | Core Ultra 9 | 32...",
+   "slug": "hp-omnibook-x-flip-16-as0043dx-core-ultra-9-32gb-2tb-ssd-touchscreen-gbo0227sgk",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 791,
+   "name": "HP Omnibook Ultra Flip 14-FH000 2-in-1 | Core Ultr...",
+   "slug": "hp-omnibook-ultra-flip-14-fh000-2-in-1-core-ultra-7-32gb-2tb-ssd-x360-stylus-pen-wje9637i4u",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 790,
+   "name": "HP Omnibook X Flip 14-FM000 | Ultra 7 256V | 16GB ...",
+   "slug": "hp-omnibook-x-flip-14-fm000-ultra-7-256v-16gb-1tb-ssd-touchscreen-windows-11-c6f9448unw",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 789,
+   "name": "HP OmniBook X Flip 14-KP0023DX | Core Ultra 7 355 ...",
+   "slug": "hp-omnibook-x-flip-14-kp0023dx-core-ultra-7-355-24gb-512gb-ssd-14-touchscreen-windows-11-ptd8973f09",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 788,
+   "name": "HP OmniBook X Flip 16-AS0023DX | Core Ultra 7 256V...",
+   "slug": "hp-omnibook-x-flip-16-as0023dx-core-ultra-7-256v-16gb-1tb-ssd-dhk8838t7p",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 787,
+   "name": "HP OmniBook X Flip 2-in-1 14-KB0023 | Ultra 7 355 ...",
+   "slug": "hp-omnibook-x-flip-2-in-1-14-kb0023-ultra-7-355-16gb-1tb-ssd-1-year-warranty-8kd8647xf1",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 786,
+   "name": "HP Omnibook 5 AI 16-AF1017WM | Ultra 7 | 16GB | 1T...",
+   "slug": "hp-omnibook-5-ai-16-af1017wm-ultra-7-16gb-1tb-ssd-windows-11-touch-non-x360-z3o8523o9h",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 785,
+   "name": "HP OmniBook X Flip 14-FM0047NR | Core Ultra 7 256V...",
+   "slug": "hp-omnibook-x-flip-14-fm0047nr-core-ultra-7-256v-16gb-512gb-ssd-touchscreen-stylus-pen-b3i8314fms",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 783,
+   "name": "HP OmniBook X Flip 14-FM0013DX 2-in-1 | Ultra 5 22...",
+   "slug": "hp-omnibook-x-flip-14-fm0013dx-2-in-1-ultra-5-226v-16gb-512gb-ssd-14-1-year-warranty-rh680582sr",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 782,
+   "name": "HP 14 AI Core Ultra 7 15th Gen | 8GB | 512GB SSD |...",
+   "slug": "hp-14-ai-core-ultra-7-15th-gen-8gb-512gb-ssd-dos-14-ceb7914ori",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 781,
+   "name": "HP 15 Core Ultra 7 15th Gen | 16GB DDR4 3200 | 512...",
+   "slug": "hp-15-core-ultra-7-15th-gen-16gb-ddr4-3200-512gb-ssd-dos-156-touch-oqx7774tpz",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 780,
+   "name": "HP 15 Core i7 13th Gen | 16GB | 512GB SSD | Touch ...",
+   "slug": "hp-15-core-i7-13th-gen-16gb-512gb-ssd-touch-156-4m07173mft",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 779,
+   "name": "HP 15 Core i5-1334U | 16GB | 512GB SSD | 15.6”",
+   "slug": "hp-15-core-i5-1334u-16gb-512gb-ssd-156-eiq7007xhg",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 778,
+   "name": "HP 15 Core Ultra 5-1334U | 8GB | 512GB SSD | DOS |...",
+   "slug": "hp-15-core-ultra-5-1334u-8gb-512gb-ssd-dos-156-touch-silver-aue6748vj5",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 777,
+   "name": "HP 15 Core i5-120U | 8GB | 512GB SSD | DOS | 15.6”...",
+   "slug": "hp-15-core-i5-120u-8gb-512gb-ssd-dos-156-silver-kdc6551gok",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 776,
+   "name": "HP 15 Core i3-1315U | 8GB | 256GB | 15.6” Touch | ...",
+   "slug": "hp-15-core-i3-1315u-8gb-256gb-156-touch-windows-11-srw6423khd",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 775,
+   "name": "HP 14 Ultra 5 8GB 512GB SSD 15th Gen 14” NEW ARRI...",
+   "slug": "hp-14-ultra-5-8gb-512gb-ssd-15th-gen-14-new-arrival-0mz6008yyk",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 774,
+   "name": "HP 14 Core i3 8GB 256GB SSD 13th Gen 14” Windows 1...",
+   "slug": "hp-14-core-i3-8gb-256gb-ssd-13th-gen-14-windows-11-zdd5748fl9",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 764,
+   "name": "HP OMEN Slim 16 Gaming Core Ultra 7 | 16GB RAM | 1...",
+   "slug": "hp-omen-slim-16-gaming-core-ultra-7-16gb-ram-1tb-ssd-nvidia-geforce-rtx-5060-8gb-161-display-pn-c54viua-db40767u0w",
+   "category_id": 27,
+   "skus_in_listing": [
+    "C54VIUA"
+   ],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 763,
+   "name": "HP Victus 15 Gaming Core i7 | 16GB RAM | 1TB SSD N...",
+   "slug": "hp-victus-15-gaming-core-i7-16gb-ram-1tb-ssd-nvidia-rtx-5060-8gb-156-display-r7l0639n1n",
+   "category_id": 27,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 762,
+   "name": "HP Victus 15 Gaming Core i7 13th Gen | 16GB RAM | ...",
+   "slug": "hp-victus-15-gaming-core-i7-13th-gen-16gb-ram-512gb-ssd-nvidia-geforce-rtx-3050-6gb-156-display-9jg0492nch",
+   "category_id": 27,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 761,
+   "name": "HP ProBook 440 G11 Core Ultra 7 | 8GB RAM | 512GB ...",
+   "slug": "hp-probook-440-g11-core-ultra-7-8gb-ram-512gb-ssd-15th-generation-zbi0339sgq",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 760,
+   "name": "HP ProBook 440 G11 Core Ultra 5 | 8GB RAM | 512GB ...",
+   "slug": "hp-probook-440-g11-core-ultra-5-8gb-ram-512gb-ssd-mbk0128zth",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 759,
+   "name": "HP EliteBook 840 G10 Core i7 13th Gen | 16GB RAM |...",
+   "slug": "hp-elitebook-840-g10-core-i7-13th-gen-16gb-ram-512gb-ssd-14-fhd-display-ctl9966h72",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 758,
+   "name": "HP 15 AMD Ryzen 5 Ryzen 5 | 8GB RAM | 512GB SSD",
+   "slug": "hp-15-amd-ryzen-5-ryzen-5-8gb-ram-512gb-ssd-lku9624ntx",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 757,
+   "name": "HP 15-FD0154WM Core Ultra 5 | 8GB RAM | 512GB SSD ...",
+   "slug": "hp-15-fd0154wm-core-ultra-5-8gb-ram-512gb-ssd-touchscreen-luu9487zlz",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 756,
+   "name": "HP 15s Core i7 13th Gen | 8GB RAM | 512GB SSD",
+   "slug": "hp-15s-core-i7-13th-gen-8gb-ram-512gb-ssd-pi693426fb",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 755,
+   "name": "HP 14-EP0120NIA Core i7 13th Gen | 8GB RAM | 512GB...",
+   "slug": "hp-14-ep0120nia-core-i7-13th-gen-8gb-ram-512gb-ssd-ulx92067kj",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 754,
+   "name": "HP 15-FD0250WM Core i5 13th Gen | 8GB RAM | 512GB ...",
+   "slug": "hp-15-fd0250wm-core-i5-13th-gen-8gb-ram-512gb-ssd-non-touch-oqd90469lq",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 753,
+   "name": "HP Omnibook Ultra Flip 14” 🥳 ON OFFER 🥳 Intel Core...",
+   "slug": "hp-omnibook-ultra-flip-14-on-offer-intel-core-ultra-7-256v-16gb-ram-1tb-ssd-3k-resolution-cg88912ljg",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 752,
+   "name": "HP Omnibook X Flip 14” Ultra 7 | 16GB RAM | 1TB SS...",
+   "slug": "hp-omnibook-x-flip-14-ultra-7-16gb-ram-1tb-ssd-x360-touch-new-pen-2k-resolution-dkp8764dl7",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 751,
+   "name": "HP Omnibook X Flip 14” Intel Core Ultra 7 256V | 1...",
+   "slug": "hp-omnibook-x-flip-14-intel-core-ultra-7-256v-16gb-ram-1tb-ssd-touchscreen-x360-pn-fm0023dx-09l8607usx",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 749,
+   "name": "HP Omnibook 5 AI 16” Intel Core Ultra 7 255U | 16G...",
+   "slug": "hp-omnibook-5-ai-16-intel-core-ultra-7-255u-16gb-ram-1tb-ssd-touchscreen-pn-af1017wm-3sa8260rie",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 748,
+   "name": "HP Omnibook X Flip 14” Intel Core Ultra 5 256V | 1...",
+   "slug": "hp-omnibook-x-flip-14-intel-core-ultra-5-256v-16gb-ram-512gb-ssd-2k-resolution-x360-touchscreen-nqc8077d2b",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 747,
+   "name": "HP Omnibook 3 Snapdragon 16GB RAM | 512GB SSD | To...",
+   "slug": "hp-omnibook-3-snapdragon-16gb-ram-512gb-ssd-touch-display-non-x360-ibt7876cuo",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 737,
+   "name": "HP OMEN 34c 34” | WQHD 3440×1440 | 165Hz | 1ms | B...",
+   "slug": "hp-omen-34c-34-wqhd-34401440-165hz-1ms-built-in-speakers-h0m7376eb",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 731,
+   "name": "🔹 HP Series 5 532SF 32” | Full HD | 100Hz",
+   "slug": "hp-series-5-532sf-32-full-hd-100hz-bga73140w",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 727,
+   "name": "HP OMEN 27Q Gaming Monitor 27” | QHD | IPS | 165H...",
+   "slug": "hp-omen-27q-gaming-monitor-27-qhd-ips-165hz-jrz727dub",
+   "category_id": 27,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 725,
+   "name": "HP S27Q QHD 27” QHD | IPS | 100Hz",
+   "slug": "hp-s27q-qhd-27-qhd-ips-100hz-o1k725orl",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 723,
+   "name": "HP E24t G4 Touch Monitor 24” Touch | IPS | Full HD...",
+   "slug": "hp-e24t-g4-touch-monitor-24-touch-ips-full-hd-60hz-jbe723xgz",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 713,
+   "name": "HP OMEN 34c34” | WQHD 3440×1440 | 165Hz | 1ms | Bu...",
+   "slug": "hp-omen-34c34-wqhd-34401440-165hz-1ms-built-in-speakers-vbu713hj1",
+   "category_id": 27,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 706,
+   "name": "HP Series 5 532SF 32” | Full HD | 100Hz",
+   "slug": "hp-series-5-532sf-32-full-hd-100hz-x6t706ha4",
+   "category_id": 27,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 700,
+   "name": "HP S27Q QHD 27” QHD | IPS | 100Hz",
+   "slug": "hp-s27q-qhd-27-qhd-ips-100hz-zb2700elp",
+   "category_id": 27,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 699,
+   "name": "HP S27 FHD 27” FHD | IPS | 100Hz",
+   "slug": "hp-s27-fhd-27-fhd-ips-100hz-v1c699sdh",
+   "category_id": 27,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 698,
+   "name": "HP E24t G4 Touch Monitor 24” Touch | IPS | Full HD...",
+   "slug": "hp-e24t-g4-touch-monitor-24-touch-ips-full-hd-60hz-wfm698xoe",
+   "category_id": 27,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 638,
+   "name": "HP Series 5 532SF – | Full HD | 100Hz",
+   "slug": "hp-series-5-532sf-full-hd-100hz-u4p638mu7",
+   "category_id": 27,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 621,
+   "name": "HP OMEN 27Q Gaming Monitor",
+   "slug": "hp-omen-27q-gaming-monitor-jkn621iof",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 612,
+   "name": "HP S27 FHD",
+   "slug": "hp-s27-fhd-xi16385ob8",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 609,
+   "name": "HP E24t G4 Touch Monitor",
+   "slug": "hp-e24t-g4-touch-monitor-c945420cbd",
+   "category_id": 23,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 538,
+   "name": "HP ZBOOK STUDIO 15.6 G8 MOBILE WORKSTATION i7 11th...",
+   "slug": "hp-zbook-studio-156-g8-mobile-workstation-i7-11th-gen-32gb-ram-512gb-non-touch-4-gb-gpu-nvidia-t1200-graphics-zyi5847qdn",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 537,
+   "name": "HP ZBOOK POWER 15.6 G8 Mobile Work Station — i7 11...",
+   "slug": "hp-zbook-power-156-g8-mobile-work-station-i7-11th-gen-16gb-ram-512gb-4gb-gpu-nvidia-rtx-a2000-non-touch-t5j5235k3i",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 6,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 536,
+   "name": "HP ZBook Fury 15.6 G8 Mobile Work Station — i7 11t...",
+   "slug": "hp-zbook-fury-156-g8-mobile-work-station-i7-11th-gen-16gb-ram-512gb-4gb-gpu-nvidia-rtx-a2000-non-touch-ctk4613iuk",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 535,
+   "name": "HP ZBOOK 14U G6 i7 8th 16GB RAM 512GB Non-Touch 2G...",
+   "slug": "hp-zbook-14u-g6-i7-8th-16gb-ram-512gb-non-touch-2gb-gpu-amd-radeon-graphics-72f4027mko",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 534,
+   "name": "HP ZBOOK 14U G6 i7 8th Gen 16GB RAM 512GB SSD 4GBU...",
+   "slug": "hp-zbook-14u-g6-i7-8th-gen-16gb-ram-512gb-ssd-4gbu-amd-radeon-non-touch-oup35664xd",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 533,
+   "name": "HP SPECTRE CONVERTIBLE X360 i7 8th Gen 16GB RAM 51...",
+   "slug": "hp-spectre-convertible-x360-i7-8th-gen-16gb-ram-512gb-ssd-15-inchch0xx-2gb-nvidia-touchscreen-ivz28945lx",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 532,
+   "name": "HP SPECTRE CONVERTIBLE x360 i7 7th Gen 16GB RAM 51...",
+   "slug": "hp-spectre-convertible-x360-i7-7th-gen-16gb-ram-512gb-ssd-15-inchbl0xx-2gb-nvidia-graphics-touchscreen-v471958dfx",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 531,
+   "name": "HP ELITE DRAGONFLY 13.5-inch G3 12th Gen 32GB 512G...",
+   "slug": "hp-elite-dragonfly-135-inch-g3-12th-gen-32gb-512gb-ssd-touchscreen-08s1404slh",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 530,
+   "name": "HP ELITE DRAGONFLY 13.5-inch G4 13th Gen 32GB 512G...",
+   "slug": "hp-elite-dragonfly-135-inch-g4-13th-gen-32gb-512gb-ssd-touchscreen-ly20630txf",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 529,
+   "name": "HP ELITEBOOK FOLIO 1040 G3 i5 6th 8GB RAM 256GB SS...",
+   "slug": "hp-elitebook-folio-1040-g3-i5-6th-8gb-ram-256gb-ssd-touchscreen-e3a0120kt1",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 528,
+   "name": "HP ELITEBOOK folio 1040 G3 i5 6th Gen 8GB RAM 256G...",
+   "slug": "hp-elitebook-folio-1040-g3-i5-6th-gen-8gb-ram-256gb-ssd-non-touch-1wf9627xa7",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 527,
+   "name": "HP ELITEBOOK 1040 G5 i5 8th Gen 8GB RAM 256GB SSD ...",
+   "slug": "hp-elitebook-1040-g5-i5-8th-gen-8gb-ram-256gb-ssd-x360-touchscreen-b0e9042gne",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 526,
+   "name": "HP ELITEBOOK 1040 G6 i7 8th Gen 16GB RAM 512GB SSD...",
+   "slug": "hp-elitebook-1040-g6-i7-8th-gen-16gb-ram-512gb-ssd-x360-touchscreen-u1u8194ceg",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 525,
+   "name": "HP ELITEBOOK 1040 G7 i7 10th Gen 16GB RAM 512GB SS...",
+   "slug": "hp-elitebook-1040-g7-i7-10th-gen-16gb-ram-512gb-ssd-x360-touchscreen-oi67536ol0",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 524,
+   "name": "HP ELITEBOOK 1040 G8 i7 11th Gen 32GB RAM 512GB SS...",
+   "slug": "hp-elitebook-1040-g8-i7-11th-gen-32gb-ram-512gb-ssd-x360-touchscreen-kxg5032khs",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 523,
+   "name": "HP ELITEBOOK 1040 G8 i7 11th Gen 16GB RAM 512GB SS...",
+   "slug": "hp-elitebook-1040-g8-i7-11th-gen-16gb-ram-512gb-ssd-x360-touchscreen-3wr4077nkb",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 6,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 522,
+   "name": "HP ELITEBOOK 1040 G8 i5 11th Gen 16 GB RAM 512GB S...",
+   "slug": "hp-elitebook-1040-g8-i5-11th-gen-16-gb-ram-512gb-ssd-x360-touchscreen-czo3550d9q",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 521,
+   "name": "HP ELITEBOOK 1040 G9 i7 12th Gen 16GB RAM 512GB SS...",
+   "slug": "hp-elitebook-1040-g9-i7-12th-gen-16gb-ram-512gb-ssd-x360-touchscreen-rny2791jew",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 520,
+   "name": "HP ELITEBOOK 1040 G9 i5 12th Gen 16GB RAM 512GB SS...",
+   "slug": "hp-elitebook-1040-g9-i5-12th-gen-16gb-ram-512gb-ssd-x360-touchscreen-obi1584ao6",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 519,
+   "name": "HP ELITEBOOK 1030 G3 i7 8th Gen 16GB RAM 512GB X36...",
+   "slug": "hp-elitebook-1030-g3-i7-8th-gen-16gb-ram-512gb-x360-touchscreen-v9c1092g4w",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 518,
+   "name": "HP ELITEBOOK 1030 G4 i7 8th Gen 16GB RAM 512GB x36...",
+   "slug": "hp-elitebook-1030-g4-i7-8th-gen-16gb-ram-512gb-x360-touchscreen-eoe0541buf",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 517,
+   "name": "HP ELITEBOOK 1030 G8 i7 11th Gen 16GB RAM 512GB SS...",
+   "slug": "hp-elitebook-1030-g8-i7-11th-gen-16gb-ram-512gb-ssd-x360-touchscreen-qoo9839wfi",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 516,
+   "name": "HP ELITEBOOK 1030 G8 i7 11th Gen 8GB RAM 256GB SSD...",
+   "slug": "hp-elitebook-1030-g8-i7-11th-gen-8gb-ram-256gb-ssd-x360-touchscreen-ou39419eby",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 515,
+   "name": "HP ELITEBOOK 1030 G8 i5 11th Gen 16GB RAM 512GB SS...",
+   "slug": "hp-elitebook-1030-g8-i5-11th-gen-16gb-ram-512gb-ssd-x360-touchscreen-obj8668ski",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 514,
+   "name": "HP ELITEBOOK 850 G2 i7 5th Gen 8GB 256GB SSD Non-T...",
+   "slug": "hp-elitebook-850-g2-i7-5th-gen-8gb-256gb-ssd-non-touch-ogz8340j7b",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 513,
+   "name": "HP ELITEBOOK 850 G3 i5 6TH Gen 8GB RAM 256GB SSD N...",
+   "slug": "hp-elitebook-850-g3-i5-6th-gen-8gb-ram-256gb-ssd-non-touch-lqz79603cj",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 512,
+   "name": "HP ELITEBOOK 850 G3 i7 6th Gen 8GB 256GB SSD Non-T...",
+   "slug": "hp-elitebook-850-g3-i7-6th-gen-8gb-256gb-ssd-non-touch-zvs7121bot",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 511,
+   "name": "HP ELITEBOOK 850 G4 i7 7th Gen 8GB 256GB SSD Non-T...",
+   "slug": "hp-elitebook-850-g4-i7-7th-gen-8gb-256gb-ssd-non-touch-ts96611fsv",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 510,
+   "name": "HP ELITEBOOK 850 G7 i5 10th Gen 8GB RAM 256GB SSD ...",
+   "slug": "hp-elitebook-850-g7-i5-10th-gen-8gb-ram-256gb-ssd-touchscreen-vbf5981zv4",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 509,
+   "name": "HP ELITEBOOK 850 G8 i5 11th Gen 8GB RAM 256GB SSD ...",
+   "slug": "hp-elitebook-850-g8-i5-11th-gen-8gb-ram-256gb-ssd-touchscreen-hm15475fpt",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 6,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 508,
+   "name": "HP ELITEBOOK 850 G8 i5 11th GEN 16GB RAM 256GB SSD...",
+   "slug": "hp-elitebook-850-g8-i5-11th-gen-16gb-ram-256gb-ssd-touchscreen-msu4916u0h",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 507,
+   "name": "HP ELITEBOOK 845 G7 AMD RYZEN 7 8GB RAM 256GB SSD ...",
+   "slug": "hp-elitebook-845-g7-amd-ryzen-7-8gb-ram-256gb-ssd-non-touch-9zu39346an",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 506,
+   "name": "HP ELITEBOOK 845 G7 AMD RYZEN 5 8GB RAM 256GB SSD ...",
+   "slug": "hp-elitebook-845-g7-amd-ryzen-5-8gb-ram-256gb-ssd-non-touch-o5v34905vx",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 505,
+   "name": "HP ELITEBOOK 845 G8 AMD Ryzen 7 8GB RAM 256GB SSD ...",
+   "slug": "hp-elitebook-845-g8-amd-ryzen-7-8gb-ram-256gb-ssd-non-touch-zvy2745yoq",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 504,
+   "name": "HP ELITEBOOK 845 G9 14-inch NOTEBOOK PC AMD RYZEN ...",
+   "slug": "hp-elitebook-845-g9-14-inch-notebook-pc-amd-ryzen-7-pro-68500-with-amd-radeon-graphics-8gb-ram-256gb-ssd-non-touch-ihr2222epw",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 503,
+   "name": "HP ELITEBOOK 845 14-inch G9 NOTEBOOK PC AMD RYZEN ...",
+   "slug": "hp-elitebook-845-14-inch-g9-notebook-pc-amd-ryzen-5-pro-6650u-amd-radeon-512-mb-graphics-8gb-ram-256gb-ssd-non-touch-lx01704thm",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 502,
+   "name": "HP ELITEBOOK 845 G10 14-inch NOTEBOOK PC AMD RYZEN...",
+   "slug": "hp-elitebook-845-g10-14-inch-notebook-pc-amd-ryzen-7pro-7840u-radeon-780m-graphics-8gb-ram-256gb-ssd-non-touch-xii1008xtt",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 501,
+   "name": "HP ELITEBOOK 845 14-inch G10 NOTEBOOK PC AMD RYZEN...",
+   "slug": "hp-elitebook-845-14-inch-g10-notebook-pc-amd-ryzen-5-pro-7540u-radeon-740m-graphics-8gb-ram-256gb-ssd-non-touch-wpc0068zjs",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 500,
+   "name": "HP ELITEBOOK 845 14-inch G10 NOTEBOOK PC AMD RYZEN...",
+   "slug": "hp-elitebook-845-14-inch-g10-notebook-pc-amd-ryzen-5-pro-7540u-radeon-740m-graphics-16gb-ram-512gb-ssd-non-touch-ouq92003zv",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 499,
+   "name": "HP ELITEBOOK 840 G1 i5 4th Gen 8GB RAM 500GB Non-T...",
+   "slug": "hp-elitebook-840-g1-i5-4th-gen-8gb-ram-500gb-non-touch-1p18223kbd",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 498,
+   "name": "HP ELITEBOOK 840 G2 i7 5th Gen 8GB RAM 256GB SSD N...",
+   "slug": "hp-elitebook-840-g2-i7-5th-gen-8gb-ram-256gb-ssd-non-touch-uqa55081cn",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 497,
+   "name": "HP ELITEBOOK 840 G2 i7 5th Gen 8GB 500GB Non-Touch",
+   "slug": "hp-elitebook-840-g2-i7-5th-gen-8gb-500gb-non-touch-orr4637lel",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 496,
+   "name": "HP ELITEBOOK 840 G2 i5 5TH GEN 8GB RAM 500GB SSD T...",
+   "slug": "hp-elitebook-840-g2-i5-5th-gen-8gb-ram-500gb-ssd-touchscreen-yzz41372ub",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 495,
+   "name": "HP ELITEBOOK 840 G2 i5 5th Gen 8GB RAM 500GB HDD N...",
+   "slug": "hp-elitebook-840-g2-i5-5th-gen-8gb-ram-500gb-hdd-non-touch-92o3562ufn",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 494,
+   "name": "HP ELITEBOOK 840 G3 i7 6th Gen 8GB RAM 256 GB Non-...",
+   "slug": "hp-elitebook-840-g3-i7-6th-gen-8gb-ram-256-gb-non-touch-lhp3060gh3",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 493,
+   "name": "HP ELITEBOOK 840 G3 i5 6th Gen 8GB RAM 256GB Non-T...",
+   "slug": "hp-elitebook-840-g3-i5-6th-gen-8gb-ram-256gb-non-touch-7rj2637b0t",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 492,
+   "name": "HP ELITEBOOK 840 G4 i5 7th Gen 8GB RAM 256GB Non-T...",
+   "slug": "hp-elitebook-840-g4-i5-7th-gen-8gb-ram-256gb-non-touch-inw1971dur",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 491,
+   "name": "HP ELITEBOOK 840 G5 i7 8th Gen 8 GB RAM 256 GB Tou...",
+   "slug": "hp-elitebook-840-g5-i7-8th-gen-8-gb-ram-256-gb-touchscreen-1ue1286jse",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 490,
+   "name": "HP ELITEBOOK 840 G5 i7 8th Gen 8 GB RAM 256GB Non-...",
+   "slug": "hp-elitebook-840-g5-i7-8th-gen-8-gb-ram-256gb-non-touch-3qh0714ulk",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 489,
+   "name": "HP ELITEBOOK 840 G5 i5 8th Gen 8GB RAM 256GB Non-T...",
+   "slug": "hp-elitebook-840-g5-i5-8th-gen-8gb-ram-256gb-non-touch-bye9472u5w",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 488,
+   "name": "HP EliteBook 840 G6 i5 8th Gen 8GB RAM 256GB Touch...",
+   "slug": "hp-elitebook-840-g6-i5-8th-gen-8gb-ram-256gb-touchscreen-di76245uzj",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 487,
+   "name": "HP ELITEBOOK 840 G6 i7 8th Gen 8GB RAM 256GB Non-T...",
+   "slug": "hp-elitebook-840-g6-i7-8th-gen-8gb-ram-256gb-non-touch-c2e5737kr2",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 486,
+   "name": "HP EliteBook 840 G6 i5 8th Gen 8GB RAM 256GB Non-T...",
+   "slug": "hp-elitebook-840-g6-i5-8th-gen-8gb-ram-256gb-non-touch-jzv2433lv5",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 2,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 485,
+   "name": "HP ELITEBOOK 840 G7 — i7 10th Gen 8 GB RAM 256 GB ...",
+   "slug": "hp-elitebook-840-g7-i7-10th-gen-8-gb-ram-256-gb-touchscreen-uxw89870j7",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 484,
+   "name": "HP ELITEBOOK 840 G7 — i5 10th Gen 8GB RAM 256 GB ...",
+   "slug": "hp-elitebook-840-g7-i5-10th-gen-8gb-ram-256-gb-touchscreen-exn80631v1",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 482,
+   "name": "HP ELITEBOOK 840 G8 14-inch i5 11th Gen, 8GB RAM 2...",
+   "slug": "hp-elitebook-840-g8-14-inch-i5-11th-gen-8gb-ram-256gb-touchscreen-ij96031xyy",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 481,
+   "name": "HP ELITEBOOK 840 14-inch G8 i5 11th Gen 8GB RAM 25...",
+   "slug": "hp-elitebook-840-14-inch-g8-i5-11th-gen-8gb-ram-256gb-non-touch-uim4552n81",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 480,
+   "name": "HP ELITEBOOK 840 14-inch G11 NOTEBOOK PC INTEL(R) ...",
+   "slug": "hp-elitebook-840-14-inch-g11-notebook-pc-intelr-core-tm-ultra-5-5135u-16-gb-ram-512-gb-ssd-non-touch-fwo4151nd7",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 479,
+   "name": "HP ELITEBOOK 835 G7 AMD RYZEN 7 8GB RAM 256 GB SSD...",
+   "slug": "hp-elitebook-835-g7-amd-ryzen-7-8gb-ram-256-gb-ssd-non-touch-bai1562be2",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 478,
+   "name": "HP ELITEBOOK 835 G7 AMD RYZEN 5 8GB RAM 256 GB SSD...",
+   "slug": "hp-elitebook-835-g7-amd-ryzen-5-8gb-ram-256-gb-ssd-non-touch-vps9404k5m",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 477,
+   "name": "HP ELITEBOOK 835 G7 AMD RYZEN 7 8GB RAM 256GB SSD ...",
+   "slug": "hp-elitebook-835-g7-amd-ryzen-7-8gb-ram-256gb-ssd-touchscreen-89p4852dtv",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 476,
+   "name": "HP ELITEBOOK 835 G8 RYZEN 7 AMD 8 GB RAM 256 GB SS...",
+   "slug": "hp-elitebook-835-g8-ryzen-7-amd-8-gb-ram-256-gb-ssd-touchscreen-ed74176xkm",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 475,
+   "name": "HP EliteBook 835 G8 AMD RYZEN 7 8GB RAM 256GB SSD ...",
+   "slug": "hp-elitebook-835-g8-amd-ryzen-7-8gb-ram-256gb-ssd-non-touch-ulh3708j2p",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 474,
+   "name": "HP ELITEBOOK 835 G8 AMD RYEZN 5 PRO 8GB RAM 256GB ...",
+   "slug": "hp-elitebook-835-g8-amd-ryezn-5-pro-8gb-ram-256gb-ssd-non-touch-w3i3074yt5",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 473,
+   "name": "HP ELITEBOOK 835 13-inch G9 NOTEBOOK PC AMD RYZEN ...",
+   "slug": "hp-elitebook-835-13-inch-g9-notebook-pc-amd-ryzen-5-pro-6650u-with-radeon-graphics-16-gb-ram-512-gb-non-touch-apl06222m2",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 472,
+   "name": "HP ELITEBOOK 835 13-inch G10 NOTEBOOK PC AMD RYZEN...",
+   "slug": "hp-elitebook-835-13-inch-g10-notebook-pc-amd-ryzen-5-pro-7540u-with-radeon-740m-graphics-16-gb-ram-512-gb-non-touch-a0o9945i9n",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 471,
+   "name": "HP ELITEBOOK 830 G5 i5 7th Gen 8 GB RAM 256 GB Non...",
+   "slug": "hp-elitebook-830-g5-i5-7th-gen-8-gb-ram-256-gb-non-touch-yz09491uyw",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 470,
+   "name": "HP ELITEBOOK 830 G5 i7 8th Gen 8 GB RAM 256 GB Non...",
+   "slug": "hp-elitebook-830-g5-i7-8th-gen-8-gb-ram-256-gb-non-touch-toz9014qac",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 469,
+   "name": "HP ELITEBOOK 830 G6 — i7 8th Gen 8 GB RAM 256 GB T...",
+   "slug": "hp-elitebook-830-g6-i7-8th-gen-8-gb-ram-256-gb-touchscreen-le08495u2e",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 468,
+   "name": "HP ELITEBOOK 830 G6 i7 8th Gen 8GB RAM 256GB Non-T...",
+   "slug": "hp-elitebook-830-g6-i7-8th-gen-8gb-ram-256gb-non-touch-z8g7989gwa",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 467,
+   "name": "HP ELITEBOOK 830 G6 i5 8th Gen 8 GB RAM 256 GB Tou...",
+   "slug": "hp-elitebook-830-g6-i5-8th-gen-8-gb-ram-256-gb-touchscreen-hn97470na8",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 466,
+   "name": "HP ELITEBOOK 830 G6 i5 8th Gen 8GB RAM 256 GB Non-...",
+   "slug": "hp-elitebook-830-g6-i5-8th-gen-8gb-ram-256-gb-non-touch-f4t6714xuw",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 465,
+   "name": "HP ELITEBOOK 830 G7 i7 10TH 8GB RAM 256 GB SSD X36...",
+   "slug": "hp-elitebook-830-g7-i7-10th-8gb-ram-256-gb-ssd-x360-touchscreen-4z25058zga",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 464,
+   "name": "HP ELITEBOOK 830 G7 i7 10th Gen 8GB RAM 256 GB Non...",
+   "slug": "hp-elitebook-830-g7-i7-10th-gen-8gb-ram-256-gb-non-touch-fdz44340uj",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 463,
+   "name": "HP ELITEBOOK 830 G7 — i7 10th Gen 16 GB RAM 512 GB...",
+   "slug": "hp-elitebook-830-g7-i7-10th-gen-16-gb-ram-512-gb-touchscreen-ay63821os4",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 462,
+   "name": "HP ELITEBOOK 830 G7 i5 10th Gen 8GB RAM 256GB Touc...",
+   "slug": "hp-elitebook-830-g7-i5-10th-gen-8gb-ram-256gb-touchscreen-eh23120qbw",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 461,
+   "name": "HP ELITEBOOK 830 G7 i5 10th Gen 8GB RAM 256GB Non-...",
+   "slug": "hp-elitebook-830-g7-i5-10th-gen-8gb-ram-256gb-non-touch-e202563xvi",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 460,
+   "name": "HP ELITEBOOK 830 G8 i5 11TH 8GB RAM 256GB SSD Touc...",
+   "slug": "hp-elitebook-830-g8-i5-11th-8gb-ram-256gb-ssd-touchscreen-pjm1938enr",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 459,
+   "name": "HP ELITEBOOK 830 G8 i5 11TH 8 GB RAM 256GB Non-Tou...",
+   "slug": "hp-elitebook-830-g8-i5-11th-8-gb-ram-256gb-non-touch-p4c1467tvr",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 458,
+   "name": "HP ELITEBOOK 830 G8 — i7 11th Gen 32GB RAM 512GB X...",
+   "slug": "hp-elitebook-830-g8-i7-11th-gen-32gb-ram-512gb-x360-touchscreen-pow0850pms",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 457,
+   "name": "HP ELITEBOOK 830 G8 i7 11th Gen 16GB RAM 512GB X36...",
+   "slug": "hp-elitebook-830-g8-i7-11th-gen-16gb-ram-512gb-x360-touchscreen-gvk9272bsn",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 456,
+   "name": "HP ELITEBOOK 830 G8 i7 11th Gen 16GB RAM 512GB Tou...",
+   "slug": "hp-elitebook-830-g8-i7-11th-gen-16gb-ram-512gb-touchscreen-c2e6108qs4",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 455,
+   "name": "HP ELITEBOOK 820 G1 i5 4th Gen 8GB 256GB Non-Touch",
+   "slug": "hp-elitebook-820-g1-i5-4th-gen-8gb-256gb-non-touch-k615289kwv",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 454,
+   "name": "HP ELITEBOOK 745 G6 AMD Ryzen 5 8GB RAM 256GB SSD ...",
+   "slug": "hp-elitebook-745-g6-amd-ryzen-5-8gb-ram-256gb-ssd-touchscreen-2gb-gpu-pjr4513e8a",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 453,
+   "name": "HP ELITEBOOK 740 G1 i5 4TH GEN 8 GB RAM 500 NON TO...",
+   "slug": "hp-elitebook-740-g1-i5-4th-gen-8-gb-ram-500-non-touch-jjg3873cbq",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 452,
+   "name": "HP ELITEBOOK 645 14-inch G11 NOTEBOOK PC AMD RYZEN...",
+   "slug": "hp-elitebook-645-14-inch-g11-notebook-pc-amd-ryzen-5-pro-7735u-redeon-graphics-16gb-512-gb-ssd-non-touch-avj3107vw8",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 451,
+   "name": "HP ELITEBOOK 445 14-inch G9 NOTEBOOK PC AMD RYZEN ...",
+   "slug": "hp-elitebook-445-14-inch-g9-notebook-pc-amd-ryzen-5-5625u-amd-redeon-512-mb-graphics-8-gb-ram-256-gb-ssd-non-touch-gun1797hom",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 450,
+   "name": "HP PROBOOK 650 G1 i5 4TH GEN 8 GB 256 GB SSD Non-T...",
+   "slug": "hp-probook-650-g1-i5-4th-gen-8-gb-256-gb-ssd-non-touch-taf0362a0o",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 449,
+   "name": "HP PROBOOK 645 G1 AMD A6 5350M APU 4GB 256 SSD WIT...",
+   "slug": "hp-probook-645-g1-amd-a6-5350m-apu-4gb-256-ssd-with-redeon-hp-graphics-non-touch-xu29556h7y",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 6,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 448,
+   "name": "HP PROBOOK 640 G1 i5 4TH GEN 8GB 256 GB SSD Non-To...",
+   "slug": "hp-probook-640-g1-i5-4th-gen-8gb-256-gb-ssd-non-touch-fla8842mcq",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 447,
+   "name": "HP PROBOOK 640 G3 i5 7TH GEN 8 GB 256 GB SSD Non-T...",
+   "slug": "hp-probook-640-g3-i5-7th-gen-8-gb-256-gb-ssd-non-touch-3dd82686vs",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 446,
+   "name": "HP PROBOOK 640 G9 i5 12TH GEN 8 GB 256 GB SSD Non-...",
+   "slug": "hp-probook-640-g9-i5-12th-gen-8-gb-256-gb-ssd-non-touch-d9x7628qdr",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 445,
+   "name": "HP PROBOOK 630 G10 i7 13TH GEN 16 GB 512 GB SSD TO...",
+   "slug": "hp-probook-630-g10-i7-13th-gen-16-gb-512-gb-ssd-touchscreen-uvb6788m2i",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 444,
+   "name": "HP PROBOOK 430 G5 i5 8TH GEN 8 GB 256 GB SSD Non-T...",
+   "slug": "hp-probook-430-g5-i5-8th-gen-8-gb-256-gb-ssd-non-touch-hkx6292zjr",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 443,
+   "name": "HP PROBOOK 430 G7 i5 10TH GEN 8 GB / 256 GB SSD NO...",
+   "slug": "hp-probook-430-g7-i5-10th-gen-8-gb-256-gb-ssd-non-touch-req5481qbx",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 442,
+   "name": "HP PROBOOK 11E G2 CELERON 4GB 256 GB SSD X360 Touc...",
+   "slug": "hp-probook-11e-g2-celeron-4gb-256-gb-ssd-x360-touchscreen-amt48830ud",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 441,
+   "name": "HP PROBOOK 11E G2 i5 7th Gen, 8GB / 256 GB x360 To...",
+   "slug": "hp-probook-11e-g2-i5-7th-gen-8gb-256-gb-x360-touchscreen-u0i3131zso",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 5,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 440,
+   "name": "HP PROBOOK 11E G4 i5 8TH GEN 8GB RAM 256 GB X360 T...",
+   "slug": "hp-probook-11e-g4-i5-8th-gen-8gb-ram-256-gb-x360-touchscreen-flz7041afq",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 4,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  },
+  {
+   "id": 439,
+   "name": "HP PROBOOK 11E G6 i5 10TH GEN 8GB 256 GB SSD x360 ...",
+   "slug": "hp-probook-11e-g6-i5-10th-gen-8gb-256-gb-ssd-x360-touchscreen-p7r460065p",
+   "category_id": 21,
+   "skus_in_listing": [],
+   "images": 3,
+   "main_px": [
+    800,
+    800
+   ],
+   "status": "ok"
+  }
+ ]
+}

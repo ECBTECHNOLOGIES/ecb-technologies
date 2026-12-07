@@ -1806,3 +1806,18 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - Network: www.jumia.co.ke, ke.jumia.is and image.kilimall.com were added to
   the session environment's allowed hosts, but Jumia refuses automated
   visitors (403), so no photos were taken from it.
+
+## 2026-12-07: product gallery upgrade and HP image pipeline
+- Product gallery (gallery.js, no layout change): thumbnails now load
+  144 px resized copies lazily; the main image has a srcset (400–1200 px,
+  AVIF/WebP via Cloudflare format=auto) that follows thumbnail clicks; hover
+  zoom on desktop; click/tap opens a full-screen viewer (prev/next, arrow
+  keys, Esc, swipe, photo counter). Preload uses imagesrcset so phones don't
+  download two sizes. Speed worker VERSION 188/189.
+- `scripts/live-site/hp-images/`: HP Catalog Service API (Hermes) pipeline:
+  audit → fetch (SKU-verified, HP hosts only) → JPEG/WebP/AVIF → upload to
+  the shop → alt texts (hp-image-alts.js, used by the worker) → report.
+  Audit: 253 active HP listings, 218 with 2+ good photos, 35 on placeholders.
+  No HP images yet: HP API access needs partner approval, OAuth credentials
+  and a whitelisted static IP (README). The 35 need HP product numbers in
+  sku-map.json.

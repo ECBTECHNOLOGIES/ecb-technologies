@@ -1,0 +1,320 @@
+{
+ "products": {
+  "1306": {
+   "id": 1306,
+   "name": "HP OmniBook 3 AI 14\", Core 7, 16GB RAM, 512GB SSD,...",
+   "slug": "hp-omnibook-3-ai-14-core-7-16gb-ram-512gb-ssd-touchscreen-with-bag-s8e1306app",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1246": {
+   "id": 1246,
+   "name": "HP EliteOne 800 G6 Core i5 10th Gen, 8GB RAM, 256G...",
+   "slug": "hp-eliteone-800-g6-core-i5-10th-gen-8gb-ram-256gb-ssd-non-touch-all-in-one-ex-uk-i0f4990b4p",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1245": {
+   "id": 1245,
+   "name": "HP ProOne 600 G6 Core i5 10th Gen, 8GB RAM, 256GB ...",
+   "slug": "hp-proone-600-g6-core-i5-10th-gen-8gb-ram-256gb-ssd-non-touch-all-in-one-ex-uk-qjt4988oei",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1242": {
+   "id": 1242,
+   "name": "HP ProOne 600 G5 Core i5 9th Gen, 8GB RAM, 256GB S...",
+   "slug": "hp-proone-600-g5-core-i5-9th-gen-8gb-ram-256gb-ssd-non-touch-all-in-one-ex-uk-vwu4982twe",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1238": {
+   "id": 1238,
+   "name": "HP EliteOne 800 G4 Core i5 8th Gen, 8GB RAM, 256GB...",
+   "slug": "hp-eliteone-800-g4-core-i5-8th-gen-8gb-ram-256gb-ssd-24-non-touch-all-in-one-ex-uk-gqo4973ikt",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1236": {
+   "id": 1236,
+   "name": "HP Elite Mini 800 G6 Core i7 10th Gen, 8GB RAM, 25...",
+   "slug": "hp-elite-mini-800-g6-core-i7-10th-gen-8gb-ram-256gb-ssd-mini-desktop-pc-ex-uk-4cb4969gc3",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1235": {
+   "id": 1235,
+   "name": "HP Elite Mini 800 G6 Core i5 10th Gen, 8GB RAM, 25...",
+   "slug": "hp-elite-mini-800-g6-core-i5-10th-gen-8gb-ram-256gb-ssd-mini-desktop-pc-ex-uk-8mb49665yv",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1233": {
+   "id": 1233,
+   "name": "HP ProDesk 600 G6 Mini Core i5 10th Gen, 8GB RAM, ...",
+   "slug": "hp-prodesk-600-g6-mini-core-i5-10th-gen-8gb-ram-256gb-ssd-mini-desktop-pc-ex-uk-5s94961dml",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1231": {
+   "id": 1231,
+   "name": "HP ProDesk 600 G4 Core i5 8th Gen, 4GB RAM, 128GB ...",
+   "slug": "hp-prodesk-600-g4-core-i5-8th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-sq14957ntw",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1230": {
+   "id": 1230,
+   "name": "HP EliteDesk 800 G2 Core i7 6th Gen, 4GB RAM, 128G...",
+   "slug": "hp-elitedesk-800-g2-core-i7-6th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-4dk4955ect",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1228": {
+   "id": 1228,
+   "name": "HP EliteDesk 800 G3 Core i5 7th Gen, 4GB RAM, 128G...",
+   "slug": "hp-elitedesk-800-g3-core-i5-7th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-bch4951ocr",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1227": {
+   "id": 1227,
+   "name": "HP EliteDesk 800 G2 Core i5 6th Gen, 4GB RAM, 128G...",
+   "slug": "hp-elitedesk-800-g2-core-i5-6th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-3rd4949ew9",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1226": {
+   "id": 1226,
+   "name": "HP ProDesk 600 G2 Core i5 6th Gen, 4GB RAM, 128GB ...",
+   "slug": "hp-prodesk-600-g2-core-i5-6th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-mzd49471rh",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1218": {
+   "id": 1218,
+   "name": "HP S4000 Wireless Mouse",
+   "slug": "hp-s4000-wireless-mouse-xa74930it2",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1216": {
+   "id": 1216,
+   "name": "HP M160 Wired Gaming Mouse",
+   "slug": "hp-m160-wired-gaming-mouse-amw4926m8k",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1214": {
+   "id": 1214,
+   "name": "HP Wireless Rechargeable Mouse",
+   "slug": "hp-wireless-rechargeable-mouse-ode49229bg",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1204": {
+   "id": 1204,
+   "name": "HP CS500 Keyboard",
+   "slug": "hp-cs500-keyboard-jwk4897gte",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1200": {
+   "id": 1200,
+   "name": "HP Conference Headset",
+   "slug": "hp-conference-headset-ilz4889e4f",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1167": {
+   "id": 1167,
+   "name": "HP ProOne 240 G10 All-in-One Core i7-1355U, 16GB R...",
+   "slug": "hp-proone-240-g10-all-in-one-core-i7-1355u-16gb-ram-512gb-ssd-238-fhd-white-2jt4820mji",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1166": {
+   "id": 1166,
+   "name": "HP All-in-One Core i7, 16GB RAM, 512GB SSD, 24\" No...",
+   "slug": "hp-all-in-one-core-i7-16gb-ram-512gb-ssd-24-non-touch-white-6174818u5j",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1165": {
+   "id": 1165,
+   "name": "HP All-in-One Core Ultra 5 15th Gen, 8GB RAM, 512G...",
+   "slug": "hp-all-in-one-core-ultra-5-15th-gen-8gb-ram-512gb-ssd-touchscreen-boh48160th",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1148": {
+   "id": 1148,
+   "name": "HP Omen Slim 16-AN0119NR Ultra 9, 16GB RAM, 1TB SS...",
+   "slug": "hp-omen-slim-16-an0119nr-ultra-9-16gb-ram-1tb-ssd-rtx-5070-8gb-1i34779cna",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1147": {
+   "id": 1147,
+   "name": "HP HyperX Omen 15 Ultra 7 155H, 16GB RAM, 1TB SSD,...",
+   "slug": "hp-hyperx-omen-15-ultra-7-155h-16gb-ram-1tb-ssd-windows-11-rtx-5060-8gb-gfm47778ty",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1146": {
+   "id": 1146,
+   "name": "HP HyperX Omen Core i7, 24GB RAM, 1TB SSD, RTX 506...",
+   "slug": "hp-hyperx-omen-core-i7-24gb-ram-1tb-ssd-rtx-5060-8gb-16-ufj4775aqe",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1145": {
+   "id": 1145,
+   "name": "HP Victus 15-FA2787NR, Core i7 13th Gen, 16GB RAM,...",
+   "slug": "hp-victus-15-fa2787nr-core-i7-13th-gen-16gb-ram-512gb-ssd-rtx-5060-8gb-6hv4773nyc",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1144": {
+   "id": 1144,
+   "name": "HP EliteBook 1040 G11 Core Ultra 7-165H, 16GB RAM,...",
+   "slug": "hp-elitebook-1040-g11-core-ultra-7-165h-16gb-ram-512gb-ssd-windows-11-fingerprint-backlit-14-zll4770m0k",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1143": {
+   "id": 1143,
+   "name": "HP EliteBook 8 G1i Ultra 7 255U, 16GB RAM, 512GB S...",
+   "slug": "hp-elitebook-8-g1i-ultra-7-255u-16gb-ram-512gb-ssd-14-windows-11-pro-aqo4768byv",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1142": {
+   "id": 1142,
+   "name": "HP EliteBook 840 G11 Ultra 7, 16GB RAM, 512GB SSD,...",
+   "slug": "hp-elitebook-840-g11-ultra-7-16gb-ram-512gb-ssd-windows-11-pro-14-zzr4766rwk",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1141": {
+   "id": 1141,
+   "name": "HP EliteBook 6 G1i Ultra 7 265U vPro, 16GB RAM, 51...",
+   "slug": "hp-elitebook-6-g1i-ultra-7-265u-vpro-16gb-ram-512gb-ssd-14-wuxga-touchscreen-windows-11-pro-backlit-1-year-warranty-wov4764zp7",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1140": {
+   "id": 1140,
+   "name": "HP ProBook 4 G1i (ProBook 440) Ultra 7, 16GB RAM, ...",
+   "slug": "hp-probook-4-g1i-ultra-7-16gb-ram-512gb-ssd-dos-14-jkk4762jzw",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1139": {
+   "id": 1139,
+   "name": "HP ProBook 4 G1i (ProBook 440) Ultra 5, 16GB RAM, ...",
+   "slug": "hp-probook-4-g1i-ultra-5-16gb-ram-512gb-ssd-dos-14-awp4760x2c",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1138": {
+   "id": 1138,
+   "name": "HP OmniBook 7 17\" AI, Ultra 7 15th Gen, 32GB RAM, ...",
+   "slug": "hp-omnibook-7-17-ai-ultra-7-15th-gen-32gb-ram-1tb-ssd-rtx-4050-6gb-touchscreen-6gr47580sl",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1137": {
+   "id": 1137,
+   "name": "HP OmniBook 3 Core 3 15th Gen, 8GB RAM, 256GB SSD,...",
+   "slug": "hp-omnibook-3-core-3-15th-gen-8gb-ram-256gb-ssd-14-2k-j224756zwx",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1136": {
+   "id": 1136,
+   "name": "HP 240 G10 Core i5 11th Gen, 8GB RAM, 512GB SSD",
+   "slug": "hp-240-g10-core-i5-11th-gen-8gb-ram-512gb-ssd-4gp4754hf1",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  },
+  "1135": {
+   "id": 1135,
+   "name": "HP 15 Core i7 13th Gen, 8GB RAM, 512GB SSD",
+   "slug": "hp-15-core-i7-13th-gen-8gb-ram-512gb-ssd-io147528kh",
+   "audit_status": "placeholder",
+   "checked": "2026-12-07T05:15:14Z",
+   "result": "no-sku",
+   "note": "No HP product number known: add it to sku-map.json (label under the device / on the box)."
+  }
+ },
+ "updated": "2026-12-07T05:15:14Z"
+}

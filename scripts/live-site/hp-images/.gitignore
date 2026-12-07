@@ -1,0 +1,6 @@
+data/catalogue.json
+data/images/
+data/api-cache/
+data/upload-plan.json
+data/upload-log.json
+__pycache__/
