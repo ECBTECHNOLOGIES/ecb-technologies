@@ -1786,3 +1786,14 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - MSI MAG 275UPD E14 (618, 62,000, filed under Laptops): the owner's
   confirmation line puts the monitor at 57,000, so 618 is hidden as a
   duplicate of 701 (57,000, Gaming) and 301s to it. Speed worker VERSION 185.
+
+## 2026-12-07: favicon = owner's logo (LOGO_FIX_1.pdf)
+- The owner's logo PDF (red "ECB", blue "QUALITY AT ALL COSTS"; kept in
+  favicon/src/) rendered at 600 dpi, cropped, centred on a white square and
+  used for every icon size: favicon.ico (16–256), favicon-16/32/48,
+  apple-touch-icon (180), 192, 512. favicons.js regenerated; ICON_V 4 → 5 so
+  browsers fetch the new file. Speed worker VERSION 186.
+- Also uploaded as the shop favicon in the admin (General settings → Favicon).
+- Google's fetcher ("Google Favicon") gets this icon from /favicon.ico and
+  from the old wide-logo paths. Google's stored copy for www was still the
+  old 200×50 logo on 7 Dec; it updates when Google recrawls the homepage.
