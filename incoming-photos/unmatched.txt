@@ -11,11 +11,6 @@ id	name	reason
 1136	HP 240 G10 Core i5 11th Gen, 8GB RAM, 512GB SSD	not yet searched
 1137	HP OmniBook 3 Core 3 15th Gen, 8GB RAM, 256GB SSD, 14" 2K	not yet searched
 1138	HP OmniBook 7 17" AI, Ultra 7 15th Gen, 32GB RAM, 1TB SSD, RTX 4050 6GB, Touchscreen	not yet searched
-1139	HP ProBook 4 G1i (ProBook 440) Ultra 5, 16GB RAM, 512GB SSD, DOS, 14"	not yet searched
-1140	HP ProBook 4 G1i (ProBook 440) Ultra 7, 16GB RAM, 512GB SSD, DOS, 14"	not yet searched
-1141	HP EliteBook 6 G1i Ultra 7 265U vPro, 16GB RAM, 512GB SSD, 14" WUXGA Touchscreen, Windows 11 Pro, Backlit (1-year warranty)	not yet searched
-1142	HP EliteBook 840 G11 Ultra 7, 16GB RAM, 512GB SSD, Windows 11 Pro, 14"	not yet searched
-1143	HP EliteBook 8 G1i Ultra 7 255U, 16GB RAM, 512GB SSD, 14", Windows 11 Pro	not yet searched
 1144	HP EliteBook 1040 G11 Core Ultra 7-165H, 16GB RAM, 512GB SSD, Windows 11, Fingerprint, Backlit, 14"	not yet searched
 1145	HP Victus 15-FA2787NR, Core i7 13th Gen, 16GB RAM, 512GB SSD, RTX 5060 8GB	not yet searched
 1146	HP HyperX Omen Core i7, 24GB RAM, 1TB SSD, RTX 5060 8GB, 16"	not yet searched
