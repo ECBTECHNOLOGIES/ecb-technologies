@@ -1797,3 +1797,12 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - Google's fetcher ("Google Favicon") gets this icon from /favicon.ico and
   from the old wide-logo paths. Google's stored copy for www was still the
   old 200×50 logo on 7 Dec; it updates when Google recrawls the homepage.
+
+## 2026-12-07: product photos from the owner
+- Oraimo 4-in-1 Blender (1301): owner's shop-shelf photo of the box
+  (OmniBlend OBL-581A) uploaded as the main image; removed from
+  PLACEHOLDER_IDS. Two of the four photos sent carried another shop's
+  watermark and were not used. Speed worker VERSION 187.
+- Network: www.jumia.co.ke, ke.jumia.is and image.kilimall.com were added to
+  the session environment's allowed hosts, but Jumia refuses automated
+  visitors (403), so no photos were taken from it.
