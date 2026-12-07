@@ -1821,3 +1821,16 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   No HP images yet: HP API access needs partner approval, OAuth credentials
   and a whitelisted static IP (README). The 35 need HP product numbers in
   sku-map.json.
+
+## 2026-12-07: official photos for 26 placeholder products
+- Collected on the owner's Mac (branch claude/product-photos-incoming),
+  checked here against scripts/galleries/LOCAL_PHOTO_TASK.md and uploaded
+  through the admin routes (hp-images/upload.js, plan in
+  scripts/galleries/approved-upload-plan.json): HP ProBook 4 G1i ×2,
+  EliteBook 6 G1i, 840 G11, 8 G1i (hp.com); SanDisk Ultra Flair 64GB,
+  Cruzer Glide 128GB, Ultra microSD 64/128GB (shop.sandisk.com); Dell
+  OptiPlex 5090 Micro, 7090 Micro, 5490 AIO, Precision 7670 (dell.com);
+  13 Oraimo products from official oraimo country stores by model code.
+- placeholders.js: 68 products left on the "photo coming soon" card.
+  Worker VERSION 190. Product 1303's address changed on save
+  (oraimo-ocm-14-x8q7530ih6); the old address 301s to it.
