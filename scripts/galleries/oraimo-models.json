@@ -1,0 +1,331 @@
+{
+ "OCM-30": [
+  {
+   "id": 1305,
+   "name": "Oraimo OCM-30",
+   "slug": "oraimo-ocm-30-4xo1305jfc"
+  }
+ ],
+ "OCM-13": [
+  {
+   "id": 1304,
+   "name": "Oraimo OCM-13",
+   "slug": "oraimo-ocm-13-tf91304kh3"
+  }
+ ],
+ "OCM-14": [
+  {
+   "id": 1303,
+   "name": "Oraimo OCM-14",
+   "slug": "oraimo-ocm-14-eba1303m7y"
+  }
+ ],
+ "OCM-31": [
+  {
+   "id": 1302,
+   "name": "Oraimo OCM-31",
+   "slug": "oraimo-ocm-31-sx713021rv"
+  }
+ ],
+ "NAME:Oraimo 4-in-1 Blender": [
+  {
+   "id": 1301,
+   "name": "Oraimo 4-in-1 Blender",
+   "slug": "oraimo-4-in-1-blender-umm1301ten"
+  }
+ ],
+ "NAME:Oraimo 5-in-1 Blender": [
+  {
+   "id": 1300,
+   "name": "Oraimo 5-in-1 Blender",
+   "slug": "oraimo-5-in-1-blender-m1b1300lcg"
+  }
+ ],
+ "TR280": [
+  {
+   "id": 1299,
+   "name": "Oraimo TR280 Trimmer",
+   "slug": "oraimo-tr280-trimmer-dpl1299ng4"
+  }
+ ],
+ "TR210": [
+  {
+   "id": 1298,
+   "name": "Oraimo TR210 Trimmer",
+   "slug": "oraimo-tr210-trimmer-1x51298jzm"
+  }
+ ],
+ "TR12": [
+  {
+   "id": 1297,
+   "name": "Oraimo Trimmer 2 TR12",
+   "slug": "oraimo-trimmer-2-tr12-gcv1297ugr"
+  }
+ ],
+ "CL230": [
+  {
+   "id": 1296,
+   "name": "Oraimo CL230 Hair Clipper",
+   "slug": "oraimo-cl230-hair-clipper-njh1296d9b"
+  }
+ ],
+ "CL30G": [
+  {
+   "id": 1295,
+   "name": "Oraimo CL30G Hair Clipper",
+   "slug": "oraimo-cl30g-hair-clipper-32712952um"
+  }
+ ],
+ "CL30": [
+  {
+   "id": 1294,
+   "name": "Oraimo Clipper 2 CL30 Hair Clipper",
+   "slug": "oraimo-clipper-2-cl30-hair-clipper-zxw1294nt4"
+  }
+ ],
+ "OPC-CL30C": [
+  {
+   "id": 1293,
+   "name": "Oraimo OPC-CL30C Hair Clipper",
+   "slug": "oraimo-opc-cl30c-hair-clipper-hnb1293tvp"
+  }
+ ],
+ "NAME:Oraimo 316 Headphones": [
+  {
+   "id": 1292,
+   "name": "Oraimo 316 Headphones",
+   "slug": "oraimo-316-headphones-bz31292o86"
+  }
+ ],
+ "NAME:Oraimo 317 Headphones": [
+  {
+   "id": 1291,
+   "name": "Oraimo 317 Headphones",
+   "slug": "oraimo-317-headphones-tpt1291s7i"
+  }
+ ],
+ "NAME:Oraimo 610S Headphones": [
+  {
+   "id": 1290,
+   "name": "Oraimo 610S Headphones",
+   "slug": "oraimo-610s-headphones-ps31290xof"
+  }
+ ],
+ "NAME:Oraimo 320C Earphones": [
+  {
+   "id": 1289,
+   "name": "Oraimo 320C Earphones",
+   "slug": "oraimo-320c-earphones-l6u1289sy5"
+  }
+ ],
+ "NAME:Oraimo 320S Earphones": [
+  {
+   "id": 1288,
+   "name": "Oraimo 320S Earphones",
+   "slug": "oraimo-320s-earphones-a6r1288s91"
+  }
+ ],
+ "OTW-671": [
+  {
+   "id": 1287,
+   "name": "Oraimo OTW-671 Wireless Earbuds",
+   "slug": "oraimo-otw-671-wireless-earbuds-rjb1287afg"
+  }
+ ],
+ "OTW-323P": [
+  {
+   "id": 1286,
+   "name": "Oraimo OTW-323P Wireless Earbuds",
+   "slug": "oraimo-otw-323p-wireless-earbuds-lse1286sah"
+  }
+ ],
+ "OTW-675": [
+  {
+   "id": 1285,
+   "name": "Oraimo OTW-675 Wireless Earbuds",
+   "slug": "oraimo-otw-675-wireless-earbuds-ecj1285hdx"
+  }
+ ],
+ "OTW-325P": [
+  {
+   "id": 1284,
+   "name": "Oraimo OTW-325P Wireless Earbuds",
+   "slug": "oraimo-otw-325p-wireless-earbuds-oim1284vmf"
+  }
+ ],
+ "OTW-672": [
+  {
+   "id": 1283,
+   "name": "Oraimo OTW-672 Wireless Earbuds",
+   "slug": "oraimo-otw-672-wireless-earbuds-ass1283j9v"
+  }
+ ],
+ "OTW-371": [
+  {
+   "id": 1282,
+   "name": "Oraimo OTW-371 Wireless Earbuds",
+   "slug": "oraimo-otw-371-wireless-earbuds-xku1282cpx"
+  }
+ ],
+ "OTW-325S": [
+  {
+   "id": 1281,
+   "name": "Oraimo OTW-325S Wireless Earbuds",
+   "slug": "oraimo-otw-325s-wireless-earbuds-hy112816vg"
+  }
+ ],
+ "OTW-325": [
+  {
+   "id": 1280,
+   "name": "Oraimo OTW-325 Wireless Earbuds",
+   "slug": "oraimo-otw-325-wireless-earbuds-nxp1280rwh"
+  }
+ ],
+ "OTW-323SP": [
+  {
+   "id": 1279,
+   "name": "Oraimo OTW-323SP Wireless Earbuds",
+   "slug": "oraimo-otw-323sp-wireless-earbuds-ocr12796w7"
+  }
+ ],
+ "OTW-627": [
+  {
+   "id": 1278,
+   "name": "Oraimo OTW-627 Wireless Earbuds",
+   "slug": "oraimo-otw-627-wireless-earbuds-tyo1278vqx"
+  }
+ ],
+ "OTW-631": [
+  {
+   "id": 1277,
+   "name": "Oraimo OTW-631 Wireless Earbuds",
+   "slug": "oraimo-otw-631-wireless-earbuds-tn112776nx"
+  }
+ ],
+ "OTW-324S": [
+  {
+   "id": 1276,
+   "name": "Oraimo OTW-324S Wireless Earbuds",
+   "slug": "oraimo-otw-324s-wireless-earbuds-vdo1276xha"
+  }
+ ],
+ "OTW-324": [
+  {
+   "id": 1275,
+   "name": "Oraimo OTW-324 Wireless Earbuds",
+   "slug": "oraimo-otw-324-wireless-earbuds-q8d1275lku"
+  }
+ ],
+ "NAME:Oraimo AirBuds 4 Wireless Earbuds": [
+  {
+   "id": 1274,
+   "name": "Oraimo AirBuds 4 Wireless Earbuds",
+   "slug": "oraimo-airbuds-4-wireless-earbuds-pew1274hgn"
+  }
+ ],
+ "NAME:Oraimo Necklace Lite Wireless Neckband Earphones": [
+  {
+   "id": 1273,
+   "name": "Oraimo Necklace Lite Wireless Neckband Earphones",
+   "slug": "oraimo-necklace-lite-wireless-neckband-earphones-p0e1273a3o"
+  }
+ ],
+ "NAME:Oraimo Necklace 5 Wireless Neckband Earphones": [
+  {
+   "id": 1272,
+   "name": "Oraimo Necklace 5 Wireless Neckband Earphones",
+   "slug": "oraimo-necklace-5-wireless-neckband-earphones-mcm1272yuy"
+  }
+ ],
+ "OPB-7103": [
+  {
+   "id": 1271,
+   "name": "Oraimo OPB-7103 Power Bank",
+   "slug": "oraimo-opb-7103-power-bank-ybj1271496"
+  }
+ ],
+ "OPB-7102": [
+  {
+   "id": 1270,
+   "name": "Oraimo OPB-7102 Power Bank",
+   "slug": "oraimo-opb-7102-power-bank-qkv1270irk"
+  }
+ ],
+ "OPB-7203": [
+  {
+   "id": 1269,
+   "name": "Oraimo OPB-7203 Power Bank",
+   "slug": "oraimo-opb-7203-power-bank-6tm1269g8n"
+  }
+ ],
+ "OPB-7100": [
+  {
+   "id": 1268,
+   "name": "Oraimo OPB-7100 Power Bank",
+   "slug": "oraimo-opb-7100-power-bank-h2e12681tp"
+  }
+ ],
+ "OPB-7400Q": [
+  {
+   "id": 1267,
+   "name": "Oraimo OPB-7400Q Power Bank",
+   "slug": "oraimo-opb-7400q-power-bank-twg1267dmr"
+  }
+ ],
+ "OPB-P300Q": [
+  {
+   "id": 1266,
+   "name": "Oraimo OPB-P300Q Power Bank",
+   "slug": "oraimo-opb-p300q-power-bank-7yc1266fez"
+  }
+ ],
+ "OPB-P750Q": [
+  {
+   "id": 1265,
+   "name": "Oraimo OPB-P750Q Power Bank",
+   "slug": "oraimo-opb-p750q-power-bank-6sa1265jig"
+  }
+ ],
+ "OPB-1201": [
+  {
+   "id": 1264,
+   "name": "Oraimo OPB-1201 Power Bank",
+   "slug": "oraimo-opb-1201-power-bank-w701264w23"
+  }
+ ],
+ "OPB-727SQ": [
+  {
+   "id": 1263,
+   "name": "Oraimo OPB-727SQ Power Jet Power Bank",
+   "slug": "oraimo-opb-727sq-power-jet-power-bank-gtp1263v1a"
+  }
+ ],
+ "OPB-1103": [
+  {
+   "id": 1262,
+   "name": "Oraimo OPB-1103 Power Bank",
+   "slug": "oraimo-opb-1103-power-bank-p011262ni5"
+  }
+ ],
+ "P7270": [
+  {
+   "id": 1261,
+   "name": "Oraimo P7270 27,000mAh Power Bank",
+   "slug": "oraimo-p7270-27000mah-power-bank-dda1261tvv"
+  }
+ ],
+ "OPB-1302": [
+  {
+   "id": 1260,
+   "name": "Oraimo OPB-1302 Power Bank",
+   "slug": "oraimo-opb-1302-power-bank-0ou12603iz"
+  }
+ ],
+ "P5101": [
+  {
+   "id": 1259,
+   "name": "Oraimo P5101 10,000mAh Power Bank",
+   "slug": "oraimo-p5101-10000mah-power-bank-mwj1259ykm"
+  }
+ ]
+}

@@ -1,0 +1,577 @@
+{
+ "Dell Precision 5690": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1256,
+    "name": "Dell Precision 5690 Ultra 7 165H, 32GB RAM, 512GB ...",
+    "slug": "dell-precision-5690-ultra-7-165h-32gb-ram-512gb-ssd-nvidia-rtx-a1000-6gb-ex-uk-cr350146bq"
+   }
+  ]
+ },
+ "Dell Precision 7670": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1255,
+    "name": "Dell Precision 7670 Core i7-12850HX, 64GB RAM, 512...",
+    "slug": "dell-precision-7670-core-i7-12850hx-64gb-ram-512gb-ssd-nvidia-rtx-a1000-4gb-ex-uk-igh50124ol"
+   }
+  ]
+ },
+ "Dell Optiplex 5490 All-in-One": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1247,
+    "name": "Dell OptiPlex 5490 Core i7 10th Gen, 16GB RAM, 256...",
+    "slug": "dell-optiplex-5490-core-i7-10th-gen-16gb-ram-256gb-ssd-touchscreen-all-in-one-ex-uk-dko4992lc5"
+   }
+  ]
+ },
+ "Dell Optiplex 7480 All-in-One": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1244,
+    "name": "Dell OptiPlex 7480 Core i5 10th Gen, 8GB RAM, 256G...",
+    "slug": "dell-optiplex-7480-core-i5-10th-gen-8gb-ram-256gb-ssd-touchscreen-all-in-one-ex-uk-o6n4986tkf"
+   },
+   {
+    "id": 1239,
+    "name": "Dell OptiPlex 7480 Core i5 10th Gen, 8GB RAM, 256G...",
+    "slug": "dell-optiplex-7480-core-i5-10th-gen-8gb-ram-256gb-ssd-24-non-touch-all-in-one-ex-uk-ov54975ja7"
+   }
+  ]
+ },
+ "Dell Optiplex 7490 All-in-One": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1243,
+    "name": "Dell OptiPlex 7490 Core i5 10th Gen, 8GB RAM, 256G...",
+    "slug": "dell-optiplex-7490-core-i5-10th-gen-8gb-ram-256gb-ssd-touchscreen-all-in-one-ex-uk-yag4983agc"
+   }
+  ]
+ },
+ "Dell Optiplex 7460 All-in-One": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1241,
+    "name": "Dell OptiPlex 7460 Core i5 8th Gen, 8GB RAM, 256GB...",
+    "slug": "dell-optiplex-7460-core-i5-8th-gen-8gb-ram-256gb-ssd-non-touch-all-in-one-ex-uk-5dz4980591"
+   }
+  ]
+ },
+ "Dell Optiplex 7090 Micro": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1237,
+    "name": "Dell OptiPlex 7090 Micro Core i7 10th Gen, 8GB RAM...",
+    "slug": "dell-optiplex-7090-micro-core-i7-10th-gen-8gb-ram-256gb-ssd-mini-desktop-pc-ex-uk-vja4971xn0"
+   }
+  ]
+ },
+ "Dell Optiplex 5090 Micro": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1234,
+    "name": "Dell OptiPlex 5090 Micro Core i5 10th Gen, 8GB RAM...",
+    "slug": "dell-optiplex-5090-micro-core-i5-10th-gen-8gb-ram-256gb-ssd-mini-desktop-pc-ex-uk-vpr4964k8m"
+   }
+  ]
+ },
+ "Dell Optiplex 7050": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1225,
+    "name": "Dell OptiPlex 7050 Core i5, 4GB RAM, 128GB SSD Min...",
+    "slug": "dell-optiplex-7050-core-i5-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-l8e49448b7"
+   }
+  ]
+ },
+ "Dell Optiplex 3050": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1224,
+    "name": "Dell OptiPlex 3050 Core i5 7th Gen, 4GB RAM, 128GB...",
+    "slug": "dell-optiplex-3050-core-i5-7th-gen-4gb-ram-128gb-ssd-mini-desktop-pc-ex-uk-jks4942osm"
+   }
+  ]
+ },
+ "Dell MS116": {
+  "type": "accessory/monitor",
+  "products": [
+   {
+    "id": 1215,
+    "name": "Dell MS116 Wired Mouse",
+    "slug": "dell-ms116-wired-mouse-b5j4924ove"
+   }
+  ]
+ },
+ "Dell XPS 13": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1161,
+    "name": "Dell XPS 13 DX13260 Core 5, 8GB RAM, 512GB SSD, 13...",
+    "slug": "dell-xps-13-dx13260-core-5-8gb-ram-512gb-ssd-13-touchscreen-windows-11-e5e4807spi"
+   }
+  ]
+ },
+ "Dell XPS 9305": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1118,
+    "name": "Dell XPS 13 9305 i7 11th Gen 16 GB RAM 512 TOUCHSC...",
+    "slug": "dell-xps-13-9305-i7-11th-gen-16-gb-ram-512-touchscreen-vzk6882nzg"
+   },
+   {
+    "id": 1117,
+    "name": "Dell XPS 13 9305 i7 11th Gen, 16 / 512 NON-TOUCH",
+    "slug": "dell-xps-13-9305-i7-11th-gen-16-512-non-touch-smo6705myw"
+   }
+  ]
+ },
+ "Dell XPS 9310": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1116,
+    "name": "DELL XPS 13 9310 I7 11TH GEN 16 GB RAM 512 SSD TOU...",
+    "slug": "dell-xps-13-9310-i7-11th-gen-16-gb-ram-512-ssd-touchscreen-3lr6512dee"
+   },
+   {
+    "id": 1114,
+    "name": "Dell XPS 13 9310 i7 11th Gen, 16 / 512 NON-TOUCH",
+    "slug": "dell-xps-13-9310-i7-11th-gen-16-512-non-touch-unn6240rz7"
+   }
+  ]
+ },
+ "Dell XPS 9310 2-in-1": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1115,
+    "name": "Dell XPS 13 9310 2-IN-1 i7 11th Gen, 16 / 256-TOUC...",
+    "slug": "dell-xps-13-9310-2-in-1-i7-11th-gen-16-256-touchscreen-x360-dcw6354krq"
+   },
+   {
+    "id": 1101,
+    "name": "Dell XPS 13 9310 2-IN-1 i5 11th Gen, 8 / 256-TOUCH...",
+    "slug": "dell-xps-13-9310-2-in-1-i5-11th-gen-8-256-touchscreen-x360-lsa4805m0e"
+   }
+  ]
+ },
+ "Dell XPS 7390": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1113,
+    "name": "Dell XPS 13 7390 i7 10th Gen, 16 / 512 touchscreen",
+    "slug": "dell-xps-13-7390-i7-10th-gen-16-512-touchscreen-fpq6101uya"
+   },
+   {
+    "id": 1099,
+    "name": "Dell XPS 13 7390 i5 10th Gen, 8/256 GB SSD touchsc...",
+    "slug": "dell-xps-13-7390-i5-10th-gen-8256-gb-ssd-touchscreen-x360-asy4700dvc"
+   }
+  ]
+ },
+ "Dell XPS 9300": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1112,
+    "name": "DELL xps 13 9300 i5 10th GEN 16 GB RAM 512SSD TOUC...",
+    "slug": "dell-xps-13-9300-i5-10th-gen-16-gb-ram-512ssd-touchscreen-9eh5900k6h"
+   }
+  ]
+ },
+ "Dell XPS 9320": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1111,
+    "name": "DELL XPS 13 9320 CORE i7 12TH GEN 16/512 GB SSD NO...",
+    "slug": "dell-xps-13-9320-core-i7-12th-gen-16512-gb-ssd-non-touch-fgp5872uzc"
+   },
+   {
+    "id": 1109,
+    "name": "DELL XPS 13 9320 CORE i7 13TH GEN 16/512 GB SSD NO...",
+    "slug": "dell-xps-13-9320-core-i7-13th-gen-16512-gb-ssd-non-touch-rbk5700x5u"
+   },
+   {
+    "id": 1108,
+    "name": "DELL XPS 13 9320 CORE i7 12TH GEN 32/512 GB SSD NO...",
+    "slug": "dell-xps-13-9320-core-i7-12th-gen-32512-gb-ssd-non-touch-pnk5645d8a"
+   },
+   {
+    "id": 1104,
+    "name": "DELL XPS 13 9320 CORE i7 12TH GEN 32/512 GB SSD TO...",
+    "slug": "dell-xps-13-9320-core-i7-12th-gen-32512-gb-ssd-touchscreen-jch5008qd1"
+   },
+   {
+    "id": 1103,
+    "name": "DELL XPS 13 9320 CORE i7 12TH GEN 32/512 GB SSD TO...",
+    "slug": "dell-xps-13-9320-core-i7-12th-gen-32512-gb-ssd-touchscreen-white-in-colour-1tw4896rzv"
+   }
+  ]
+ },
+ "Dell XPS 9380": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1110,
+    "name": "Dell XPS 13 9380 i7 8th Gen, 16 /512 NONTOUCH",
+    "slug": "dell-xps-13-9380-i7-8th-gen-16-512-nontouch-2ai5779iwl"
+   }
+  ]
+ },
+ "Dell XPS 9575 2-in-1": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1107,
+    "name": "DELL XPS 15 9575 I7 8TH 8 GB RAM 512 SSD X360 TOUC...",
+    "slug": "dell-xps-15-9575-i7-8th-8-gb-ram-512-ssd-x360-touchscreen-4gpu-nvidia-graphic-fkz5581x3y"
+   }
+  ]
+ },
+ "Dell XPS 9570": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1106,
+    "name": "DELL XPS 15 9570 i9 8TH 32 GB RAM 512 GB SSD 4GPU ...",
+    "slug": "dell-xps-15-9570-i9-8th-32-gb-ram-512-gb-ssd-4gpu-nvidia-graphic-touchscreen-mcy5456zxk"
+   },
+   {
+    "id": 1102,
+    "name": "Dell XPS 15 9570 CORE i7 8Th Gen, 16 / 512 GB SSD ...",
+    "slug": "dell-xps-15-9570-core-i7-8th-gen-16-512-gb-ssd-4gpu-invidia-graphics-non-touch-ldu49241vf"
+   }
+  ]
+ },
+ "Dell XPS 7590": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1105,
+    "name": "DELL XPS 15 7590 I7 9TH-GEN 32GB 512-4GPU NVIDIA G...",
+    "slug": "dell-xps-15-7590-i7-9th-gen-32gb-512-4gpu-nvidia-geforce-gtx-graphics-nontouch-x3t5246urs"
+   },
+   {
+    "id": 1100,
+    "name": "DELL XPS 15 7590 I9 8TH GEN 32GB 512 4GPU NVIDIA G...",
+    "slug": "dell-xps-15-7590-i9-8th-gen-32gb-512-4gpu-nvidia-geforce-gtx-graphics-touchscreeen-ce04671e8w"
+   },
+   {
+    "id": 1097,
+    "name": "DELL XPS 15 7590 I7 9TH GEN-32 GB 512 4GPU NVIDIA ...",
+    "slug": "dell-xps-15-7590-i7-9th-gen-32-gb-512-4gpu-nvidia-geforce-gtx-graphics-touch-djp4532g5a"
+   },
+   {
+    "id": 1095,
+    "name": "DELL XPS 15 7590 I7 9TH GEN 16GB 512 4GPU NVIDIA G...",
+    "slug": "dell-xps-15-7590-i7-9th-gen-16gb-512-4gpu-nvidia-geforce-gtx-graphics-nontouch-gho4365ls3"
+   }
+  ]
+ },
+ "Dell XPS 9500": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1092,
+    "name": "Dell XPS 15 9500 i7 10th Gen, 16 / 512 4GB GPU NDI...",
+    "slug": "dell-xps-15-9500-i7-10th-gen-16-512-4gb-gpu-ndividia-geforce-gtx-non-touch-iep4222lol"
+   }
+  ]
+ },
+ "Dell XPS 9510": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1090,
+    "name": "Dell XPS 15 9510 CORE i7 11th Gen, 16 / 512 4GB GP...",
+    "slug": "dell-xps-15-9510-core-i7-11th-gen-16-512-4gb-gpu-ndividia-geforce-rtx-non-touch-mxe3950or8"
+   },
+   {
+    "id": 1087,
+    "name": "Dell XPS 15 9510 CORE i9 11th Gen, 16 / 512 4GB GP...",
+    "slug": "dell-xps-15-9510-core-i9-11th-gen-16-512-4gb-gpu-ndividia-geforce-rtx-non-touch-3ma3825b8o"
+   }
+  ]
+ },
+ "Dell Precision 5540": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1085,
+    "name": "Dell Precision 15 5540 \u2014 XEON, 16 / 512 GB SSD 4GP...",
+    "slug": "dell-precision-15-5540-xeon-16-512-gb-ssd-4gpu-invidia-graphics-non-touch-yvo3690fkv"
+   },
+   {
+    "id": 1083,
+    "name": "Dell Precision 15 5540 CORE i9 9th Gen, 16 / 512 G...",
+    "slug": "dell-precision-15-5540-core-i9-9th-gen-16-512-gb-ssd-4gb-nvidia-quadro-t2000-non-touch-hf135558sf"
+   }
+  ]
+ },
+ "Dell Precision 5560": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1081,
+    "name": "Dell Precision 5560 15 i7 11th Gen 16 / 512 GB 4GB...",
+    "slug": "dell-precision-5560-15-i7-11th-gen-16-512-gb-4gb-nvidia-t1200-nontouch-ffs3379n7f"
+   }
+  ]
+ },
+ "Dell Latitude 7389 2-in-1": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1079,
+    "name": "DELL LATITUDE 7389 I5 7TH 8/256 X360 TOUCHSCREEN",
+    "slug": "dell-latitude-7389-i5-7th-8256-x360-touchscreen-kx13248azh"
+   }
+  ]
+ },
+ "Dell Latitude 7280": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1077,
+    "name": "DELL LATITUDE 7280 i5 6TH 8/256 NON TOUCH",
+    "slug": "dell-latitude-7280-i5-6th-8256-non-touch-jrb3130i3t"
+   }
+  ]
+ },
+ "Dell Latitude E7240": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1075,
+    "name": "DELL LATITUDE E7240 I7 4TH GEN 8GB RAM 256 SSD NON...",
+    "slug": "dell-latitude-e7240-i7-4th-gen-8gb-ram-256-ssd-nontouch-sza2995xp9"
+   },
+   {
+    "id": 1073,
+    "name": "DELL LATITUDE E7240 I5 4TH GEN 8 GB RAM 256 NONTOU...",
+    "slug": "dell-latitude-e7240-i5-4th-gen-8-gb-ram-256-nontouch-axv2821aqd"
+   }
+  ]
+ },
+ "Dell Latitude 7250": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1071,
+    "name": "Dell LATITUDE 7250 i5 5th Gen, 8 GB RAM /256 GB No...",
+    "slug": "dell-latitude-7250-i5-5th-gen-8-gb-ram-256-gb-nontouch-1cr2718fst"
+   }
+  ]
+ },
+ "Dell Latitude E7280": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1069,
+    "name": "DELL LATITUDE E7280 I7 6TH GEN 8 GB 256 SSD NONTOU...",
+    "slug": "dell-latitude-e7280-i7-6th-gen-8-gb-256-ssd-nontouch-1u52602eyh"
+   }
+  ]
+ },
+ "Dell Latitude 7480": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1067,
+    "name": "DELL LATITUDE 7480 i5 6TH GEN 8/256 GB SSD NON TOU...",
+    "slug": "dell-latitude-7480-i5-6th-gen-8256-gb-ssd-non-touch-5eu2481v9k"
+   }
+  ]
+ },
+ "Dell Latitude 7270": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1065,
+    "name": "DELL LATITUDE 7270 CORE i7 6TH GEN 8/256 GB SSD NO...",
+    "slug": "dell-latitude-7270-core-i7-6th-gen-8256-gb-ssd-non-touch-skt2358uhy"
+   },
+   {
+    "id": 1063,
+    "name": "DELL LATITUDE 7270 CORE i5 6TH GEN 8/256 GB SSD NO...",
+    "slug": "dell-latitude-7270-core-i5-6th-gen-8256-gb-ssd-non-touch-5nz2213vvz"
+   }
+  ]
+ },
+ "Dell Latitude 7490": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1061,
+    "name": "DELL LATITUDE 7490 i5 8TH GEN 8/256 GB SSD TOUCHSC...",
+    "slug": "dell-latitude-7490-i5-8th-gen-8256-gb-ssd-touchscreen-1xg20909gx"
+   }
+  ]
+ },
+ "Dell Latitude 7390": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1059,
+    "name": "DELL LATITUDE 7390 i7 8th Gen, 8 / 256 TOUCHSCREEN",
+    "slug": "dell-latitude-7390-i7-8th-gen-8-256-touchscreen-duy1940mai"
+   },
+   {
+    "id": 1049,
+    "name": "DELL LATITUDE 7390 i7 8th Gen, 8 / 256 Nontouch",
+    "slug": "dell-latitude-7390-i7-8th-gen-8-256-nontouch-uuw1254ea0"
+   }
+  ]
+ },
+ "Dell Latitude 7300": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1058,
+    "name": "DELL LATITUDE 7300 CORE i7 8TH GEN 8/256 GB SSD NO...",
+    "slug": "dell-latitude-7300-core-i7-8th-gen-8256-gb-ssd-non-touch-2in1814qeb"
+   }
+  ]
+ },
+ "Dell Latitude 5300": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1056,
+    "name": "DELL LATITUDE 5300 CORE i7 8TH GEN 8 GB RAM 256 SS...",
+    "slug": "dell-latitude-5300-core-i7-8th-gen-8-gb-ram-256-ssd-non-touch-llf1693u8v"
+   },
+   {
+    "id": 1053,
+    "name": "DELL LATITUDE 5300 CORE i5 8TH GEN 8 GB RAM 256 SS...",
+    "slug": "dell-latitude-5300-core-i5-8th-gen-8-gb-ram-256-ssd-non-touch-glp1550ktl"
+   }
+  ]
+ },
+ "Dell Latitude 5300 2-in-1": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1051,
+    "name": "Dell LATITUDE 5300 2IN1 i7 8th Gen 8 GB 256 SSD x3...",
+    "slug": "dell-latitude-5300-2in1-i7-8th-gen-8-gb-256-ssd-x360-touchscreen-f8r1427tx4"
+   },
+   {
+    "id": 1044,
+    "name": "Dell LATITUDE 5300-2IN1 CORE i5 8th Gen 8/256 x360...",
+    "slug": "dell-latitude-5300-2in1-core-i5-8th-gen-8256-x360-touchscreen-kof0996ssg"
+   }
+  ]
+ },
+ "Dell Latitude 7390 2-in-1": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1046,
+    "name": "DELL LATITUDE 7390 2-in-1 core i5 8TH GEN 8/256 X3...",
+    "slug": "dell-latitude-7390-2-in-1-core-i5-8th-gen-8256-x360-touch-screen-cr61126sfq"
+   }
+  ]
+ },
+ "Dell Latitude 7400 2-in-1": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1042,
+    "name": "DELL LATITUDE 7400 2-in-1 CORE i7 8TH GEN 16/512 G...",
+    "slug": "dell-latitude-7400-2-in-1-core-i7-8th-gen-16512-gb-ssd-x360-touchscreen-ssn0868yzv"
+   }
+  ]
+ },
+ "Dell Latitude 7320": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1039,
+    "name": "Dell LATITUDE 7320 \u2014 i7 11th Gen, 16 / 512 GB \u2014 X3...",
+    "slug": "dell-latitude-7320-i7-11th-gen-16-512-gb-x360-touchscreen-q560743rp0"
+   }
+  ]
+ },
+ "Dell Latitude 5330": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 1037,
+    "name": "Dell LATITUDE 5330 \u2014 i7 12th Gen, 16 / 512 GB \u2014 X3...",
+    "slug": "dell-latitude-5330-i7-12th-gen-16-512-gb-x360-touchscreen-uuj05883x3"
+   }
+  ]
+ },
+ "Dell XPS 9345": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 830,
+    "name": "Dell XPS 9345 | Snapdragon X Elite 12-Core | 32GB ...",
+    "slug": "dell-xps-9345-snapdragon-x-elite-12-core-32gb-1tb-ssd-134-fhd-windows-11-home-graphite-1-year-warranty-l6x67317zw"
+   },
+   {
+    "id": 829,
+    "name": "Dell XPS 9345 | Snapdragon X Elite 12-Core | 16GB ...",
+    "slug": "dell-xps-9345-snapdragon-x-elite-12-core-16gb-512gb-ssd-134-fhd-touch-windows-11-home-graphite-1-year-warranty-rtf6559m4w"
+   }
+  ]
+ },
+ "Dell 14 Plus 2-in-1 DB04250": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 828,
+    "name": "Dell 14 Plus 2-in-1 DB04250 X360 | Ultra 9-288V | ...",
+    "slug": "dell-14-plus-2-in-1-db04250-x360-ultra-9-288v-32gb-1tb-ssd-14-fhd-touch-windows-11-home-grey-fingerprint-1-year-warranty-dap6415p4q"
+   },
+   {
+    "id": 827,
+    "name": "Dell 14 Plus 2-in-1 DB04250 X360 | Ultra 7-256V | ...",
+    "slug": "dell-14-plus-2-in-1-db04250-x360-ultra-7-256v-16gb-1tb-ssd-14-fhd-touch-windows-11-home-ice-blue-fingerprint-1-year-warranty-lkx63047is"
+   }
+  ]
+ },
+ "Dell 7450 2-in-1": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 826,
+    "name": "Dell 7450 2-in-1 X360 | Ultra 7-155U | 16GB | 512G...",
+    "slug": "dell-7450-2-in-1-x360-ultra-7-155u-16gb-512gb-ssd-14-fhd-touch-windows-11-pro-grey-n5y6182lsd"
+   }
+  ]
+ },
+ "Dell Pro 14 PC14250": {
+  "type": "computer",
+  "products": [
+   {
+    "id": 825,
+    "name": "Dell Pro 14 PC14250 | Core 7-150U | 16GB | 512GB S...",
+    "slug": "dell-pro-14-pc14250-core-7-150u-16gb-512gb-ssd-14-ubuntu-platinum-fingerprint-1-year-warranty-frf6046rj1"
+   },
+   {
+    "id": 824,
+    "name": "Dell Pro 14 PC14250 | Core 5-120U | 8GB | 512GB SS...",
+    "slug": "dell-pro-14-pc14250-core-5-120u-8gb-512gb-ssd-14-ubuntu-platinum-fingerprint-1-year-warranty-e2r5926zsu"
+   }
+  ]
+ }
+}
