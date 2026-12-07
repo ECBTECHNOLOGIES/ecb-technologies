@@ -25,11 +25,7 @@ id	name	reason
 1166	HP All-in-One Core i7, 16GB RAM, 512GB SSD, 24" Non-Touch, White	not yet searched
 1167	HP ProOne 240 G10 All-in-One Core i7-1355U, 16GB RAM, 512GB SSD, 23.8" FHD, White	not yet searched
 1168	Lenovo IdeaCentre AIO Ultra 7 15th Gen, 16GB RAM, 512GB SSD, 27"	not yet searched
-1194	SanDisk Ultra Flair USB 3.0 Flash Disk 64GB	not yet searched
-1195	SanDisk Cruzer Glide USB 3.0 Flash Disk 128GB	not yet searched
-1196	SanDisk Ultra microSD Camera Card 64GB	not yet searched
-1197	SanDisk Ultra microSD Camera Card 128GB	not yet searched
-1198	Logitech H540 USB Headset	not yet searched
+1198	Logitech H540 USB Headset	Logitech H540 product page no longer exists (logitech.com 404, discontinued); Icecat search is disallowed by robots.txt so no Icecat page located
 1200	HP Conference Headset	not yet searched
 1201	iSmart Wireless Headset	not yet searched
 1202	Xstrike Me GK-989A Gaming Keyboard	not yet searched
@@ -42,41 +38,37 @@ id	name	reason
 1216	HP M160 Wired Gaming Mouse	not yet searched
 1217	Lenovo M120 Pro Wired Mouse	not yet searched
 1218	HP S4000 Wireless Mouse	not yet searched
-1224	Dell OptiPlex 3050 Core i5 7th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	Only a 3050 Micro render without a source page stating the model; Icecat page found is the 3050 SFF
-1225	Dell OptiPlex 7050 Core i5, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
+1224	Dell OptiPlex 3050 Core i5 7th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	OptiPlex 3050 Micro: no dell.com shop gallery found (redirects to home); only a small render without a model page; Icecat page found is the SFF
+1225	Dell OptiPlex 7050 Core i5, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	OptiPlex 7050 Micro: no dell.com shop gallery found (redirects to home); support page has generic tiles only; Icecat page has no photos
 1226	HP ProDesk 600 G2 Core i5 6th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	not yet searched
 1227	HP EliteDesk 800 G2 Core i5 6th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	not yet searched
 1228	HP EliteDesk 800 G3 Core i5 7th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	not yet searched
 1230	HP EliteDesk 800 G2 Core i7 6th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	not yet searched
 1231	HP ProDesk 600 G4 Core i5 8th Gen, 4GB RAM, 128GB SSD Mini Desktop PC (Ex-UK)	not yet searched
 1233	HP ProDesk 600 G6 Mini Core i5 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)	not yet searched
-1234	Dell OptiPlex 5090 Micro Core i5 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)	Dell image found shows OptiPlex 5090 SFF, not the Micro chassis; no page confirming 5090 Micro photos
 1235	HP Elite Mini 800 G6 Core i5 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)	not yet searched
 1236	HP Elite Mini 800 G6 Core i7 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)	not yet searched
-1237	Dell OptiPlex 7090 Micro Core i7 10th Gen, 8GB RAM, 256GB SSD Mini Desktop PC (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
 1238	HP EliteOne 800 G4 Core i5 8th Gen, 8GB RAM, 256GB SSD, 24" Non-Touch All-in-One (Ex-UK)	not yet searched
-1239	Dell OptiPlex 7480 Core i5 10th Gen, 8GB RAM, 256GB SSD, 24" Non-Touch All-in-One (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
-1241	Dell OptiPlex 7460 Core i5 8th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
+1239	Dell OptiPlex 7480 Core i5 10th Gen, 8GB RAM, 256GB SSD, 24" Non-Touch All-in-One (Ex-UK)	Only Dell support page for OptiPlex 7480 All-in-One has a ~150 px render; no dell.com shop gallery found (spd URLs redirect to home); Icecat page has no photos
+1241	Dell OptiPlex 7460 Core i5 8th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)	OptiPlex 7460 AIO: Dell support page has only a small render; no dell.com shop gallery (redirects to home); Icecat page has no photos
 1242	HP ProOne 600 G5 Core i5 9th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)	not yet searched
-1243	Dell OptiPlex 7490 Core i5 10th Gen, 8GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
-1244	Dell OptiPlex 7480 Core i5 10th Gen, 8GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
+1243	Dell OptiPlex 7490 Core i5 10th Gen, 8GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK)	dell.com OptiPlex 7490 All-in-One page found, but its gallery is the non-touch variant (24-7490-non-touch); listing is the touchscreen model - not confirmed same chassis
+1244	Dell OptiPlex 7480 Core i5 10th Gen, 8GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK)	Only Dell support page for OptiPlex 7480 All-in-One has a ~150 px render; no dell.com shop gallery found (spd URLs redirect to home); Icecat page has no photos
 1245	HP ProOne 600 G6 Core i5 10th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)	not yet searched
 1246	HP EliteOne 800 G6 Core i5 10th Gen, 8GB RAM, 256GB SSD, Non-Touch All-in-One (Ex-UK)	not yet searched
-1247	Dell OptiPlex 5490 Core i7 10th Gen, 16GB RAM, 256GB SSD, Touchscreen All-in-One (Ex-UK)	Dell support page matched the model but its images are generic Dell tips/troubleshooting tiles, not product photos
 1252	Lenovo ThinkPad X1 Extreme Core i7-13800H, 16GB RAM, 1TB SSD, Touchscreen, NVIDIA RTX 2000 8GB (Ex-UK)	not yet searched
-1255	Dell Precision 7670 Core i7-12850HX, 64GB RAM, 512GB SSD, NVIDIA RTX A1000 4GB (Ex-UK)	not yet searched
-1256	Dell Precision 5690 Ultra 7 165H, 32GB RAM, 512GB SSD, NVIDIA RTX A1000 6GB (Ex-UK)	not yet searched
+1256	Dell Precision 5690 Ultra 7 165H, 32GB RAM, 512GB SSD, NVIDIA RTX A1000 6GB (Ex-UK)	Precision 5690: dell.com shop URLs tried redirect to home; no official page with photos found yet
 1257	North Bayou G45 Heavy Duty Single Monitor Arm 22"-40", 2-15kg	not yet searched
 1258	North Bayou H180 Heavy Duty Dual Monitor Arm 17"-27", 2-9kg	not yet searched
 1264	Oraimo OPB-1201 Power Bank	Official oraimo page found is Traveler 15 'Model: OPB-1201P'; listing says OPB-1201 - suffix differs
-1265	Oraimo OPB-P750Q Power Bank	not yet searched
-1266	Oraimo OPB-P300Q Power Bank	not yet searched
-1267	Oraimo OPB-7400Q Power Bank	not yet searched
+1265	Oraimo OPB-P750Q Power Bank	No official oraimo product page stating OPB-P750Q found (checked KE, NG, GH, UG, TZ, EG, PK, BD, MA official stores' category pages)
+1266	Oraimo OPB-P300Q Power Bank	No official oraimo product page stating OPB-P300Q found (checked KE, NG, GH, UG, TZ, EG, PK, BD, MA official stores' category pages)
+1267	Oraimo OPB-7400Q Power Bank	No official oraimo product page stating OPB-7400Q found (checked KE, NG, GH, UG, TZ, EG, PK, BD, MA official stores' category pages)
 1268	Oraimo OPB-7100 Power Bank	Official oraimo page found is Toast 22.5 Byte 'Model: OPB-7100Q'; listing says OPB-7100 - suffix differs
 1270	Oraimo OPB-7102 Power Bank	Official oraimo page found is MagPower 15 'OPB-7102W'; listing says OPB-7102 - suffix differs
 1278	Oraimo OTW-627 Wireless Earbuds	Official oraimo page found is for OTW-627S (SpaceBuds Fit); listing says OTW-627, suffix differs - not confirmed same model
 1282	Oraimo OTW-371 Wireless Earbuds	Official oraimo page found is OpenSnap Air 'OPN-371'; listing says OTW-371 - code differs, not confirmed same model
 1283	Oraimo OTW-672 Wireless Earbuds	Official oraimo page found is OpenCirclet 2 'OPN-672'; listing says OTW-672 - code differs, not confirmed same model
 1285	Oraimo OTW-675 Wireless Earbuds	Official oraimo page found is OpenArc 'OPN-675'; listing says OTW-675 - code differs, not confirmed same model
-1287	Oraimo OTW-671 Wireless Earbuds	not yet searched
+1287	Oraimo OTW-671 Wireless Earbuds	No official oraimo product page stating OTW-671 found (checked KE, NG, GH, UG, TZ, EG, PK, BD, MA official stores' category pages)
 1306	HP OmniBook 3 AI 14", Core 7, 16GB RAM, 512GB SSD, Touchscreen (with bag)	not yet searched
