@@ -1834,3 +1834,6 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
 - placeholders.js: 68 products left on the "photo coming soon" card.
   Worker VERSION 190. Product 1303's address changed on save
   (oraimo-ocm-14-x8q7530ih6); the old address 301s to it.
+- Worker VERSION 191: product-list cache key products/v13 → v14, so search,
+  category and predictive-search cards pick up the new thumbnails (the
+  6-hour list cache still held the old text-card thumbnails).
