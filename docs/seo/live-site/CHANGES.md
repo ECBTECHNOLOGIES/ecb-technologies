@@ -1846,3 +1846,15 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   630 and 1306), so it has to be set in the database (stock = NULL means
   "always available").
 - Saving 1306 changed its slug (...-s8e1306app -> ...-cpn6197clm): 301 added.
+
+## 11 Dec 2026: Brand New / Ex-UK labels (worker v192)
+- Every product page shows a "Brand New" (green) or "Ex-UK" (amber) badge
+  beside the stock badge, and the product's structured data carries the
+  matching itemCondition (New / Refurbished).
+- `conditions.js` lists the 285 Ex-UK products (by slug); the other 536
+  active products are Brand New. Sources: the condition stated in the
+  listing (199 products), the owner's lists ("EX-UK/REFURB" desktops and
+  the Lenovo Ex-UK lists; "BRAND NEW" accessories, printers, monitors,
+  Oraimo, watches, current laptops), and the two refurbished laptop
+  batches (ids 439-540 and 967-1118, priced as refurbished, e.g. EliteBook
+  840 G11 at KSh 77,000). Renamed slugs inherit their condition.
