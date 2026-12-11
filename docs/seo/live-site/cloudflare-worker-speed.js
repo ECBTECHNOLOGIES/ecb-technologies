@@ -65,6 +65,8 @@ STATIC_PAGES["/terms"] = TERMS;
 import { ABOUT } from "./about.js";
 STATIC_PAGES["/about"] = ABOUT;
 import { RESELLERS } from "./resellers.js";
+import { RESELLER_BAR } from "./reseller-skin.js";
+import { shopHost, shopCookies, subdomainShop } from "./reseller-subdomain.js";
 STATIC_PAGES["/resellers"] = RESELLERS;
 import { CATEGORY_SEO } from "./keyword-map.js";
 import { specsOf, specLine, shortName, brandsComparison } from "./pseo.js";
@@ -95,7 +97,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "205";
+const VERSION = "207";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -175,6 +177,10 @@ const IMAGE_RULES = [
 
 export default {
   async fetch(request, env, ctx) {
+    // Reseller shops on {shop}.ecbtechkenya.com; other subdomains pass through untouched.
+    const sub = shopHost(new URL(request.url));
+    if (sub) return subdomainShop(request, sub, { handle, scrubError, resellerInfo, env, ctx });
+    if (sub === "") return fetch(request);
     const res = await handle(request, env, ctx);
     return res.status >= 500 ? await scrubError(res, request, env) : res;
   },
@@ -1615,8 +1621,7 @@ async function referralPage(request, url, ctx, knownInfo) {
   if (/^[A-Za-z0-9]+$/.test(code)) out.headers.append("Set-Cookie", `ecb_reff=${code}; Max-Age=2592000; Path=/; Secure; SameSite=Lax`);
   const info = await infoP;
   if (info) {
-    const b = { n: String(info.name || "").slice(0, 60), l: info.logo || "", p: String(info.phone || "").slice(0, 20), t: String(info.tagline || "").slice(0, 120), s: info.slug || "" };
-    out.headers.append("Set-Cookie", `ecb_rshop=${encodeURIComponent(JSON.stringify(b))}; Max-Age=2592000; Path=/; Secure; SameSite=Lax`);
+    out.headers.append("Set-Cookie", shopCookies(info)[0]);
   } else {
     out.headers.append("Set-Cookie", "ecb_rshop=; Max-Age=0; Path=/; Secure; SameSite=Lax");
   }
@@ -1625,7 +1630,7 @@ async function referralPage(request, url, ctx, knownInfo) {
 
 // Co-branding bar for customers who arrived through a reseller's link: their shop
 // name, logo and WhatsApp, read from the ecb_rshop cookie (the page itself is shared by all).
-const RESELLER_BAR = `<script>(function(){try{var m=document.cookie.match(/(?:^|; )ecb_rshop=([^;]+)/);if(!m)return;var b=JSON.parse(decodeURIComponent(m[1]));if(!b||!b.n)return;var d=document.createElement("div");d.id="ecb-rbar";d.style.cssText="background:#1a2840;color:#fff;font:14px/1.3 system-ui,-apple-system,Segoe UI,sans-serif;padding:8px 14px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;text-align:center";if(/^https:\\/\\/www\\.ecbtechkenya\\.com\\/assets\\/images\\/resellers\\/r\\d+-\\d+\\.(png|jpe?g|webp)$/.test(b.l)){var i=document.createElement("img");i.src=b.l;i.alt="";i.style.cssText="height:30px;max-width:110px;object-fit:contain;background:#fff;border-radius:4px;padding:2px";d.appendChild(i)}var n=document.createElement("strong");n.textContent=b.n;d.appendChild(n);var t=document.createElement("span");t.style.opacity=".85";t.textContent=b.t||"";d.appendChild(t);var p=String(b.p||"").replace(/[^0-9]/g,"");if(p.length>=9){if(p.charAt(0)==="0")p="254"+p.slice(1);var a=document.createElement("a");a.href="https://wa.me/"+p+"?text="+encodeURIComponent("Hi "+b.n+", I saw this on ECB Technologies: "+location.href);a.target="_blank";a.rel="noopener";a.textContent="WhatsApp "+b.n;a.style.cssText="background:#25d366;color:#fff;padding:5px 12px;border-radius:14px;font-weight:600;text-decoration:none";d.appendChild(a)}document.body.insertBefore(d,document.body.firstChild)}catch(e){}})()</script>`;
+// RESELLER_BAR (white-label skin) lives in reseller-skin.js.
 
 // Shown only when the visitor is signed in and the shop gives them a referral code.
 const RESELLER_BOX = `<div id="ecb-rsl" hidden style="max-width:1200px;margin:16px auto;padding:16px 18px;border:2px solid #1a2840;border-radius:10px;background:#f7f9fc;font-size:15px"><strong>Reseller link for this product</strong> <span style="color:#555">(earn KSh 1,000 per laptop, desktop or phone sold)</span><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><input id="ecb-rsl-u" readonly style="flex:1;min-width:220px;padding:10px;border:1px solid #c8d0dc;border-radius:6px;font-size:14px"><button type="button" id="ecb-rsl-c" style="padding:10px 16px;border:0;border-radius:6px;background:#1a2840;color:#fff;font-weight:600">Copy link</button><a id="ecb-rsl-w" target="_blank" rel="noopener" style="padding:10px 16px;border-radius:6px;background:#25d366;color:#fff;font-weight:600;text-decoration:none">Share on WhatsApp</a></div></div><script>(async()=>{try{const r=await fetch("/user/affilate/program",{credentials:"same-origin",redirect:"manual"});if(!r.ok)return;const m=(await r.text()).match(/[?&]reff=([A-Za-z0-9]+)/);if(!m)return;const u=location.origin+location.pathname+"?reff="+m[1],b=document.getElementById("ecb-rsl"),i=document.getElementById("ecb-rsl-u");i.value=u;document.getElementById("ecb-rsl-w").href="https://wa.me/?text="+encodeURIComponent(document.title.split("|")[0].trim()+" "+u);document.getElementById("ecb-rsl-c").onclick=async e=>{try{await navigator.clipboard.writeText(u)}catch(_){i.select();document.execCommand("copy")}e.target.textContent="Copied"};const t=document.querySelector(".ecb-pd, .product-details-page, main")||document.body.lastElementChild;t.parentNode.insertBefore(b,t.nextSibling);b.hidden=false}catch(_){}})()</script>`;
