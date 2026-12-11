@@ -254,6 +254,9 @@ export function extractSeo(html, url, base) {
         url: canonical,
         priceCurrency: "KES",
         price: String(price),
+        // Sold and delivered in Kenya only.
+        areaServed: { "@type": "Country", name: "Kenya" },
+        eligibleRegion: { "@type": "Country", name: "KE" },
         availability: outStock ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
         seller: { "@id": `${SITE}/#store` },
         // Terms: free returns within 7 days of purchase; returned goods are checked

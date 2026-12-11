@@ -93,7 +93,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "194";
+const VERSION = "195";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -271,6 +271,7 @@ const ICON_V = "6";
 // /favicon.ico carries every size up to 256 px (the red ECB mark only, so it
 // reads at 16-48 px in tabs and Google results); /favicon.svg is the same
 // mark as a vector for browsers that prefer it.
+const KE_META = `<meta name="geo.region" content="KE-30"><meta name="geo.placename" content="Nairobi, Kenya">`;
 const ICON_LINKS = `<link rel="icon" href="/favicon.ico?v=${ICON_V}" sizes="16x16 24x24 32x32 48x48 64x64 96x96 128x128 256x256"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=${ICON_V}"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=${ICON_V}"><link rel="manifest" href="/site.webmanifest?v=${ICON_V}"><meta name="theme-color" content="#ffffff">`;
 const WEBMANIFEST = JSON.stringify({ name: "ECB Technologies", short_name: "ECB", start_url: "/", display: "browser", background_color: "#ffffff", theme_color: "#ffffff", icons: [{ src: "/favicon-192.png", sizes: "192x192", type: "image/png" }, { src: "/favicon-512.png", sizes: "512x512", type: "image/png" }] });
 const OLD_ICON_PATHS = new Set(["/assets/images/1789718740logopng.png", "/assets/images/1790340182logopng.png", "/assets/images/1789635341logopng.png"]);
@@ -2536,9 +2537,12 @@ function rewrite(response, url, bundle, hints) {
       },
     })
     .on("link[rel]", ICON_SWAP)
+    // Kenya targeting (the site stays open worldwide): page language en-KE
+    // and the shop's region (Nairobi, ISO 3166-2 KE-30).
+    .on("html", { element(e) { e.setAttribute("lang", "en-KE"); } })
     .on("head", {
       element(e) {
-        e.append(`<style>${RESERVE_CSS}${INTRO_CSS}${SEO_CSS}</style>${ICON_LINKS}${analyticsTags(url)}`, { html: true });
+        e.append(`<style>${RESERVE_CSS}${INTRO_CSS}${SEO_CSS}</style>${ICON_LINKS}${KE_META}${analyticsTags(url)}`, { html: true });
         if (hints.banner && !SKIN) {
           const pri = hints.mainImg ? "auto" : "high";
           e.prepend(

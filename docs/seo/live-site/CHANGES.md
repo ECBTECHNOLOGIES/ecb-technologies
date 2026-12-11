@@ -1882,3 +1882,11 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   icons.
 - On 11 Dec Google's favicon service still held the old 200x50 wide header
   logo for www; it changes when Google recrawls the homepage.
+
+## 11 Dec 2026: Kenya targeting, site stays open (worker v194-v195)
+- v194: favicon set from PR #3 deployed (ICON_V 6).
+- v195: the owner chose to keep the site open worldwide and target Kenyan
+  searchers. Added `<html lang="en-KE">`, geo.region KE-30 / geo.placename
+  "Nairobi, Kenya" meta tags, and areaServed/eligibleRegion Kenya on every
+  product offer. Already in place: hreflang en-KE, og:locale en_KE, store
+  address and areaServed Kenya, prices in KES.
