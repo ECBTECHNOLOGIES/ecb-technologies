@@ -79,13 +79,6 @@ id	name	slug	images_now	images_800px_plus	images_needed	sizes_below_800px
 535	HP ZBOOK 14U G6 i7 8th 16GB RAM 512GB Non-Touch 2G...	hp-zbook-14u-g6-i7-8th-16gb-ram-512gb-non-touch-2gb-gpu-amd-radeon-graphics-72f4027mko	5	2	2	447x447 940x788 700x394
 543	Microsoft Surface Pro 12th Edition - 13-inch Snapd...	microsoft-surface-pro-12th-edition-13-inch-snapdragon-x2-plus-16256gb-m8n5320zp6	6	3	1	500x500 500x500 500x431
 544	Vivo X300 Ultra 16/512GB [Black]	vivo-x300-ultra-16512gb-black-4t5544tim	4	2	2	632x633 632x633
-546	SAMSUNG E.A S26 Ultra 512GB	samsung-ea-s26-ultra-512gb-rlu546wmj	5	1	3	600x412 616x579 418x414 470x397
-547	SAMSUNG S26 Ultra 256GB	s26-ultra-256gb-seo1374vg9	5	1	3	261x264 406x299 813x605 392x606
-548	SAMSUNG S25 Ultra 256GB	samsung-s25-ultra-256gb-vkl23812dj	5	1	3	304x299 376x295 492x635 309x351
-549	SAMSUNG S25 Ultra 512GB	samsung-s25-ultra-512gb-sxy3794zer	4	1	3	300x300 300x300 300x300
-550	SAMSUNG S26 Plus 256GB	s26-plus-256gb-gof9493ic7	5	1	3	252x287 259x292 327x308 351x308
-551	SAMSUNG S26 Plus 512GB	samsung-s26-plus-512gb-exu2729m9p	5	1	3	250x226 234x225 341x297 308x300
-552	SAMSUNG (WITHOUT WARRANTY) . Fold 7 512GB	samsung-without-warranty-fold-7-512gb-aad5521qd	5	1	3	364x314 328x312 327x307 309x309
 553	SAMSUNG (WITHOUT WARRANTY)  S25 FE 256GB	samsung-without-warranty-s25-fe-256gb-vev5531f2	6	2	2	303x294 314x319 325x307 841x581
 554	IPHONE 2 YEARS (LOCAL WARRANTY )17 Pro 256GB  (Ora...	iphone-2-years-local-warranty-17-pro-256gb-orange-wil554tpd	5	1	3	400x367 300x300 309x309 293x172
 555	IPHONE (2 YEARS LOCAL WARRANTY) 17 Pro 256GB  (Sil...	iphone-2-years-local-warranty-17-pro-256gb-silver-qzg555ekl	4	1	3	547x365 554x554 447x447
@@ -119,16 +112,7 @@ id	name	slug	images_now	images_800px_plus	images_needed	sizes_below_800px
 583	HONOR PHONES (NO WARRANTY)Honor 600 8/256GB	honor-phones-no-warrantyhonor-600-8256gb-hwe8530ypb	4	1	3	447x447 554x554 434x460
 584	HONOR PHONES (NO WARRANTY)Honor 600 12/256GB	honor-phones-no-warrantyhonor-600-12256gb-yel5845ri	5	1	3	447x447 450x492 447x447 399x501
 585	HONOR PHONES (NO WARRANTY)Honor X9D 256GB	honor-phones-no-warrantyhonor-x9d-256gb-tr3585lln	3	1	3	309x351 447x447
-586	Samsung Tablet  A11 Plus 256GB WiFi + Cellular	samsung-tablet-a11-plus-256gb-wifi-cellular-lbu0886xbw	3	1	3	554x554 309x351
-587	Samsung Tablet S11 Ultra WiFi 256GB	samsung-tablet-s11-ultra-wifi-256gb-qom1328efd	4	1	3	569x351 225x225 249x283
-588	SAMSUNG Tab S11 Ultra 256GB WiFi + Cellular	samsung-tab-s11-ultra-256gb-wifi-cellular-3lm588lkd	5	1	3	554x554 554x554 554x554 554x554
-589	Tab S11 Ultra 512GB WiFi + Cellular	tab-s11-ultra-512gb-wifi-cellular-jxg589jzx	5	1	3	554x554 554x554 480x359 554x554
-590	SAMSUNG Tab S10 Ultra 256GB WiFi	samsung-tab-s10-ultra-256gb-wifi-wzd5907ee	4	1	3	678x452 554x554 554x554
 591	SAMSUNG Tab S10 Lite WiFi + Cellular 256GB	samsung-tab-s10-lite-wifi-cellular-256gb-wa659151t	4	1	3	325x505 554x554 527x379
-592	Tab S10 FE 256GB WiFi	tab-s10-fe-256gb-wifi-8we592fes	4	1	3	652x469 554x554 554x554
-593	Tab S10 FE Plus 128GB WiFi + Cellular	tab-s10-fe-plus-128gb-wifi-cellular-tft593bmm	5	1	3	800x600 800x600 800x600 800x600
-594	SAMSUNG Tab S10 FE Plus 12/256GB WiFi	samsung-tab-s10-fe-plus-12256gb-wifi-yin594hou	6	1	3	900x600 900x600 900x600 900x600 900x600
-595	SAMSUNG Tab S10 FE Plus 256GB WiFi + Cellular	samsung-tab-s10-fe-plus-256gb-wifi-cellular-uaq595b42	5	1	3	720x512 720x600 1440x730 1440x795
 596	iPad (A16) 11” 128GB WiFi	ipad-a16-11-128gb-wifi-rfw596hzb	6	2	2	768x507 778x564 777x587 714x608
 597	iPad (A16) 11” 256GB WiFi	ipad-a16-11-256gb-wifi-gag597g69	5	3	1	778x564 685x822
 598	iPad (A16) 11” 128GB WiFi + Cellular	ipad-a16-11-128gb-wifi-cellular-wda598eqc	5	2	2	670x712 778x564 779x911
@@ -149,29 +133,21 @@ id	name	slug	images_now	images_800px_plus	images_needed	sizes_below_800px
 620	Series 11 46mm	series-11-46mm-acd620laa	5	1	3	372x452 372x452 696x450 372x452
 621	HP OMEN 27Q Gaming Monitor	hp-omen-27q-gaming-monitor-jkn621iof	4	1	3	500x500 500x500 500x500
 623	Watch Ultra 3 Black Titanium (Milanese Loop)	watch-ultra-3-black-titanium-milanese-loop-kup623rsh	4	2	2	447x447 399x501
-630	LG 27U730A 27" Monitor	lg-27u730a-27-monitor-xuq9503o3u	5	2	2	1398x497 648x1052 578x1051
 631	SAMSUNG Watch 7 44mm	samsung-watch-7-44mm-u099602xwl	6	2	2	1440x600 900x600 1440x600 1440x540
-632	SAMSUNG Watch 8 40mm	samsung-watch-8-40mm-snp9823nlv	5	2	2	588x694 996x600 996x600
-633	SAMSUNG Watch 8 44mm	samsung-watch-8-44mm-xv50107h6j	5	2	2	588x694 996x600 996x600
-636	Samsung ViewFinity S8 LS27B800PXMXUE	samsung-viewfinity-s8-ls27b800pxmxue-pmd636u2h	4	1	3	450x513 256x197 225x225
-637	SAMSUNG Watch Ultra 2025	samsung-watch-ultra-2025-wm21677ywh	5	2	2	460x460 460x460 1440x588
 638	HP Series 5 532SF – | Full HD | 100Hz	hp-series-5-532sf-full-hd-100hz-u4p638mu7	4	1	3	554x554 309x245 309x289
 642	Huawei Fit 4 Pro	huawei-fit-4-pro-rsa642qfn	5	2	2	1296x730 328x553 1296x730
-643	Samsung Odyssey G5 G55C (LS27CG552EMXUE) – 27” | Q...	samsung-odyssey-g5-g55c-ls27cg552emxue-27-qhd-2k-165hz-wpq643fwm	4	1	3	201x250 505x606 618x495
 644	Huawei Fit 5 Pro	huawei-fit-5-pro-18h6444kc	5	2	2	735x1219 735x1219 73x79
 646	Huawei GT6 Pro	huawei-gt6-pro-p35646bxs	5	3	1	1296x730 1296x730
 647	MSI PRO MP341CQW E12 34” | 3440×1440 | 120Hz | 1ms...	msi-pro-mp341cqw-e12-34-34401440-120hz-1ms-white-bce6470me	4	1	3	447x447 447x447 447x447
 649	Hollyland Lark M2 Combo	hollyland-lark-m2-combo-tb76495ip	4	1	3	337x234 281x234 376x482
 651	Hollyland Lark M2S Combo	hollyland-lark-m2s-combo-tc33839mjp	5	1	3	1200x528 1200x528 1200x528 1200x528
 657	MSI MPG 491CQPX QD-OLED – EXPECTING 49” | 5K 5120×...	msi-mpg-491cqpx-qd-oled-expecting-49-5k-51201440-240hz-003ms-black-dfk65714x	4	1	3	400x400 309x309 400x400
-658	Samsung Odyssey G9 LS49FG910EMXUE 49” | 5K 5120×14...	samsung-odyssey-g9-ls49fg910emxue-49-5k-51201440-1000r-144hz-1ms-ybw658zq2	4	1	3	309x138 309x126 309x309
 662	DJI Mobile 8	dji-mobile-8-t84662xrm	5	1	3	780x960 780x960 1184x624 1184x624
 663	DJI Mobile 8P	dji-mobile-8p-s3g5794fjg	3	3	1	
 665	DJI Osmo Pocket 4P Creator Combo Vlog	dji-osmo-pocket-4p-creator-combo-vlog-md0665h1t	4	1	3	80x80 80x80 80x80
 667	Action 6 Adventure Combo	action-6-adventure-combo-0bf667rk9	3	1	3	80x80 80x80
 670	Insta360 X4 8K	insta360-x4-8k-ozb7913zhm	3	3	1	
 689	LG 34WR55QK-B  34” | VA | WQHD 3440×1440 | 100Hz |...	lg-34wr55qk-b-34-va-wqhd-34401440-100hz-usb-c-hw3689fti	3	1	3	309x208 309x285
-692	Samsung Odyssey G9 LS49FG910EMXUE49” | 5K 5120×144...	samsung-odyssey-g9-ls49fg910emxue49-5k-51201440-1000r-144hz-1ms-va-black-sa2692cgv	3	1	3	648x474 738x300
 694	Samsung Odyssey G9 Smart OLED LS49DG952SMXUE49” | ...	samsung-odyssey-g9-smart-oled-ls49dg952smxue49-smart-5k-51201440-1800r-240hz-003ms-speakers-silver-bm169487o	3	1	3	309x351 309x334
 697	LG 34CB99-W  34” | 3440×1440 | 60Hz | USB-C | Buil...	lg-34cb99-w-34-34401440-60hz-usb-c-built-in-speakers-rvq697hul	3	1	3	309x340 309x207
 698	HP E24t G4 Touch Monitor 24” Touch | IPS | Full HD...	hp-e24t-g4-touch-monitor-24-touch-ips-full-hd-60hz-wfm698xoe	4	1	3	270x270 270x190 270x270
@@ -179,43 +155,28 @@ id	name	slug	images_now	images_800px_plus	images_needed	sizes_below_800px
 700	HP S27Q QHD  27” QHD | IPS | 100Hz	hp-s27q-qhd-27-qhd-ips-100hz-zb2700elp	3	1	3	387x516 270x270
 701	MSI MAG 275UPD E14  | IPS | 4K @ 144Hz / FHD @ 288...	msi-mag-275upd-e14-ips-4k-at-144hz-fhd-at-288hz-dual-mode-gaming-uho3405bup	4	1	3	534x374 554x554 270x210
 703	MSI Modern MD271UL  27” | 4K | IPS | USB-C | 60Hz	msi-modern-md271ul-27-4k-ips-usb-c-60hz-hju703zph	3	1	3	270x208 270x270
-704	LG 27U730A  27” | 4K UHD | USB-C | 60Hz | Speakers	lg-27u730a-27-4k-uhd-usb-c-60hz-speakers-xky704kpq	4	1	3	316x632 549x364 270x270
-705	Samsung ViewFinity S8 LS27B800PXMXUE 27” | 4K | IP...	samsung-viewfinity-s8-ls27b800pxmxue-27-4k-ips-60hz-usb-c-xk8705klv	3	1	3	270x254 605x507
 706	HP Series 5 532SF 32” | Full HD | 100Hz	hp-series-5-532sf-32-full-hd-100hz-x6t706ha4	3	1	3	554x554 536x373
-707	samsung M8 Smart Monitor LS32FM801UMXUE  32” | 4K ...	samsung-m8-smart-monitor-ls32fm801umxue-32-4k-smart-usb-c-60hz-built-in-speakers-webcam-white-erh707tdb	4	1	3	534x374 618x495 270x189
-708	Samsung Odyssey G5 G55C (LS27CG552EMXUE) 27” | QHD...	samsung-odyssey-g5-g55c-ls27cg552emxue-27-qhd-2k-165hz-black-gdf708tsb	4	1	3	678x452 618x495 270x270
 709	Xiaomi G34WQi  34” | WQHD 3440×1440 | 180Hz | 1ms ...	xiaomi-g34wqi-34-wqhd-34401440-180hz-1ms-white-s0w5252okp	3	1	3	384x520 225x224
 711	MSI MAG 346CQ 34” | 3440×1440 | 180Hz | 1ms	msi-mag-346cq-34-34401440-180hz-1ms-lvo711iwo	4	1	3	618x495 499x400 225x225
 712	ASUS TUF VG34VQL3A  34” | WQHD 3440×1440 | 180Hz |...	asus-tuf-vg34vql3a-34-wqhd-34401440-180hz-1ms-speakers-qoi712w2i	4	1	3	508x393 447x447 444x450
 713	HP OMEN 34c34” | WQHD 3440×1440 | 165Hz | 1ms | Bu...	hp-omen-34c34-wqhd-34401440-165hz-1ms-built-in-speakers-vbu713hj1	3	1	3	447x447 387x516
 714	LG 34WR55QK-B 34” | VA | WQHD 3440×1440 | 100Hz | ...	lg-34wr55qk-b-34-va-wqhd-34401440-100hz-usb-c-r4s714xvn	4	1	3	274x184 549x364 450x303
 715	LG 34U650A-B  34” | IPS | 3440×1440 | 100Hz | Buil...	lg-34u650a-b-34-ips-34401440-100hz-built-in-speakers-djo715xar	4	1	3	559x357 549x364 549x364
-716	samsung ViewFinity S6 LS34C650VAMXUE 34” | 3440×14...	samsung-viewfinity-s6-ls34c650vamxue-34-34401440-100hz-usb-c-webcam-built-in-speakers-xbs716sdm	3	1	3	350x350 554x554
 718	Samsung Odyssey G9 OLED LS49DG932SMXUE  49” | 5K 5...	samsung-odyssey-g9-oled-ls49dg932smxue-49-5k-51201440-1800r-240hz-003ms-silver-9td7180ok	4	1	3	251x201 337x149 309x313
-720	samsung Odyssey Ark 2nd Gen LS55CG97WNMXUE 55” | S...	samsung-odyssey-ark-2nd-gen-ls55cg97wnmxue-55-smart-4k-38402160-165hz-1ms-1000r-va-speakers-black-hhs720evg	3	1	3	276x182 505x396
-721	Samsung Odyssey Neo G9 LS57CG952NMXUE  57” | Dual ...	samsung-odyssey-neo-g9-ls57cg952nmxue-57-dual-4k-76802160-240hz-1ms-1000r-white-xts721ubn	3	1	3	547x365 492x406
 722	EX-UK CURVED MONITORS  34”  🔹 LG 34CB99-W 34” | 34...	ex-uk-curved-monitors-34-lg-34cb99-w-34-34401440-60hz-usb-c-built-in-speakers-inz722rag	3	1	3	554x554 499x375
 723	HP E24t G4 Touch Monitor 24” Touch | IPS | Full HD...	hp-e24t-g4-touch-monitor-24-touch-ips-full-hd-60hz-jbe723xgz	3	1	3	605x507 500x500
 725	HP S27Q QHD 27” QHD | IPS | 100Hz	hp-s27q-qhd-27-qhd-ips-100hz-o1k725orl	3	1	3	554x554 232x247
 727	HP OMEN 27Q Gaming Monitor  27” | QHD | IPS | 165H...	hp-omen-27q-gaming-monitor-27-qhd-ips-165hz-jrz727dub	4	1	3	387x516 528x378 515x388
 728	MSI Modern MD271UL27” | 4K | IPS | USB-C | 60Hz	msi-modern-md271ul27-4k-ips-usb-c-60hz-r6b72864a	4	1	3	447x447 450x444 554x554
-729	LG 27U730A 27” | 4K UHD | USB-C | 60Hz | Speakers	lg-27u730a-27-4k-uhd-usb-c-60hz-speakers-ko8729gxs	3	1	3	427x468 447x447
-730	Samsung ViewFinity S8 LS27B800PXMXUE27” | 4K | IPS...	samsung-viewfinity-s8-ls27b800pxmxue27-4k-ips-60hz-usb-c-0wx730nfd	3	1	3	275x183 547x365
 731	🔹 HP Series 5 532SF 32” | Full HD | 100Hz	hp-series-5-532sf-32-full-hd-100hz-bga73140w	4	1	3	400x400 554x554 536x373
-732	Samsung M8 Smart Monitor LS32FM801UMXUE 32” | 4K |...	samsung-m8-smart-monitor-ls32fm801umxue-32-4k-smart-usb-c-60hz-built-in-speakers-webcam-white-jon732ntq	4	1	3	224x224 450x343 515x388
-733	Samsung Odyssey G5 G55C (LS27CG552EMXUE)  27” | QH...	samsung-odyssey-g5-g55c-ls27cg552emxue-27-qhd-2k-165hz-black-lhw733tzc	4	1	3	554x554 447x447 618x495
 734	Xiaomi G34WQi 34” | WQHD 3440×1440 | 180Hz | 1ms |...	xiaomi-g34wqi-34-wqhd-34401440-180hz-1ms-white-mkc734hqq	4	1	3	300x300 309x309 309x309
 735	MSI PRO MP341CQW E12 34” | 3440×1440 | 120Hz | 1ms...	msi-pro-mp341cqw-e12-34-34401440-120hz-1ms-white-hon7353ow	3	1	3	499x400 447x447
 736	ASUS TUF VG34VQL3A 34” | WQHD 3440×1440 | 180Hz | ...	asus-tuf-vg34vql3a-34-wqhd-34401440-180hz-1ms-speakers-hio7365my	4	1	3	309x173 309x309 309x174
 737	HP OMEN 34c 34” | WQHD 3440×1440 | 165Hz | 1ms | B...	hp-omen-34c-34-wqhd-34401440-165hz-1ms-built-in-speakers-h0m7376eb	4	1	3	485x412 387x516 447x447
 738	LG 34WR55QK-B  34” | VA | WQHD 3440×1440 | 100Hz |...	lg-34wr55qk-b-34-va-wqhd-34401440-100hz-usb-c-raq738zsw	3	1	3	309x309 309x208
 739	LG 34U650A-B 34” | IPS | 3440×1440 | 100Hz | Built...	lg-34u650a-b-34-ips-34401440-100hz-built-in-speakers-7px739bpv	4	1	3	549x364 309x309 300x300
-740	Samsung ViewFinity S6 LS34C650VAMXUE 34” | 3440×14...	samsung-viewfinity-s6-ls34c650vamxue-34-34401440-100hz-usb-c-webcam-built-in-speakers-un774004i	4	1	3	605x507 554x554 275x183
-741	Samsung Odyssey G9 LS49FG910EMXUE  49” | 5K 5120×1...	samsung-odyssey-g9-ls49fg910emxue-49-5k-51201440-1000r-144hz-1ms-va-black-xir741gpn	3	1	3	738x300 547x365
 742	Samsung Odyssey G9 OLED LS49DG932SMXUE 49” | 5K 51...	samsung-odyssey-g9-oled-ls49dg932smxue-49-5k-51201440-1800r-240hz-003ms-silver-cve742x4v	4	1	3	547x365 447x447 309x336
 743	Samsung Odyssey G9 Smart OLED LS49DG952SMXUE 49” |...	samsung-odyssey-g9-smart-oled-ls49dg952smxue-49-smart-5k-51201440-1800r-240hz-003ms-speakers-silver-sso743e4x	3	1	3	442x452 225x225
-744	Samsung Odyssey Ark 2nd Gen LS55CG97WNMXUE  55” | ...	samsung-odyssey-ark-2nd-gen-ls55cg97wnmxue-55-smart-4k-38402160-165hz-1ms-1000r-va-speakers-black-irq744yio	4	1	3	309x209 309x208 309x351
-745	Samsung Odyssey Neo G9 LS57CG952NMXUE 57” | Dual 4...	samsung-odyssey-neo-g9-ls57cg952nmxue-57-dual-4k-76802160-240hz-1ms-1000r-white-beq745cu8	4	1	3	659x303 330x330 259x194
 746	LG 34CB99-W  34” | 3440×1440 | 60Hz | USB-C | Buil...	lg-34cb99-w-34-34401440-60hz-usb-c-built-in-speakers-jvn7468yh	3	1	3	600x502 450x312
 747	HP Omnibook 3 Snapdragon 16GB RAM | 512GB SSD | To...	hp-omnibook-3-snapdragon-16gb-ram-512gb-ssd-touch-display-non-x360-ibt7876cuo	3	1	3	447x447 572x430
 748	HP Omnibook X Flip 14” Intel Core Ultra 5 256V | 1...	hp-omnibook-x-flip-14-intel-core-ultra-5-256v-16gb-ram-512gb-ssd-2k-resolution-x360-touchscreen-nqc8077d2b	4	1	3	450x450 554x554 554x554
@@ -322,7 +283,6 @@ id	name	slug	images_now	images_800px_plus	images_needed	sizes_below_800px
 851	CANON PRINTERS Canon G2420	canon-printers-canon-g2420-vyv851zr3	3	1	3	300x300 309x182
 852	CANON PRINTERS Canon G2430	canon-printers-canon-g2430-o0m852ziq	4	1	3	554x554 500x500 300x300
 853	CANON PRINTERS Canon G3410 Wireless	canon-printers-canon-g3410-wireless-emb853bmf	4	1	3	711x431 554x554 554x554
-854	CANON PRINTERS Canon G3430	canon-printers-canon-g3430-2j7854rrd	4	1	3	552x552 447x447 309x309
 855	HP DeskJet 2320	hp-deskjet-2320-wr78555wl	4	1	3	309x274 309x274 300x300
 856	HP M111W	hp-m111w-cps856yrb	3	1	3	300x300 309x309
 857	HP LaserJet M141A	hp-laserjet-m141a-tld8577mf	3	1	3	309x309 309x309
@@ -339,22 +299,16 @@ id	name	slug	images_now	images_800px_plus	images_needed	sizes_below_800px
 868	Epson L3252 Wireless  (1 bottle black included)	epson-l3252-wireless-1-bottle-black-included-ve4868uxd	3	1	3	309x309 309x176
 869	Epson L3350	epson-l3350-j7l869kra	3	1	3	309x309 309x309
 870	Epson L3550	epson-l3550-l5q8704zj	3	1	3	309x210 309x228
-871	Epson M2140	epson-m2140-qen871zja	4	1	3	225x225 309x309 309x309
-872	Epson M2170	epson-m2170-gp3872rii	3	1	3	300x300 275x183
-873	Epson L5290	epson-l5290-zah873mgh	4	1	3	309x309 309x309 309x309
 874	Epson M3170	epson-m3170-a5s874csi	3	1	3	300x300 309x309
 875	Epson L4360	epson-l4360-hdt875xsd	3	1	3	309x309 309x309
 876	Epson L8050	epson-l8050-zsr876en9	3	1	3	594x336 527x388
 877	Epson L6370	epson-l6370-tdi877z6n	3	1	3	309x309 309x309
 878	Epson L6490	epson-l6490-oy4878h8f	3	1	3	309x309 249x249
 879	Epson EcoTank L8100 Photo Printer	epson-ecotank-l8100-photo-printer-xe3879kn0	4	1	3	309x309 309x309 309x309
-880	Epson L14150	epson-l14150-vzq9521jwy	3	1	3	309x254 309x309
 881	Epson L18050	epson-l18050-nx4881qok	4	1	3	554x554 554x554 309x309
 882	Epson L6550	epson-l6550-o5i882azc	4	1	3	309x309 309x309 309x309
 883	Epson L6570	epson-l6570-z8y8835wy	4	1	3	309x309 224x224 309x309
-884	Epson L15160	epson-l15160-wdy884nw0	4	1	3	309x258 309x309 309x229
 885	Epson LX350	epson-lx350-kpw885nly	4	1	3	309x281 309x309 309x309
-886	Epson LQ350	epson-lq350-tn8886poa	3	1	3	678x452 257x196
 887	Epson LQ-690	epson-lq-690-6fk887uba	4	1	3	309x265 309x309 309x246
 888	Epson LQ-2190	epson-lq-2190-jmi888762	3	1	3	277x182 309x221
 889	Xprinter USB	xprinter-usb-k04889whd	4	1	3	309x351 309x351 309x351
@@ -371,10 +325,6 @@ id	name	slug	images_now	images_800px_plus	images_needed	sizes_below_800px
 900	HP ScanJet 3600F1	hp-scanjet-3600f1-udz9008vw	3	1	3	484x413 500x500
 901	Philips Projector NPX 110 WiFi	philips-projector-npx-110-wifi-luu901wep	3	1	3	225x225 251x201
 902	Acer Projector 1128H 4800 Lumens	acer-projector-1128h-4800-lumens-wwo902dh4	3	1	3	615x325 500x500
-903	Epson CO-W01 WXGA 3000 Lumens	epson-co-w01-wxga-3000-lumens-zvb903k4d	4	1	3	554x554 554x554 554x554
-904	Epson EB-E01 3300 Lumens	epson-eb-e01-3300-lumens-1fq904f5k	4	1	3	500x500 738x210 554x554
-905	Epson EB-W51 4000 Lumens	epson-eb-w51-4000-lumens-8ht905gli	3	1	3	309x122 309x309
-906	Epson EB-X49 3600 Lumens	epson-eb-x49-3600-lumens-ybd906ijz	4	1	3	554x554 554x554 554x554
 907	Epson EB-2250U 5000 Lumens	epson-eb-2250u-5000-lumens-tmp907eez	4	1	3	309x309 309x309 309x178
 908	HP Series 3 Pro 322PV	hp-series-3-pro-322pv-5fc908z6r	4	1	3	259x194 515x388 554x554
 909	HP 524SF Series 5 23.8” FHD	hp-524sf-series-5-238-fhd-hdt909jok	4	1	3	309x309 309x309 309x309
@@ -410,12 +360,8 @@ id	name	slug	images_now	images_800px_plus	images_needed	sizes_below_800px
 939	Logitech H390 USB Headset	logitech-h390-usb-headset-bfk4842nbp	3	1	3	500x500 447x447
 940	APC 650VA UPS	apc-650va-ups-0wg940ngx	3	1	3	554x554 500x500
 941	APC 700VA	apc-700va-kau9413wh	3	1	3	447x447 447x447
-942	APC 750VA Back-to-Back UPS	apc-750va-back-to-back-ups-1pd942ncp	3	1	3	520x520 554x554
 943	APC 800VA UPS	apc-800va-ups-cmn943mn3	3	1	3	554x554 520x520
 944	APC 1000VA UPS	apc-1000va-ups-1qi944ont	3	1	3	520x520 500x500
-945	APC 1200VA UPS	apc-1200va-ups-rmb945dhn	3	1	3	554x554 498x615
-946	APC 1600VA UPS	apc-1600va-ups-pgz946dxw	3	1	3	192x262 369x369
-947	APC 2200VA UPS	apc-2200va-ups-vqu947pht	3	1	3	447x447 200x200
 948	APC Smart UPS 1500VA Tower LCD 230V	apc-smart-ups-1500va-tower-lcd-230v-vom9482dx	3	1	3	225x225 468x427
 949	APC 5-Way Extension Cable with Surge Protector	apc-5-way-extension-cable-with-surge-protector-cld9491r6	3	1	3	480x480 480x480
 950	Triplite 6-Way Extension Cable	triplite-6-way-extension-cable-pyk950m7a	4	1	3	500x500 225x225 468x427
@@ -635,18 +581,7 @@ id	name	slug	images_now	images_800px_plus	images_needed	sizes_below_800px
 1311	TCL 50T6D 50-inch TV	tcl-50t6d-50-inch-tv-i3n1311aos	1	1	3	
 1312	TCL 55V6D 55-inch TV	tcl-55v6d-55-inch-tv-rog131214d	1	1	3	
 1313	TCL 55T6D 55-inch TV	tcl-55t6d-55-inch-tv-fd81313rzp	1	1	3	
-1314	TCL 55P8L 55-inch TV	tcl-55p8l-55-inch-tv-ish1314djh	1	1	3	
-1315	TCL 55C6K 55-inch TV	tcl-55c6k-55-inch-tv-oc41315ppw	1	1	3	
-1316	TCL 65P8L 65-inch TV	tcl-65p8l-65-inch-tv-qph1316nja	1	1	3	
-1317	TCL 65C6K 65-inch TV	tcl-65c6k-65-inch-tv-wdo1317ctg	1	1	3	
 1318	TCL 65C7L 65-inch TV	tcl-65c7l-65-inch-tv-kcx1318bsj	1	1	3	
-1319	TCL 65C8L 65-inch TV	tcl-65c8l-65-inch-tv-jhw1319tp5	1	1	3	
 1320	TCL 75V6D 75-inch TV	tcl-75v6d-75-inch-tv-vbn1320sn6	1	1	3	
 1321	TCL 75T6D 75-inch TV	tcl-75t6d-75-inch-tv-hph1321y93	1	1	3	
-1322	TCL 75P8L 75-inch TV	tcl-75p8l-75-inch-tv-0kt1322akl	1	1	3	
-1323	TCL 75C6K 75-inch TV	tcl-75c6k-75-inch-tv-nom132351z	1	1	3	
 1324	TCL 75C7L 75-inch TV	tcl-75c7l-75-inch-tv-m6j1324ymh	1	1	3	
-1325	TCL 75C8L 75-inch TV	tcl-75c8l-75-inch-tv-6jz1325xwv	1	1	3	
-1326	TCL 85P8L 85-inch TV	tcl-85p8l-85-inch-tv-mrs1326jyw	1	1	3	
-1327	TCL 85C6K 85-inch TV	tcl-85c6k-85-inch-tv-djg1327c2b	1	1	3	
-1328	TCL 85C8L 85-inch TV	tcl-85c8l-85-inch-tv-r6q1328eey	1	1	3	
