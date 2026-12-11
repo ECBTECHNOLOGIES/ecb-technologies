@@ -95,7 +95,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "203";
+const VERSION = "204";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -1189,7 +1189,23 @@ const CHECKOUT_ADDRESS_JS = `(function(){function go(){document.querySelectorAll
 const COD_GATE_JS = `(function(){function save(){try{var ship=document.querySelector('select[name="shipping"]'),pick=ship&&/pickup/i.test(ship.value);var diff=document.querySelector('input[name="is_shipping"]');var c='';if(diff&&diff.checked){var t=document.querySelector('input[name="shipping_state"],input[name="shipping_city"]');c=t?t.value:''}else{var s=document.querySelector('select[name="customer_state"]');c=s&&s.selectedIndex>=0?s.options[s.selectedIndex].text:''}sessionStorage.setItem('ecb-county',pick?'pickup':c)}catch(e){}}var f=document.querySelector('form[action*="step1/submit"]');if(f)f.addEventListener('submit',save,true);var cod=document.querySelector('[data-ecb-cod]');if(cod){var v='';try{v=sessionStorage.getItem('ecb-county')||''}catch(e){}if(/nairobi|pickup/i.test(v))cod.removeAttribute('hidden');else cod.remove()}})();`;
 const PAYSTACK_FIRST_JS = `(function(){function go(){var opts=[].slice.call(document.querySelectorAll('.ecb-payment-option,[data-form]'));var ps=opts.filter(function(el){return /paystack/i.test((el.getAttribute('data-form')||'')+' '+el.textContent);})[0];if(!ps)return;var parent=ps.parentNode;if(parent&&parent.firstElementChild!==ps)parent.insertBefore(ps,parent.firstElementChild);if(!/selected|active/.test(ps.className)){ps.click();}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();`;
 
+// Header "Agent Login" buttons point to the reseller page (account and checkout pages too).
+const RESELLER_LINK = {
+  element(e) {
+    if (/\/user\/vendor-login$/.test(e.getAttribute("href") || "")) {
+      e.setAttribute("href", `${SITE}/resellers`);
+      e.setInnerContent("Resellers");
+    }
+  },
+};
+
 async function privatePage(request, url) {
+  const res = await privatePageInner(request, url);
+  if (/^\/(admin|rider|vendor)(\/|$)/.test(url.pathname) || !(res.headers.get("Content-Type") || "").includes("text/html")) return res;
+  return new HTMLRewriter().on("a.ecb-topbar__login-btn, a.ecb-mm-auth-btn", RESELLER_LINK).transform(res);
+}
+
+async function privatePageInner(request, url) {
   const res = await fetch(request);
   const isHtmlRes = (res.headers.get("Content-Type") || "").includes("text/html");
   if (url.pathname === "/admin/login" && isHtmlRes) {
