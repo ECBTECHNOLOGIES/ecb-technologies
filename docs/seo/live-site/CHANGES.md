@@ -1846,3 +1846,18 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   630 and 1306), so it has to be set in the database (stock = NULL means
   "always available").
 - Saving 1306 changed its slug (...-s8e1306app -> ...-cpn6197clm): 301 added.
+
+## 11 Dec 2026: favicon sized for small icons (worker v192, not yet deployed)
+- Same logo file as 7 Dec (favicon/src/LOGO_FIX_1.pdf), redrawn for favicon
+  sizes: favicon.ico (16, 24, 32, 48, 64, 96, 128, 256) and favicon-16/32/48/96
+  show only the red "ECB" mark, edge to edge on white. The "QUALITY AT ALL
+  COSTS" line was a blur below ~96 px and pushed "ECB" up out of centre.
+- New /favicon.svg (the ECB mark as a vector, from the PDF) linked as a second
+  rel="icon". apple-touch-icon (180), 192 and 512 keep the full logo with the
+  tagline, cropped tighter.
+- ICON_V 5 -> 6 so browsers and Google fetch the new files. Speed worker
+  VERSION 192. Scripts: scripts/live-site/favicon/.
+- The Next.js app's app/favicon.ico, icon.png and apple-icon.png use the same
+  icons.
+- On 11 Dec Google's favicon service still held the old 200x50 wide header
+  logo for www; it changes when Google recrawls the homepage.
