@@ -95,7 +95,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "204";
+const VERSION = "205";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -443,6 +443,17 @@ const handler = {
       // Reseller links (?reff=CODE) on any page: the shop records the referral
       // from its home page, so open that first in the visitor's session.
       if (url.searchParams.get("reff") && url.pathname !== "/") return agentHeaders(await referralPage(request, url, ctx), url);
+      // Reseller shop address: ecbtechkenya.com/s/{name} opens the shop under that reseller.
+      const shopM = /^\/s\/([a-z0-9-]{3,40})\/?$/.exec(url.pathname);
+      if (shopM) {
+        const info = await resellerInfo("s", shopM[1]);
+        if (!info) return Response.redirect(`${SITE}/resellers`, 302);
+        const home = new URL(`${SITE}/`);
+        const res = await referralPage(new Request(home, request), home, ctx, info);
+        const out = new Response(res.body, res);
+        out.headers.set("X-Robots-Tag", "noindex, follow");
+        return out;
+      }
       const res = hasSession(request) || url.searchParams.has("reff") ? await live(request, ctx) : await cached(request, url, env, ctx);
       return agentHeaders(res, url);
     } catch (error) {
@@ -1192,6 +1203,7 @@ const PAYSTACK_FIRST_JS = `(function(){function go(){var opts=[].slice.call(docu
 // Header "Agent Login" buttons point to the reseller page (account and checkout pages too).
 const RESELLER_LINK = {
   element(e) {
+    if (/\/rider\/login$/.test(e.getAttribute("href") || "")) { e.remove(); return; }
     if (/\/user\/vendor-login$/.test(e.getAttribute("href") || "")) {
       e.setAttribute("href", `${SITE}/resellers`);
       e.setInnerContent("Resellers");
@@ -1202,7 +1214,9 @@ const RESELLER_LINK = {
 async function privatePage(request, url) {
   const res = await privatePageInner(request, url);
   if (/^\/(admin|rider|vendor)(\/|$)/.test(url.pathname) || !(res.headers.get("Content-Type") || "").includes("text/html")) return res;
-  return new HTMLRewriter().on("a.ecb-topbar__login-btn, a.ecb-mm-auth-btn", RESELLER_LINK).transform(res);
+  const rw = new HTMLRewriter().on("a.ecb-topbar__login-btn, a.ecb-mm-auth-btn", RESELLER_LINK);
+  if (/^\/(checkout|carts?)(\/|$)/.test(url.pathname)) rw.on("body", { element(e) { e.append(RESELLER_BAR, { html: true }); } });
+  return rw.transform(res);
 }
 
 async function privatePageInner(request, url) {
@@ -1252,6 +1266,7 @@ async function privatePageInner(request, url) {
         element(e) {
           e.prepend(NOTICE_HTML, { html: true });
           e.append(PREDICTIVE_TAG, { html: true });
+          e.append(RESELLER_BAR, { html: true });
           if (/^\/checkout(\/|$)/.test(url.pathname)) e.append(`<script>${PAYSTACK_FIRST_JS}${CHECKOUT_ADDRESS_JS}${COD_GATE_JS}</script>`, { html: true });
         },
       })
@@ -1541,6 +1556,7 @@ export function finalUrl(url) {
 
 // Header "Agent Login" links now point to the reseller page.
 function resellerLinks(html) {
+  html = html.replace(/<a href="[^"]*\/rider\/login"[^>]*class="(?:ecb-topbar__login-btn|ecb-mm-auth-btn[^"]*)"[^>]*>[\s\S]*?<\/a>/g, "");
   return html.replace(/(<a href=")[^"]*\/user\/vendor-login("[^>]*class="(?:ecb-topbar__login-btn|ecb-mm-auth-btn[^"]*)"[^>]*>)\s*Agent Login\s*(<\/a>)/g, `$1${SITE}/resellers$2Resellers$3`);
 }
 
@@ -1570,8 +1586,19 @@ async function primeReferral(request, code) {
   if (res.body) await res.body.cancel();
 }
 
-async function referralPage(request, url, ctx) {
-  const code = url.searchParams.get("reff");
+// Public branding for a reseller (shop name, logo, WhatsApp, tagline), from the shop.
+async function resellerInfo(kind, value) {
+  try {
+    const res = await fetch(`${SITE}/reseller-info?${kind}=${encodeURIComponent(value)}`, { cf: { cacheTtl: 300, cacheEverything: true } });
+    if (!res.ok) return null;
+    const j = await res.json();
+    return j && j.ok && /^[A-Za-z0-9]+$/.test(j.code) ? j : null;
+  } catch (_) { return null; }
+}
+
+async function referralPage(request, url, ctx, knownInfo) {
+  const code = (knownInfo && knownInfo.code) || url.searchParams.get("reff");
+  const infoP = knownInfo ? Promise.resolve(knownInfo) : resellerInfo("c", code);
   const cookie = request.headers.get("Cookie") || "";
   const prime = await fetch(`${SITE}/?reff=${encodeURIComponent(code)}`, { headers: { Cookie: cookie, "User-Agent": request.headers.get("User-Agent") || "Mozilla/5.0" }, redirect: "manual" });
   const set = typeof prime.headers.getSetCookie === "function" ? prime.headers.getSetCookie() : [];
@@ -1586,8 +1613,19 @@ async function referralPage(request, url, ctx) {
   if (!got.length) for (const c of set) out.headers.append("Set-Cookie", c);
   out.headers.set("Cache-Control", "private, no-store");
   if (/^[A-Za-z0-9]+$/.test(code)) out.headers.append("Set-Cookie", `ecb_reff=${code}; Max-Age=2592000; Path=/; Secure; SameSite=Lax`);
+  const info = await infoP;
+  if (info) {
+    const b = { n: String(info.name || "").slice(0, 60), l: info.logo || "", p: String(info.phone || "").slice(0, 20), t: String(info.tagline || "").slice(0, 120), s: info.slug || "" };
+    out.headers.append("Set-Cookie", `ecb_rshop=${encodeURIComponent(JSON.stringify(b))}; Max-Age=2592000; Path=/; Secure; SameSite=Lax`);
+  } else {
+    out.headers.append("Set-Cookie", "ecb_rshop=; Max-Age=0; Path=/; Secure; SameSite=Lax");
+  }
   return out;
 }
+
+// Co-branding bar for customers who arrived through a reseller's link: their shop
+// name, logo and WhatsApp, read from the ecb_rshop cookie (the page itself is shared by all).
+const RESELLER_BAR = `<script>(function(){try{var m=document.cookie.match(/(?:^|; )ecb_rshop=([^;]+)/);if(!m)return;var b=JSON.parse(decodeURIComponent(m[1]));if(!b||!b.n)return;var d=document.createElement("div");d.id="ecb-rbar";d.style.cssText="background:#1a2840;color:#fff;font:14px/1.3 system-ui,-apple-system,Segoe UI,sans-serif;padding:8px 14px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;text-align:center";if(/^https:\\/\\/www\\.ecbtechkenya\\.com\\/assets\\/images\\/resellers\\/r\\d+-\\d+\\.(png|jpe?g|webp)$/.test(b.l)){var i=document.createElement("img");i.src=b.l;i.alt="";i.style.cssText="height:30px;max-width:110px;object-fit:contain;background:#fff;border-radius:4px;padding:2px";d.appendChild(i)}var n=document.createElement("strong");n.textContent=b.n;d.appendChild(n);var t=document.createElement("span");t.style.opacity=".85";t.textContent=b.t||"";d.appendChild(t);var p=String(b.p||"").replace(/[^0-9]/g,"");if(p.length>=9){if(p.charAt(0)==="0")p="254"+p.slice(1);var a=document.createElement("a");a.href="https://wa.me/"+p+"?text="+encodeURIComponent("Hi "+b.n+", I saw this on ECB Technologies: "+location.href);a.target="_blank";a.rel="noopener";a.textContent="WhatsApp "+b.n;a.style.cssText="background:#25d366;color:#fff;padding:5px 12px;border-radius:14px;font-weight:600;text-decoration:none";d.appendChild(a)}document.body.insertBefore(d,document.body.firstChild)}catch(e){}})()</script>`;
 
 // Shown only when the visitor is signed in and the shop gives them a referral code.
 const RESELLER_BOX = `<div id="ecb-rsl" hidden style="max-width:1200px;margin:16px auto;padding:16px 18px;border:2px solid #1a2840;border-radius:10px;background:#f7f9fc;font-size:15px"><strong>Reseller link for this product</strong> <span style="color:#555">(earn KSh 1,000 per laptop, desktop or phone sold)</span><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><input id="ecb-rsl-u" readonly style="flex:1;min-width:220px;padding:10px;border:1px solid #c8d0dc;border-radius:6px;font-size:14px"><button type="button" id="ecb-rsl-c" style="padding:10px 16px;border:0;border-radius:6px;background:#1a2840;color:#fff;font-weight:600">Copy link</button><a id="ecb-rsl-w" target="_blank" rel="noopener" style="padding:10px 16px;border-radius:6px;background:#25d366;color:#fff;font-weight:600;text-decoration:none">Share on WhatsApp</a></div></div><script>(async()=>{try{const r=await fetch("/user/affilate/program",{credentials:"same-origin",redirect:"manual"});if(!r.ok)return;const m=(await r.text()).match(/[?&]reff=([A-Za-z0-9]+)/);if(!m)return;const u=location.origin+location.pathname+"?reff="+m[1],b=document.getElementById("ecb-rsl"),i=document.getElementById("ecb-rsl-u");i.value=u;document.getElementById("ecb-rsl-w").href="https://wa.me/?text="+encodeURIComponent(document.title.split("|")[0].trim()+" "+u);document.getElementById("ecb-rsl-c").onclick=async e=>{try{await navigator.clipboard.writeText(u)}catch(_){i.select();document.execCommand("copy")}e.target.textContent="Copied"};const t=document.querySelector(".ecb-pd, .product-details-page, main")||document.body.lastElementChild;t.parentNode.insertBefore(b,t.nextSibling);b.hidden=false}catch(_){}})()</script>`;
@@ -2565,11 +2603,12 @@ function rewrite(response, url, bundle, hints) {
       element(e) {
         if (!SKIN) e.append(`<a href="${SITE}/site-map">Sitemap</a>`, { html: true });
         // The top bar is hidden in the skin; staff logins move here.
-        if (SKIN) e.append('<a href="/resellers">Resellers</a><a href="/rider/login">Rider login</a>', { html: true });
+        if (SKIN) e.append('<a href="/resellers">Resellers</a>', { html: true });
       },
     })
     .on("a.ecb-topbar__login-btn, a.ecb-mm-auth-btn", {
       element(e) {
+        if (/\/rider\/login$/.test(e.getAttribute("href") || "")) { e.remove(); return; }
         if (/\/user\/vendor-login$/.test(e.getAttribute("href") || "")) {
           e.setAttribute("href", `${SITE}/resellers`);
           e.setInnerContent("Resellers");
@@ -2711,6 +2750,7 @@ function rewrite(response, url, bundle, hints) {
         e.prepend(NOTICE_HTML, { html: true });
         e.append(TOKEN_SCRIPT, { html: true });
         e.append(PREDICTIVE_TAG, { html: true });
+        e.append(RESELLER_BAR, { html: true });
         e.append(waFloat(product, seo.canonical), { html: true });
         if (product && hints.mainImg) e.append(`<script>${GALLERY_JS}</script>`, { html: true });
         if (useSubset) e.append(fullCssLoader(bundle), { html: true });
