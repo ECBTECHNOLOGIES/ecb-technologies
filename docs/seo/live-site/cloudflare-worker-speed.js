@@ -64,6 +64,8 @@ import { TERMS, TERMS_UPDATED } from "./terms.js";
 STATIC_PAGES["/terms"] = TERMS;
 import { ABOUT } from "./about.js";
 STATIC_PAGES["/about"] = ABOUT;
+import { RESELLERS } from "./resellers.js";
+STATIC_PAGES["/resellers"] = RESELLERS;
 import { CATEGORY_SEO } from "./keyword-map.js";
 import { specsOf, specLine, shortName, brandsComparison } from "./pseo.js";
 import { POSTERS, postersHtml } from "./posters.js";
@@ -93,7 +95,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "198";
+const VERSION = "200";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -432,7 +434,7 @@ const handler = {
       // Logged-in visitors (cart, account) always get the live page; everyone
       // else, search results included, gets the edge copy (refreshed in the
       // background when stale), so a repeated search answers instantly.
-      const res = hasSession(request) ? await live(request, ctx) : await cached(request, url, env, ctx);
+      const res = hasSession(request) || url.searchParams.has("reff") ? await live(request, ctx) : await cached(request, url, env, ctx);
       return agentHeaders(res, url);
     } catch (error) {
       return fetch(request);
@@ -518,7 +520,7 @@ function textFile(request, body, maxAge, type = "text/plain") {
 const MIN_SHARE_OF_LAST_GOOD = 0.8;
 const MIN_PRODUCTS_ABSOLUTE = 300; // the catalogue has had 600+ products since November 2026
 async function productList(ctx) {
-  const key = `${SITE}/__ecb/products/v13`;
+  const key = `${SITE}/__ecb/products/v14`;
   const hit = await caches.default.match(key);
   if (hit) return hit.json();
   let lastGood = null;
@@ -753,6 +755,7 @@ async function shellPage(request, url, { h1, title, description, content, crumbs
     .replace(/(<h2 class="breadcrumb-title">)[\s\S]*?(<\/h2>)/, `$1${escAttr(h1)}$2`)
     .replace(/(<ul class="bread-menu">[\s\S]*?<li>[\s\S]*?<\/li>\s*<li>)[\s\S]*?(<\/li>\s*<\/ul>)/, `$1${trail}$2`)
     .replace(/(<div class="ecb-about-lead-body">)[\s\S]*?(<\/div>)/, `$1${content}$2`);
+  html = resellerLinks(html);
   if (!/<meta name="description"/.test(html)) html = html.replace("</head>", `<meta name="description" content="${escAttr(description)}"></head>`);
   if (faq && faq.length) {
     const ld = { "@context": "https://schema.org", "@type": "FAQPage", "@id": `${SITE}${url.pathname}#faq`, mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
@@ -824,7 +827,7 @@ async function staticPage(request, url, env, ctx) {
     content: `<style>${RESEARCH_CSS}${PSEO_CSS}</style><div class="ecb-rs ecb-pg ecb-guide-page">${p.body}</div>`,
     crumbs: p.crumbs || [["Guides", `${SITE}/guides`]],
     modified,
-    faq,
+    faq: faq || p.faq,
   });
 }
 
@@ -1509,6 +1512,11 @@ export function finalUrl(url) {
   }
   if (url.hostname === "www.ecbtechkenya.com" && path === url.pathname) return null;
   return `${SITE}${path}${url.search}`;
+}
+
+// Header "Agent Login" links now point to the reseller page.
+function resellerLinks(html) {
+  return html.replace(/(<a href=")[^"]*\/user\/vendor-login("[^>]*class="(?:ecb-topbar__login-btn|ecb-mm-auth-btn[^"]*)"[^>]*>)\s*Agent Login\s*(<\/a>)/g, `$1${SITE}/resellers$2Resellers$3`);
 }
 
 function hasSession(request) {
@@ -2499,7 +2507,15 @@ function rewrite(response, url, bundle, hints) {
       element(e) {
         if (!SKIN) e.append(`<a href="${SITE}/site-map">Sitemap</a>`, { html: true });
         // The top bar is hidden in the skin; staff logins move here.
-        if (SKIN) e.append('<a href="/user/vendor-login">Agent login</a><a href="/rider/login">Rider login</a>', { html: true });
+        if (SKIN) e.append('<a href="/resellers">Resellers</a><a href="/rider/login">Rider login</a>', { html: true });
+      },
+    })
+    .on("a.ecb-topbar__login-btn, a.ecb-mm-auth-btn", {
+      element(e) {
+        if (/\/user\/vendor-login$/.test(e.getAttribute("href") || "")) {
+          e.setAttribute("href", `${SITE}/resellers`);
+          e.setInnerContent("Resellers");
+        }
       },
     })
     .on("a.ecb-navbar__link", {
