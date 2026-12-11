@@ -1821,3 +1821,16 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   No HP images yet: HP API access needs partner approval, OAuth credentials
   and a whitelisted static IP (README). The 35 need HP product numbers in
   sku-map.json.
+
+## 11 Dec 2026: stock display, bigger product photos (worker v190)
+- Product photos are bigger on every product page: the main image fills its
+  frame (454 px on desktop instead of 360; 344 px on phones instead of 200)
+  and thumbnails are 88 px (72 px on phones). CSS in `gallery.js`.
+- HP All-in-One 24" (845): the first photo showed another shop's sign; HP's
+  front view is now the main image and its duplicate was removed from the gallery.
+- Admin "Display Stock Number" turned off (no stock counts on product pages).
+- Stock: 714 active products have stock 0 ("Out of stock", can't be added to
+  the cart). The admin edit form ignores the stock field on save (tested on
+  630 and 1306), so it has to be set in the database (stock = NULL means
+  "always available").
+- Saving 1306 changed its slug (...-s8e1306app -> ...-cpn6197clm): 301 added.

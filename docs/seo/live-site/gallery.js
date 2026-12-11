@@ -6,6 +6,13 @@
 // - hover zoom on desktop; click/tap opens a full-screen viewer with
 //   previous/next, arrow keys, Esc and swipe.
 export const GALLERY_CSS =
+  // Bigger photos: the main image fills its frame (square, letterboxed with
+  // object-fit) instead of the theme's 360 px / 200 px (phone) cap, and the
+  // thumbnails are larger.
+  "#ecbMainImgWrap{padding:12px;min-height:0}" +
+  "#ecbMainImg{width:100%;height:auto;aspect-ratio:1/1;max-height:560px;max-width:100%;object-fit:contain}" +
+  ".ecb-pd-thumbs .ecb-pd-thumb{width:88px;height:88px;padding:3px}" +
+  "@media (max-width:767px){#ecbMainImgWrap{padding:8px}#ecbMainImg{max-height:none}.ecb-pd-thumbs .ecb-pd-thumb{width:72px;height:72px}}" +
   ".ecb-pd-main-img{cursor:zoom-in;transform-origin:50% 50%}" +
   "@media (hover:hover) and (pointer:fine){.ecb-pd-main-img-wrap.ecb-zoom .ecb-pd-main-img{transform:scale(2);transition:none}}" +
   ".ecb-lb{position:fixed;inset:0;z-index:2147483600;background:rgba(10,16,28,.92);display:none;align-items:center;justify-content:center;touch-action:pan-y}" +
