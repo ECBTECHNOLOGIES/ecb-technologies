@@ -1,5 +1,23 @@
 # Collect official product photos (run on the owner's Mac)
 
+## Round 2 (11 Dec 2026): every product needs 4 photos of 800 px+
+
+The owner's rule: **every product has at least 4 photos, each at least
+800 px on its short side**. `image-gaps.tsv` lists the 651 products that
+fall short (id, name, slug, photos now, photos of 800 px+, photos needed,
+sizes of the small ones), 1,769 photos in all. Work through it brand by
+brand (HP 195, Lenovo 108, Dell 58, Samsung 40, Epson 34, TCL 22, ...),
+with the sources and rules below. For these products save **4–6 photos**
+(front view first) of at least 800 px, and say in the manifest whether each
+product's photos should **replace** the current ones (`"replace": true`
+when the current ones are small or wrong) or be **added** to them.
+Hand back on a new branch `claude/product-photos-round2` (same layout as
+below). Refurbished (Ex-UK) models use the manufacturer's photos of the
+same model, e.g. psref.lenovo.com for ThinkPads, HP support pages for
+EliteBooks, Dell's product pages for Latitude/XPS/Precision.
+
+## Round 1
+
 `placeholder-products.txt` lists the 94 shop listings that have no photo
 (`id | name | slug`; the live page is https://www.ecbtechkenya.com/item/<slug>).
 Find genuine manufacturer photos for each one in a **visible** browser
@@ -26,8 +44,8 @@ Find genuine manufacturer photos for each one in a **visible** browser
   list it as unmatched.
 - No watermarked reseller photos, no individual sellers' photos (e.g. Jiji),
   no AI-generated images, no logos, energy labels or badges.
-- Up to 5 photos per product, front view first. Save as JPEG, longest side
-  max 1600 px, quality 85, at least 600 px wide.
+- 4 to 6 photos per product, front view first. Save as JPEG, longest side
+  max 1600 px, quality 85, at least 800 px on the short side.
 - Be gentle with each site: one product at a time, a few seconds apart, and
   respect any login or access block.
 
