@@ -93,7 +93,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "195";
+const VERSION = "196";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -2540,6 +2540,8 @@ function rewrite(response, url, bundle, hints) {
     // Kenya targeting (the site stays open worldwide): page language en-KE
     // and the shop's region (Nairobi, ISO 3166-2 KE-30).
     .on("html", { element(e) { e.setAttribute("lang", "en-KE"); } })
+    // Footer credit line, as the owner asked: copyright plus a "Powered by Veira" link.
+    .on("p.ecb-footer-copy", { element(e) { e.setInnerContent('\u00a9 2026 ECB Technologies. All Rights Reserved. | Powered by <a href="https://veirahq.com/" style="color:inherit;text-decoration:underline">Veira</a>', { html: true }); } })
     .on("head", {
       element(e) {
         e.append(`<style>${RESERVE_CSS}${INTRO_CSS}${SEO_CSS}</style>${ICON_LINKS}${KE_META}${analyticsTags(url)}`, { html: true });
