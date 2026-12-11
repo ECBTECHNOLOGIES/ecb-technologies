@@ -95,7 +95,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "201";
+const VERSION = "203";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -428,12 +428,21 @@ const handler = {
         out.headers.set("X-Robots-Tag", "noindex, nofollow");
         return out;
       }
+      // The shop's session lasts 2 hours; a reseller cookie keeps the referral
+      // for 30 days and is re-applied when the customer opens checkout.
+      if (request.method === "GET" && /^\/checkout(\/|$)/i.test(url.pathname)) {
+        const rc = (/(?:^|;\s*)ecb_reff=([A-Za-z0-9]+)/.exec(request.headers.get("Cookie") || "") || [])[1];
+        if (rc) { await primeReferral(request, rc); }
+      }
       if (request.method === "GET" && SKIP.test(url.pathname)) return privatePage(request, url);
       if (request.method === "HEAD") return agentHeaders(await fetch(request), url);
       if (request.method !== "GET") return fetch(request);
       // Logged-in visitors (cart, account) always get the live page; everyone
       // else, search results included, gets the edge copy (refreshed in the
       // background when stale), so a repeated search answers instantly.
+      // Reseller links (?reff=CODE) on any page: the shop records the referral
+      // from its home page, so open that first in the visitor's session.
+      if (url.searchParams.get("reff") && url.pathname !== "/") return agentHeaders(await referralPage(request, url, ctx), url);
       const res = hasSession(request) || url.searchParams.has("reff") ? await live(request, ctx) : await cached(request, url, env, ctx);
       return agentHeaders(res, url);
     } catch (error) {
@@ -1531,8 +1540,41 @@ function isHtml(res) {
 async function live(request, ctx) {
   const res = await fetch(request);
   if (!isHtml(res)) return res;
-  return rewriteText(res, new URL(request.url));
+  const url = new URL(request.url);
+  const out = await rewriteText(res, url);
+  // Signed-in visitors on a product page: "Copy my reseller link" box.
+  if (/^\/item\/[^/]+$/.test(url.pathname) && !/^\/item\/(quick|show|compare)$/.test(url.pathname)) {
+    return new HTMLRewriter().on("body", { element(e) { e.append(RESELLER_BOX, { html: true }); } }).transform(out);
+  }
+  return out;
 }
+
+async function primeReferral(request, code) {
+  const res = await fetch(`${SITE}/?reff=${encodeURIComponent(code)}`, { headers: { Cookie: request.headers.get("Cookie") || "", "User-Agent": request.headers.get("User-Agent") || "Mozilla/5.0" }, redirect: "manual" });
+  if (res.body) await res.body.cancel();
+}
+
+async function referralPage(request, url, ctx) {
+  const code = url.searchParams.get("reff");
+  const cookie = request.headers.get("Cookie") || "";
+  const prime = await fetch(`${SITE}/?reff=${encodeURIComponent(code)}`, { headers: { Cookie: cookie, "User-Agent": request.headers.get("User-Agent") || "Mozilla/5.0" }, redirect: "manual" });
+  const set = typeof prime.headers.getSetCookie === "function" ? prime.headers.getSetCookie() : [];
+  if (prime.body) ctx.waitUntil(prime.body.cancel());
+  const jar = new Map(cookie.split(/;\s*/).filter(Boolean).map((c) => [c.split("=")[0], c]));
+  for (const c of set) { const kv = c.split(";")[0]; jar.set(kv.split("=")[0], kv); }
+  const headers = new Headers(request.headers);
+  headers.set("Cookie", [...jar.values()].join("; "));
+  const res = await live(new Request(request, { headers }), ctx);
+  const out = new Response(res.body, res);
+  const got = typeof res.headers.getSetCookie === "function" ? res.headers.getSetCookie() : [];
+  if (!got.length) for (const c of set) out.headers.append("Set-Cookie", c);
+  out.headers.set("Cache-Control", "private, no-store");
+  if (/^[A-Za-z0-9]+$/.test(code)) out.headers.append("Set-Cookie", `ecb_reff=${code}; Max-Age=2592000; Path=/; Secure; SameSite=Lax`);
+  return out;
+}
+
+// Shown only when the visitor is signed in and the shop gives them a referral code.
+const RESELLER_BOX = `<div id="ecb-rsl" hidden style="max-width:1200px;margin:16px auto;padding:16px 18px;border:2px solid #1a2840;border-radius:10px;background:#f7f9fc;font-size:15px"><strong>Reseller link for this product</strong> <span style="color:#555">(earn KSh 1,000 per laptop, desktop or phone sold)</span><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><input id="ecb-rsl-u" readonly style="flex:1;min-width:220px;padding:10px;border:1px solid #c8d0dc;border-radius:6px;font-size:14px"><button type="button" id="ecb-rsl-c" style="padding:10px 16px;border:0;border-radius:6px;background:#1a2840;color:#fff;font-weight:600">Copy link</button><a id="ecb-rsl-w" target="_blank" rel="noopener" style="padding:10px 16px;border-radius:6px;background:#25d366;color:#fff;font-weight:600;text-decoration:none">Share on WhatsApp</a></div></div><script>(async()=>{try{const r=await fetch("/user/affilate/program",{credentials:"same-origin",redirect:"manual"});if(!r.ok)return;const m=(await r.text()).match(/[?&]reff=([A-Za-z0-9]+)/);if(!m)return;const u=location.origin+location.pathname+"?reff="+m[1],b=document.getElementById("ecb-rsl"),i=document.getElementById("ecb-rsl-u");i.value=u;document.getElementById("ecb-rsl-w").href="https://wa.me/?text="+encodeURIComponent(document.title.split("|")[0].trim()+" "+u);document.getElementById("ecb-rsl-c").onclick=async e=>{try{await navigator.clipboard.writeText(u)}catch(_){i.select();document.execCommand("copy")}e.target.textContent="Copied"};const t=document.querySelector(".ecb-pd, .product-details-page, main")||document.body.lastElementChild;t.parentNode.insertBefore(b,t.nextSibling);b.hidden=false}catch(_){}})()</script>`;
 
 // ---------- A. page cache ----------
 
