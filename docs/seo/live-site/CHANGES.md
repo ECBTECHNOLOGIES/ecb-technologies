@@ -1890,3 +1890,13 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   "Nairobi, Kenya" meta tags, and areaServed/eligibleRegion Kenya on every
   product offer. Already in place: hreflang en-KE, og:locale en_KE, store
   address and areaServed Kenya, prices in KES.
+
+## 11 Dec 2026: unlimited stock on every product
+- Cause of the "Out of stock" products: an outside stock-sync job wrote a
+  stock figure into every product once a minute (so admin edits and SQL
+  updates were undone within a minute). Its tables were renamed with a
+  zz_removed_ prefix, which stops it; then `UPDATE products SET stock = NULL`
+  (unlimited). Checked: all 889 products "Unlimited" through three minutes,
+  add-to-cart accepted on 8 products across categories, pages show In stock.
+- Still to do: remove whatever runs the job (cron job or service) and drop
+  the zz_removed_ tables.
