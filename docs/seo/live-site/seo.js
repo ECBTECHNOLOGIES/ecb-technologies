@@ -18,6 +18,7 @@
 
 import { CATEGORIES, CATEGORY_OF } from "./catalog-map.js";
 import { DUPE_CANONICAL } from "./dupes.js";
+import { conditionOf } from "./conditions.js";
 
 export const SITE = "https://www.ecbtechkenya.com";
 const PHONE = "+254717040531";
@@ -259,11 +260,8 @@ export function extractSeo(html, url, base) {
         // for technical issues before an exchange, i.e. brought to the shop.
         hasMerchantReturnPolicy: { "@type": "MerchantReturnPolicy", applicableCountry: "KE", returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow", merchantReturnDays: 7, returnFees: "https://schema.org/FreeReturn", returnMethod: "https://schema.org/ReturnInStore" },
       };
-      // Condition only where the listing states it (the shop's own condition
-      // field is empty): Ex-UK/refurbished, or "Brand new" in the description.
-      const condText = `${name} ${slug} ${description || ""}`;
-      if (/\bex[- ]?uk\b|refurbished/i.test(condText)) product.offers.itemCondition = "https://schema.org/RefurbishedCondition";
-      else if (/\bbrand[- ]new\b/i.test(condText)) product.offers.itemCondition = "https://schema.org/NewCondition";
+      // Condition from the owner's lists (conditions.js): Ex-UK or Brand New.
+      product.offers.itemCondition = conditionOf(slug, name) === "exuk" ? "https://schema.org/RefurbishedCondition" : "https://schema.org/NewCondition";
     }
     const crumbs = [["Home", `${SITE}/`]];
     if (category) crumbs.push([category[1], `${SITE}/category/${category[0]}`]);

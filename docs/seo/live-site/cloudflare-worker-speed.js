@@ -46,6 +46,7 @@ import { BUNDLE_HASH, BUNDLE_CSS, THEME_VERSION } from "./bundle-css.js";
 import { REDIRECTS, CATEGORIES, CATEGORY_OF, slugBase } from "./catalog-map.js";
 import { DUPE_REDIRECTS } from "./dupes.js";
 import { SLUG_RENAMES } from "./slug-renames.js";
+import { conditionOf } from "./conditions.js";
 import { LEGACY_PRODUCTS } from "./legacy-products.js";
 import { API_CATALOG, OPENAPI, API_DOCS_HTML, AUTH_MD } from "./agent-api.js";
 const RENAMED_TO = new Set(Object.values(SLUG_RENAMES));
@@ -92,7 +93,7 @@ import {
   waOrderButton, waFloat, llmsTxt, parseKsh, decode, SOCIALS, X_HANDLE, productQaHtml, setLiveDupes, socialLinks, nothingFooter,
 } from "./seo.js";
 
-const VERSION = "192";
+const VERSION = "193";
 
 // IndexNow (Bing, Yandex, Seznam, Naver): public ownership key, served at
 // /<key>.txt. Submissions are triggered with the INDEXNOW_TOKEN secret.
@@ -2774,6 +2775,14 @@ function rewrite(response, url, bundle, hints) {
         e.setAttribute("width", "64");
         e.setAttribute("height", "64");
         e.setAttribute("onerror", `this.onerror=null;this.src='${src.replace(/['"<>\\]/g, encodeURIComponent)}'`);
+      },
+    })
+    // Condition badge (Brand New / Ex-UK) beside the stock badge.
+    .on("span.ecb-pd-stock-badge", {
+      element(e) {
+        if (!product) return;
+        const ex = conditionOf(product.slug, product.name) === "exuk";
+        e.after(`<span class="ecb-pd-cond" style="display:inline-block;margin-left:8px;padding:4px 10px;border-radius:999px;font:700 12px/1.3 inherit;letter-spacing:.02em;${ex ? "background:#fff4e0;color:#9a5b00;border:1px solid #f3d29b" : "background:#e8f5e9;color:#1b6e2e;border:1px solid #b9e0c0"}">${ex ? "Ex-UK" : "Brand New"}</span>`, { html: true });
       },
     })
     .on("img#ecbMainImg", {

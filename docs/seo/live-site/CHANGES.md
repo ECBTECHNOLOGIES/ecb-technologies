@@ -1847,7 +1847,19 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   "always available").
 - Saving 1306 changed its slug (...-s8e1306app -> ...-cpn6197clm): 301 added.
 
-## 11 Dec 2026: favicon sized for small icons (worker v192, not yet deployed)
+## 11 Dec 2026: Brand New / Ex-UK labels (worker v192)
+- Every product page shows a "Brand New" (green) or "Ex-UK" (amber) badge
+  beside the stock badge, and the product's structured data carries the
+  matching itemCondition (New / Refurbished).
+- `conditions.js` lists the 285 Ex-UK products (by slug); the other 536
+  active products are Brand New. Sources: the condition stated in the
+  listing (199 products), the owner's lists ("EX-UK/REFURB" desktops and
+  the Lenovo Ex-UK lists; "BRAND NEW" accessories, printers, monitors,
+  Oraimo, watches, current laptops), and the two refurbished laptop
+  batches (ids 439-540 and 967-1118, priced as refurbished, e.g. EliteBook
+  840 G11 at KSh 77,000). Renamed slugs inherit their condition.
+
+## 11 Dec 2026: favicon sized for small icons (worker v193, not yet deployed)
 - Same logo file as 7 Dec (favicon/src/LOGO_FIX_1.pdf), redrawn for favicon
   sizes: favicon.ico (16, 24, 32, 48, 64, 96, 128, 256) and favicon-16/32/48/96
   show only the red "ECB" mark, edge to edge on white. The "QUALITY AT ALL
@@ -1856,7 +1868,7 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   rel="icon". apple-touch-icon (180), 192 and 512 keep the full logo with the
   tagline, cropped tighter.
 - ICON_V 5 -> 6 so browsers and Google fetch the new files. Speed worker
-  VERSION 192. Scripts: scripts/live-site/favicon/.
+  VERSION 193. Scripts: scripts/live-site/favicon/.
 - The Next.js app's app/favicon.ico, icon.png and apple-icon.png use the same
   icons.
 - On 11 Dec Google's favicon service still held the old 200x50 wide header
