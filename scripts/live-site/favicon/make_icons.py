@@ -49,7 +49,8 @@ def full_icon(size):
     return square(full, size, 0.04)
 
 ico_sizes = [16, 24, 32, 48, 64, 96, 128, 256]
-ico_imgs = [mark_icon(s) for s in ico_sizes]
+# ICO entries must be RGBA PNGs (32-bit), or Next.js and some readers reject the file.
+ico_imgs = [mark_icon(s).convert("RGBA") for s in ico_sizes]
 ico_imgs[-1].save(f"{out}/favicon.ico", format="ICO", sizes=[(s, s) for s in ico_sizes], append_images=ico_imgs[:-1])
 for s in (16, 32, 48, 96):
     mark_icon(s).save(f"{out}/favicon-{s}.png", optimize=True)
