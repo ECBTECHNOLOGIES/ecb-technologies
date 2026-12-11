@@ -1859,7 +1859,16 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   batches (ids 439-540 and 967-1118, priced as refurbished, e.g. EliteBook
   840 G11 at KSh 77,000). Renamed slugs inherit their condition.
 
-## 11 Dec 2026: favicon sized for small icons (worker v193, not yet deployed)
+## 11 Dec 2026: Lenovo prices, TCL TVs (worker v193)
+- Lenovo prices from the owner's lists: Yoga X370 27,000; Yoga X380 30,000;
+  Yoga X390 31,000; V14 G5 95,000; IdeaPad Slim 3 14" i5 16/512 110,000
+  (813 and its duplicate 765); IdeaPad Slim 3 15.3" i5 99,999 (766);
+  IdeaPad 5 i5 x360 with pen 125,000 (1150). All other lines already matched.
+- 22 TCL TVs added (ids 1307-1328, TVs & Home Appliances, Brand New, stock
+  unlimited) with the "photo coming soon" card; added to placeholders.js and
+  the category map.
+
+## 11 Dec 2026: favicon sized for small icons (worker v194)
 - Same logo file as 7 Dec (favicon/src/LOGO_FIX_1.pdf), redrawn for favicon
   sizes: favicon.ico (16, 24, 32, 48, 64, 96, 128, 256) and favicon-16/32/48/96
   show only the red "ECB" mark, edge to edge on white. The "QUALITY AT ALL
@@ -1868,7 +1877,7 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   rel="icon". apple-touch-icon (180), 192 and 512 keep the full logo with the
   tagline, cropped tighter.
 - ICON_V 5 -> 6 so browsers and Google fetch the new files. Speed worker
-  VERSION 193. Scripts: scripts/live-site/favicon/.
+  VERSION 194. Scripts: scripts/live-site/favicon/.
 - The Next.js app's app/favicon.ico, icon.png and apple-icon.png use the same
   icons.
 - On 11 Dec Google's favicon service still held the old 200x50 wide header
