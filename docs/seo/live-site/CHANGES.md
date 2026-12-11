@@ -1858,3 +1858,12 @@ Compare CTR for these pages in 2–4 weeks (gsc-opportunities.mjs).
   Oraimo, watches, current laptops), and the two refurbished laptop
   batches (ids 439-540 and 967-1118, priced as refurbished, e.g. EliteBook
   840 G11 at KSh 77,000). Renamed slugs inherit their condition.
+
+## 11 Dec 2026: Lenovo prices, TCL TVs (worker v193)
+- Lenovo prices from the owner's lists: Yoga X370 27,000; Yoga X380 30,000;
+  Yoga X390 31,000; V14 G5 95,000; IdeaPad Slim 3 14" i5 16/512 110,000
+  (813 and its duplicate 765); IdeaPad Slim 3 15.3" i5 99,999 (766);
+  IdeaPad 5 i5 x360 with pen 125,000 (1150). All other lines already matched.
+- 22 TCL TVs added (ids 1307-1328, TVs & Home Appliances, Brand New, stock
+  unlimited) with the "photo coming soon" card; added to placeholders.js and
+  the category map.
