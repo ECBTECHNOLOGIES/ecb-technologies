@@ -1,0 +1,76 @@
+[
+ {
+  "id": 936,
+  "slug": "logitech-m185-wireless-mouse-ifi4513ghx",
+  "key": "M185",
+  "files": [
+   "img/web/88b21a23782f.jpg",
+   "img/web/bf292fec2f95.jpg",
+   "img/web/96bb2186c727.jpg",
+   "img/web/87a444d3823f.jpg"
+  ],
+  "replaceGallery": true
+ },
+ {
+  "id": 935,
+  "slug": "logitech-m171-wireless-mouse-r2v4408yry",
+  "key": "M171",
+  "files": [
+   "img/web/f99659b70cbc.jpg",
+   "img/web/7f49ea5a300c.jpg",
+   "img/web/14d77ad02be9.jpg",
+   "img/web/40432c253751.jpg"
+  ],
+  "replaceGallery": true
+ },
+ {
+  "id": 934,
+  "slug": "logitech-m170-wireless-mouse-ish934q7j",
+  "key": "M170",
+  "files": [
+   "img/web/f99659b70cbc.jpg",
+   "img/web/7f49ea5a300c.jpg",
+   "img/web/14d77ad02be9.jpg",
+   "img/web/40432c253751.jpg"
+  ],
+  "replaceGallery": true
+ },
+ {
+  "id": 939,
+  "slug": "logitech-h390-usb-headset-bfk4842nbp",
+  "key": "H390",
+  "files": [
+   "img/web/e0d368a393cc.jpg",
+   "img/web/f317c346979b.jpg",
+   "img/web/7ae4acf85610.jpg",
+   "img/web/539418b21685.jpg",
+   "img/web/53e7353e58ab.jpg"
+  ],
+  "replaceGallery": true
+ },
+ {
+  "id": 938,
+  "slug": "logitech-h340-usb-headset-vf14711ncp",
+  "key": "H340",
+  "files": [
+   "img/web/4a05084865cc.jpg",
+   "img/web/403451a5c0fc.jpg",
+   "img/web/ce1f77afcf78.jpg",
+   "img/web/1a640470ad83.jpg",
+   "img/web/fd9a5cbf3283.jpg"
+  ],
+  "replaceGallery": true
+ },
+ {
+  "id": 1207,
+  "slug": "logitech-k400-wireless-touch-keyboard-r72490599e",
+  "key": "K400",
+  "files": [
+   "img/web/6d692d6a6dc2.jpg",
+   "img/web/27eb1e6fc5a6.jpg",
+   "img/web/6c0ca9bd95ab.jpg",
+   "img/web/aae6dc26172c.jpg"
+  ],
+  "replaceGallery": true
+ }
+]
