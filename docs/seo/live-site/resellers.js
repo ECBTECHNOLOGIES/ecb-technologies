@@ -15,27 +15,35 @@ export const RESELLERS = {
   meta: "Earn KSh 1,000 for every laptop, desktop or phone sold through your ECB Technologies reseller link. Free to join, no stock to hold, we deliver across Kenya.",
   crumbs: [],
   faq: RESELLER_FAQ,
-  body: `<p><strong>Earn KSh 1,000 for every laptop, desktop or phone sold through your link.</strong> Share ECB Technologies products with your contacts on WhatsApp, TikTok, Instagram or Facebook. When someone buys through your link, you earn. We handle the stock, payment, delivery and warranty.</p>
-<p>${btn(`${S}/user/register`, "Create a free reseller account", true)}${btn(`${S}/user/affilate/program`, "Get my reseller link", false)}</p>
-<h2>How it works</h2>
-<ol>
-<li><strong>Create a free account</strong> on our website, or log in if you already have one.</li>
-<li><strong>Get your reseller link.</strong> In your account dashboard, open <em>Affiliate Program</em> and copy your personal link.</li>
-<li><strong>Share products.</strong> Send customers our product pages with your link: laptops, desktops and phones from HP, Dell, Lenovo, Apple, Samsung and more.</li>
-<li><strong>Earn KSh 1,000 per unit.</strong> Your sales and earnings show in your dashboard, and you request a withdrawal from there.</li>
-</ol>
-<h2>What earns commission</h2>
-<table style="width:100%;border-collapse:collapse;margin:12px 0 20px"><thead><tr><th style="text-align:left;padding:8px 10px;background:#1a2840;color:#fff">Product</th><th style="text-align:left;padding:8px 10px;background:#1a2840;color:#fff">You earn</th></tr></thead><tbody>
-<tr><td style="padding:8px 10px;border-bottom:1px solid #e3e8f0"><a href="${S}/category/laptops">Laptops</a> (new and ex-UK)</td><td style="padding:8px 10px;border-bottom:1px solid #e3e8f0">KSh 1,000 per unit</td></tr>
-<tr><td style="padding:8px 10px;border-bottom:1px solid #e3e8f0">Desktops and all-in-ones</td><td style="padding:8px 10px;border-bottom:1px solid #e3e8f0">KSh 1,000 per unit</td></tr>
-<tr><td style="padding:8px 10px;border-bottom:1px solid #e3e8f0"><a href="${S}/category/SmartPhones">Phones</a></td><td style="padding:8px 10px;border-bottom:1px solid #e3e8f0">KSh 1,000 per unit</td></tr>
+  body: `<p><strong>Follow these steps to start selling products and earning KSh 1,000 per sale.</strong></p>
+<p>${btn(`${S}/user/register`, "Create a free account", true)}${btn(`${S}/user/affilate/program`, "Get my reseller link", false)}</p>
+<h2>ECB Technologies Reseller Guide</h2>
+<h3>1. Create an Account</h3>
+<p>Visit the ECB Technologies website and click <strong>Sign In / Register</strong>. <a href="${S}/user/register">Create your free account</a>.</p>
+<h3>2. Log In</h3>
+<p><a href="${S}/user/login">Sign in to your account</a> to access your reseller dashboard.</p>
+<h3>3. Get Your Reseller Link</h3>
+<p>From your dashboard, click <strong>Affiliate Program</strong>. Copy your unique referral link.</p>
+<h3>4. Choose Products</h3>
+<p>Visit the product catalogue and select <a href="${S}/category/laptops">laptops</a>, desktops or <a href="${S}/category/SmartPhones">phones</a> you would like to promote.</p>
+<h3>5. Share With Potential Customers</h3>
+<p>Share your referral link through WhatsApp, Facebook, Instagram, TikTok or directly with people looking to buy electronics.</p>
+<h3>6. Earn KSh 1,000</h3>
+<p>When someone purchases a qualifying product through your link, you earn KSh 1,000 per unit sold.</p>
+<h3>7. Withdraw Your Earnings</h3>
+<p>Check your sales and commissions in your dashboard. Submit a withdrawal request to receive your earnings.</p>
+<h2>Your Commission</h2>
+<table style="width:100%;border-collapse:collapse;margin:12px 0 20px"><thead><tr><th style="text-align:left;padding:8px 10px;background:#1a2840;color:#fff">Product</th><th style="text-align:left;padding:8px 10px;background:#1a2840;color:#fff">Earnings per sale</th></tr></thead><tbody>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #e3e8f0"><a href="${S}/category/laptops">Laptops</a></td><td style="padding:8px 10px;border-bottom:1px solid #e3e8f0">KSh 1,000</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #e3e8f0">Desktops</td><td style="padding:8px 10px;border-bottom:1px solid #e3e8f0">KSh 1,000</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #e3e8f0"><a href="${S}/category/SmartPhones">Smartphones</a></td><td style="padding:8px 10px;border-bottom:1px solid #e3e8f0">KSh 1,000</td></tr>
 </tbody></table>
-<h2>Why resell for ECB Technologies</h2>
+<h2>Important Information</h2>
 <ul>
-<li><strong>No stock, no capital:</strong> you only share links. Customers pay us directly.</li>
-<li><strong>Delivery across Kenya:</strong> riders in Nairobi and courier to all 47 counties. See <a href="${S}/delivery">delivery</a>.</li>
-<li><strong>A real shop your customers can visit:</strong> Iconic Business Plaza, 3rd Floor, Room T12, Moi Avenue, Nairobi CBD.</li>
-<li><strong>Hundreds of products with clear prices</strong> and full photos, so your customers can choose online.</li>
+<li>Registration is completely free.</li>
+<li>You do not need to purchase or keep stock.</li>
+<li>ECB Technologies handles payments, delivery and warranties.</li>
+<li>You earn commissions on qualifying sales made through your referral link.</li>
 </ul>
 <h2>Questions</h2>
 ${RESELLER_FAQ.map(([q, a]) => `<p><strong>${q}</strong></p>\n<p>${a}</p>`).join("\n")}
