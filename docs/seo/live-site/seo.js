@@ -411,7 +411,7 @@ export function nothingFooter() {
     ["Buying guides", "/research/laptop-prices-kenya", INFO_TILE],
     ["Mon – Sat · 9am – 6pm", "/contact", CLOCK_TILE],
   ];
-  const small = [["About", "/about"], ["Contact", "/contact"], ["FAQ", "/faq"], ["All categories", "/categories"], ["Visit the shop", "/laptop-shop-nairobi"], ["Research", "/research"], ["Laptop guides", "/guides"], ["Privacy", "/privacy"], ["Terms", "/terms"], ["Agent login", "/user/vendor-login"], ["Rider login", "/rider/login"]];
+  const small = [["About", "/about"], ["Contact", "/contact"], ["FAQ", "/faq"], ["All categories", "/categories"], ["Visit the shop", "/laptop-shop-nairobi"], ["Research", "/research"], ["Laptop guides", "/guides"], ["Privacy", "/privacy"], ["Terms", "/terms"], ["Resellers", "/resellers"], ["Rider login", "/rider/login"]];
   const social = [["Instagram", SOCIALS.instagram], ["TikTok", SOCIALS.tiktok], ["X", SOCIALS.x]];
   return (
     '<div class="nf-wrap">' +
